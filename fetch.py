@@ -69,7 +69,10 @@ def normalize(d):
     site = (d.get("site") or "").lower()
     store = {"amazon": "Amazon", "flipkart": "Flipkart", "myntra": "Myntra"}.get(site, d.get("site") or "Store")
     price = float(d.get("price") or 0)
-    mrp = float(d.get("mrp") or d.get("regularPrice") or 0)
+    reg = float(d.get("regularPrice") or 0)
+    mrp = float(d.get("mrp") or 0)
+    if reg > price > 0:
+        mrp = reg
     drop = d.get("dropPercentage")
     if not drop and mrp > price > 0:
         drop = round((1 - price / mrp) * 100)
@@ -86,6 +89,7 @@ def normalize(d):
         "is_lowest": bool(d.get("isLowestPrice")),
         "worth_score": round(float(d.get("worthScore") or 0), 1),
         "deal_status": d.get("dealStatus") or "",
+        "timestamp": d.get("timestamp") or 0,
     }
 
 
