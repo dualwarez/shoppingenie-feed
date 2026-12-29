@@ -1,0 +1,21 @@
+name: Fetch ShoppinGenie deals
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch deals
+        run: python3 fetch.py
+      - name: Commit if changed
+        run: |
+          git config user.name "deal-feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add deals.json
+          git diff --cached --quiet || git commit -m "deals: $(date -u +%FT%TZ)"
+          git push
