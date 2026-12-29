@@ -40,6 +40,7 @@ def tiny(url):
         ("https://tinyurl.com/api-create.php?url=" + enc, ("https://tinyurl.com/",)),
         ("https://is.gd/create.php?format=simple&url=" + enc, ("https://is.gd/",)),
         ("https://v.gd/create.php?format=simple&url=" + enc, ("https://v.gd/",)),
+        ("https://clck.ru/--?url=" + enc, ("https://clck.ru/",)),
     ]
     for api, prefixes in candidates:
         try:
