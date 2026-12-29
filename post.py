@@ -5,6 +5,7 @@ import json, os, sys, time, urllib.parse, urllib.request
 TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 CHAT = os.environ.get("CHAT_ID", "@dhan2deal")
 AFF_TAG = "dualwarez-21"
+VIGLINK_KEY = "a7e37b5f6ff1de9cb410158b1013e54a"
 MAX_PER_RUN = 10
 STATE_FILE = "state.json"
 
@@ -29,10 +30,32 @@ def aff_url(deal_url):
     return urllib.parse.urlunsplit((u.scheme, u.netloc, u.path, urllib.parse.urlencode(q), ""))
 
 
+def viglink(url):
+    return "https://redirect.viglink.com?u=%s&key=%s&prodOvrd=RAC&opt=false" % (urllib.parse.quote(url, safe=""), VIGLINK_KEY)
+
+
+def tiny(url):
+    try:
+        api = "https://tinyurl.com/api-create.php?url=" + urllib.parse.quote(url, safe="")
+        req = urllib.request.Request(api, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            out = r.read().decode().strip()
+        if out.startswith("https://tinyurl.com/"):
+            return out
+    except Exception:
+        pass
+    return url
+
+
 def more_url(title, store):
     kw = " ".join(title.split()[:5])
-    host = "www.flipkart.com" if store == "Flipkart" else ("www.myntra.com" if store == "Myntra" else "www.amazon.in")
-    return "https://%s/s?k=%s&tag=%s" % (host, urllib.parse.quote_plus(kw), AFF_TAG)
+    if store == "Flipkart":
+        raw = "https://www.flipkart.com/search?q=" + urllib.parse.quote_plus(kw)
+    elif store == "Myntra":
+        raw = "https://www.myntra.com/search?rawQuery=" + urllib.parse.quote_plus(kw)
+    else:
+        raw = "https://www.amazon.in/s?k=%s&tag=%s" % (urllib.parse.quote_plus(kw), AFF_TAG)
+    return tiny(viglink(raw))
 
 
 def build_caption(d):
@@ -41,7 +64,8 @@ def build_caption(d):
     disc = float(d.get("discount_pct") or 0)
     label = "Loot 🔥" if disc >= 50 else "Deal ⚡"
     line1 = "%s ₹%s (final) | Regular: %s" % (label, format(int(round(price)), ","), format(int(round(reg)), ","))
-    return "%s\n%s\n\n%s\n\nmore : %s" % (line1, d["title"], aff_url(d["deal_url"]), more_url(d["title"], d.get("store", "")))
+    return "%s\n%s\n\n%s\n\nmore : %s" % (
+        line1, d["title"], tiny(viglink(aff_url(d["deal_url"]))), more_url(d["title"], d.get("store", "")))
 
 
 def main():
