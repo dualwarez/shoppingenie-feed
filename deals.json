@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-29T17:04:15.514345Z",
+ "fetched_at": "2026-12-29T17:06:21.474666Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "TAGDO Men's Cotton Cargo Jeans",
+   "price": 425.0,
+   "regular_price": 699.0,
+   "deal_url": "https://www.amazon.in/dp/B0FH2C2H1M?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31EHTYhGISL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FH2C2H1MA1WYWER0W24N8S",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798563624698
+  },
+  {
+   "title": "TAGDO Men's Cotton Cargo Jeans",
+   "price": 425.0,
+   "regular_price": 699.0,
+   "deal_url": "https://www.amazon.in/dp/B0FH2D1JPR?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31EHTYhGISL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FH2D1JPRA1WYWER0W24N8S",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798563609722
+  },
   {
    "title": "Kobo Outdoor Pickleball Balls Pack of 6",
    "price": 176.0,
@@ -271,36 +301,6 @@
    "worth_score": 80.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798557846720
-  },
-  {
-   "title": "PINACOLADA Women's Zipper Sweatshirt",
-   "price": 260.0,
-   "regular_price": 390.0,
-   "deal_url": "https://www.amazon.in/dp/B0824X3W34?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41gG-ZdQaLL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0824X3W34A1WYWER0W24N8S",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 75.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798557772560
-  },
-  {
-   "title": "Fire-Boltt Ninja X Ring Smartwatch",
-   "price": 1599.0,
-   "regular_price": 1999.0,
-   "deal_url": "https://www.amazon.in/dp/B0GFDWTTQG?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BA5wPDkSL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GFDWTTQGAJ6SIZC8YQDZX",
-   "discount_pct": 20,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798557417135
   }
  ]
 }
