@@ -35,15 +35,21 @@ def viglink(url):
 
 
 def tiny(url):
-    try:
-        api = "https://tinyurl.com/api-create.php?url=" + urllib.parse.quote(url, safe="")
-        req = urllib.request.Request(api, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            out = r.read().decode().strip()
-        if out.startswith("https://tinyurl.com/"):
-            return out
-    except Exception:
-        pass
+    enc = urllib.parse.quote(url, safe="")
+    candidates = [
+        ("https://tinyurl.com/api-create.php?url=" + enc, ("https://tinyurl.com/",)),
+        ("https://is.gd/create.php?format=simple&url=" + enc, ("https://is.gd/",)),
+        ("https://v.gd/create.php?format=simple&url=" + enc, ("https://v.gd/",)),
+    ]
+    for api, prefixes in candidates:
+        try:
+            req = urllib.request.Request(api, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                out = r.read().decode().strip()
+            if out.startswith(prefixes):
+                return out
+        except Exception:
+            pass
     return url
 
 
