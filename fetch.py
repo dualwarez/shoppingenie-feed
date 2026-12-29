@@ -3,6 +3,8 @@
 import json, re, sys, time, urllib.request, datetime
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+BS = chr(92)
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers={
@@ -13,37 +15,54 @@ def fetch(url):
     with urllib.request.urlopen(req, timeout=40) as r:
         return r.read().decode("utf-8", "ignore")
 
+
 def parse_array(text, key):
     i = text.find('"%s":' % key)
-    if i < 0: return None
+    if i < 0:
+        return None
     start = text.find('[', i)
-    if start < 0: return None
-    depth = 0; instr = False; esc = False
+    if start < 0:
+        return None
+    depth = 0
+    instr = False
+    esc = False
     for p in range(start, len(text)):
         c = text[p]
         if instr:
-            if esc: esc = False
-            elif c == '\': esc = True
-            elif c == '"': instr = False
+            if esc:
+                esc = False
+            elif c == BS:
+                esc = True
+            elif c == '"':
+                instr = False
             continue
-        if c == '"': instr = True
-        elif c == '[': depth += 1
+        if c == '"':
+            instr = True
+        elif c == '[':
+            depth += 1
         elif c == ']':
             depth -= 1
             if depth == 0:
-                try: return json.loads(text[start:p+1])
-                except Exception: return None
+                try:
+                    return json.loads(text[start:p + 1])
+                except Exception:
+                    return None
     return None
+
 
 def extract(html):
     # Next.js RSC payload escapes quotes as \" inside push chunks
     variants = [html]
-    try: variants.append(html.replace('\\"', '"').replace('\\', '\'))
-    except Exception: pass
+    try:
+        variants.append(html.replace(BS + '"', '"').replace(BS + BS, BS))
+    except Exception:
+        pass
     for t in variants:
         deals = parse_array(t, 'initialDeals')
-        if deals: return deals
+        if deals:
+            return deals
     return []
+
 
 def normalize(d):
     link = d.get("link") or ""
@@ -69,6 +88,7 @@ def normalize(d):
         "deal_status": d.get("dealStatus") or "",
     }
 
+
 def main():
     out = {"fetched_at": datetime.datetime.utcnow().isoformat() + "Z", "source": "shoppingenie.in", "deals": []}
     errs = []
@@ -83,18 +103,22 @@ def main():
                     out["deals"].append(n)
         except Exception as e:
             errs.append("%s: %s" % (url, e))
-    # dedupe by source_id
-    seen = set(); uniq = []
+    seen = set()
+    uniq = []
     for d in out["deals"]:
         k = d["source_id"] or d["deal_url"]
-        if k in seen: continue
-        seen.add(k); uniq.append(d)
+        if k in seen:
+            continue
+        seen.add(k)
+        uniq.append(d)
     out["deals"] = uniq
-    if errs: out["errors"] = errs
+    if errs:
+        out["errors"] = errs
     with open("deals.json", "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
     print("TOTAL", len(uniq), "errors", errs)
     return 0 if uniq else 1
+
 
 if __name__ == "__main__":
     sys.exit(main())
