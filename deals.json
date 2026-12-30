@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-30T11:41:23.265399Z",
+ "fetched_at": "2026-12-30T11:49:22.606107Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lux Nitro Men's Cotton T-Shirt Pack of 3",
+   "price": 253.0,
+   "regular_price": 415.0,
+   "deal_url": "https://www.amazon.in/dp/B0C3W68VCD?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41vufWjLjtL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C3W68VCDA1WYWER0W24N8S",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798630834154
+  },
   {
    "title": "Cortina BunnyDream Rabbit Night Lamp Kids",
    "price": 219.0,
@@ -286,21 +301,6 @@
    "worth_score": 80.4,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798617098658
-  },
-  {
-   "title": "LAKMÉ Lipstick 4.6g",
-   "price": 349.0,
-   "regular_price": 594.0,
-   "deal_url": "https://www.amazon.in/dp/B0BVJ7XQ9N?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31cfiL-KTSL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BVJ7XQ9NA15APWRK6P7LBV",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 77.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798616525314
   }
  ]
 }
