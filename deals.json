@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-30T20:32:32.270492Z",
+ "fetched_at": "2026-12-30T20:34:29.970933Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Indigo Metallic Emulsion Wall Paint 10L",
+   "price": 5404.0,
+   "regular_price": 8579.0,
+   "deal_url": "https://www.amazon.in/dp/B0FMS9FRJJ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41htc6wHEjL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FMS9FRJJAJ6SIZC8YQDZX",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 83.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798661605203
+  },
   {
    "title": "The Earth Store Ceramic Plates 2-Pack",
    "price": 326.0,
@@ -286,21 +301,6 @@
    "worth_score": 78.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798646371550
-  },
-  {
-   "title": "MANGO Eau De Toilette Women 100ml",
-   "price": 1040.0,
-   "regular_price": 1973.0,
-   "deal_url": "https://www.myntra.com/42805460",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/JULY/15/h6kWnlsw_f39fd760b00942d28a78d6606dc98743.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "42805460",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 86.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798645942810
   }
  ]
 }
