@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T18:22:29.764148Z",
+ "fetched_at": "2026-12-30T18:24:31.149223Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798645038909
   },
   {
+   "title": "Transformers Kids Bumblebee Action Figure 7-Inch",
+   "price": 576.0,
+   "regular_price": 799.0,
+   "deal_url": "https://www.amazon.in/dp/B0CBKR9MH9?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51Wf4q-Y70L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CBKR9MH9A2GTG1HPYW8M2P",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 83.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798652937633
+  },
+  {
    "title": "Van Heusen Men Briefs Pack of 1",
    "price": 99.0,
    "regular_price": 227.0,
@@ -286,21 +301,6 @@
    "worth_score": 80.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798639526071
-  },
-  {
-   "title": "Milton Pressure Cooker 2L",
-   "price": 1048.0,
-   "regular_price": 2505.0,
-   "deal_url": "https://www.amazon.in/dp/B0GMFR8BD5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41nJRVhjCAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GMFR8BD5AXOGFIT0PZZ7G",
-   "discount_pct": 58,
-   "is_lowest": true,
-   "worth_score": 89.3,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798639432997
   }
  ]
 }
