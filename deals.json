@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-30T20:01:36.206731Z",
+ "fetched_at": "2026-12-30T20:02:32.052530Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Amazon Basics Cable Management Box, Black",
-   "price": 338.0,
-   "regular_price": 509.0,
-   "deal_url": "https://www.amazon.in/dp/B0CTGK3S1Q?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31JqKAPmMrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CTGK3S1QAJ6SIZC8YQDZX",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 80.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798658374089
-  },
-  {
-   "title": "STRIDERS Canteen 465ml",
-   "price": 118.0,
-   "regular_price": 222.0,
-   "deal_url": "https://www.amazon.in/dp/B0FYXZN9BK?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51zrzmWy7yL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FYXZN9BKA2GTG1HPYW8M2P",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 88.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798658077266
-  },
   {
    "title": "Dunlop Tennis Racquet Unstrung",
    "price": 4867.0,
@@ -74,7 +44,7 @@
    "discount_pct": 43,
    "is_lowest": true,
    "worth_score": 82.7,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798655667569
   },
   {
@@ -183,21 +153,6 @@
    "timestamp": 1798650008420
   },
   {
-   "title": "Lifelong Oatmeal Mug, 430ml, 1 Pack",
-   "price": 217.0,
-   "regular_price": 299.0,
-   "deal_url": "https://www.amazon.in/dp/B0FJ8C51JM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31sJ1WSpcHL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FJ8C51JMAXOGFIT0PZZ7G",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 76.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798660053559
-  },
-  {
    "title": "SIGNORA WARE Container Set, 1.1L, 2-Pack",
    "price": 176.0,
    "regular_price": 319.0,
@@ -226,6 +181,51 @@
    "worth_score": 76.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798648372295
+  },
+  {
+   "title": "Lifelong Oatmeal Mug, 430ml, 1 Pack",
+   "price": 217.0,
+   "regular_price": 299.0,
+   "deal_url": "https://www.amazon.in/dp/B0FJ8C51JM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31sJ1WSpcHL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FJ8C51JMAXOGFIT0PZZ7G",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798660053559
+  },
+  {
+   "title": "Amazon Basics Cable Management Box, Black",
+   "price": 338.0,
+   "regular_price": 509.0,
+   "deal_url": "https://www.amazon.in/dp/B0CTGK3S1Q?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31JqKAPmMrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CTGK3S1QAJ6SIZC8YQDZX",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798658374089
+  },
+  {
+   "title": "STRIDERS Canteen 465ml",
+   "price": 118.0,
+   "regular_price": 222.0,
+   "deal_url": "https://www.amazon.in/dp/B0FYXZN9BK?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51zrzmWy7yL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FYXZN9BKA2GTG1HPYW8M2P",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 88.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798658077266
   },
   {
    "title": "Girls Cotton Dress 2-Pack",
