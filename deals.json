@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T17:16:31.050365Z",
+ "fetched_at": "2026-12-30T17:18:30.103382Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,51 +183,6 @@
    "timestamp": 1798642112084
   },
   {
-   "title": "PEARLPET Plastic Storage Jars, 18-Pack 200ml",
-   "price": 442.0,
-   "regular_price": 1309.0,
-   "deal_url": "https://www.amazon.in/dp/B0FKGR3TFS?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41b-scdbCFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FKGR3TFSAXOGFIT0PZZ7G",
-   "discount_pct": 66,
-   "is_lowest": true,
-   "worth_score": 92.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798650569647
-  },
-  {
-   "title": "MILTON Copper Water Bottle 930ml",
-   "price": 813.0,
-   "regular_price": 1235.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGD6CG88?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Qs50zHKsL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGD6CG88AXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 76.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798650493813
-  },
-  {
-   "title": "Zima Leto Women’s Cotton Jumpsuit",
-   "price": 169.0,
-   "regular_price": 389.0,
-   "deal_url": "https://www.amazon.in/dp/B0F3J3KHG6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/416tFHhdIGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F3J3KHG6A1WYWER0W24N8S",
-   "discount_pct": 57,
-   "is_lowest": true,
-   "worth_score": 89.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798650008420
-  },
-  {
    "title": "Pure Source India Ceramic Burner 1pc",
    "price": 105.0,
    "regular_price": 179.0,
@@ -301,6 +256,51 @@
    "worth_score": 80.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798639032861
+  },
+  {
+   "title": "Go Hooked Gardening Tools Kit 5 Pcs",
+   "price": 248.0,
+   "regular_price": 510.0,
+   "deal_url": "https://www.amazon.in/dp/B0FCMRW3WW?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51KtGXwMMAL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FCMRW3WWA2AL6IVND0I91F",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 87.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798638994830
+  },
+  {
+   "title": "Dabur Dia Control Juice 1L",
+   "price": 281.0,
+   "regular_price": 420.0,
+   "deal_url": "https://www.amazon.in/dp/B0FDG54DYK?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41E-G5Ej8OL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FDG54DYKA15APWRK6P7LBV",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798638039450
+  },
+  {
+   "title": "FCUK Unisex Analog Watch",
+   "price": 1169.0,
+   "regular_price": 2225.0,
+   "deal_url": "https://www.amazon.in/dp/B0FTVFQ63F?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/414PGuvSjSL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FTVFQ63FA1JFLV2BUSJ5AK",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 85.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798637095739
   }
  ]
 }
