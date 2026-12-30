@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T20:18:31.202831Z",
+ "fetched_at": "2026-12-30T20:21:01.399685Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,51 @@
    "timestamp": 1798650008420
   },
   {
+   "title": "The Earth Store Ceramic Plates 2-Pack",
+   "price": 326.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B0DL5M67BB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41rOc9JleVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DL5M67BBAXOGFIT0PZZ7G",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 85.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798660926576
+  },
+  {
+   "title": "BOROSIL Kulhad Cup Set of 6 pcs 200ml",
+   "price": 309.0,
+   "regular_price": 685.0,
+   "deal_url": "https://www.amazon.in/dp/B0FG367Z4M?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41ccp3YSYrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FG367Z4MAXOGFIT0PZZ7G",
+   "discount_pct": 55,
+   "is_lowest": true,
+   "worth_score": 88.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798660299917
+  },
+  {
+   "title": "Lifelong Oatmeal Mug, 430ml, 1 Pack",
+   "price": 217.0,
+   "regular_price": 299.0,
+   "deal_url": "https://www.amazon.in/dp/B0FJ8C51JM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31sJ1WSpcHL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FJ8C51JMAXOGFIT0PZZ7G",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798660053559
+  },
+  {
    "title": "SIGNORA WARE Container Set, 1.1L, 2-Pack",
    "price": 176.0,
    "regular_price": 319.0,
@@ -256,51 +301,6 @@
    "worth_score": 86.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798645942810
-  },
-  {
-   "title": "Dr. Equipment Thermoware Casserole Set of 3 2000ML",
-   "price": 737.0,
-   "regular_price": 1249.0,
-   "deal_url": "https://www.amazon.in/dp/B0978WMP61?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41m7Bi16kyS.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0978WMP61AXOGFIT0PZZ7G",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 82.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798645569322
-  },
-  {
-   "title": "INSTAPLAY Soundbar Speaker 10W",
-   "price": 545.0,
-   "regular_price": 923.0,
-   "deal_url": "https://www.amazon.in/dp/B0CQTQJH89?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31sJs+HN0oL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CQTQJH89AJ6SIZC8YQDZX",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 83.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798645252357
-  },
-  {
-   "title": "ZEISS Macro Lens Canon EF Mount",
-   "price": 48924.0,
-   "regular_price": 94374.0,
-   "deal_url": "https://www.amazon.in/dp/B0163K1DBK?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Z8s3xqp4L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0163K1DBKAJ6SIZC8YQDZX",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798645038909
   }
  ]
 }
