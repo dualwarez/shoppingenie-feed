@@ -72,7 +72,7 @@ def build_caption(d):
     label = "Loot 🔥" if disc >= 50 else "Deal ⚡"
     line1 = "%s ₹%s (final) | Regular: %s" % (label, format(int(round(price)), ","), format(int(round(reg)), ","))
     return "%s\n%s\n\n%s\n\nmore : %s" % (
-        line1, d["title"], tiny(viglink(aff_url(d["deal_url"]))), more_url(d["title"], d.get("store", "")))
+        line1, d["title"], tiny(aff_url(d["deal_url"])), more_url(d["title"], d.get("store", "")))
 
 
 def main():
