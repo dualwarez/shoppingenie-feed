@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-30T17:10:59.753291Z",
+ "fetched_at": "2026-12-30T17:12:31.768351Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Zima Leto Women’s Cotton Jumpsuit",
+   "price": 169.0,
+   "regular_price": 389.0,
+   "deal_url": "https://www.amazon.in/dp/B0F3J3KHG6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/416tFHhdIGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F3J3KHG6A1WYWER0W24N8S",
+   "discount_pct": 57,
+   "is_lowest": true,
+   "worth_score": 89.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798650008420
+  },
   {
    "title": "SIGNORA WARE Container Set, 1.1L, 2-Pack",
    "price": 176.0,
@@ -286,21 +301,6 @@
    "worth_score": 80.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798638039450
-  },
-  {
-   "title": "FCUK Unisex Analog Watch",
-   "price": 1169.0,
-   "regular_price": 2225.0,
-   "deal_url": "https://www.amazon.in/dp/B0FTVFQ63F?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/414PGuvSjSL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FTVFQ63FA1JFLV2BUSJ5AK",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 85.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798637095739
   }
  ]
 }
