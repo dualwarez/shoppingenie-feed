@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-30T17:48:32.075945Z",
+ "fetched_at": "2026-12-30T17:51:00.169470Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Dabur Dia Control Juice 500ML Pack",
-   "price": 150.0,
-   "regular_price": 249.0,
-   "deal_url": "https://www.amazon.in/dp/B0H69VGTZX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41aIFb0MXfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H69VGTZXA15APWRK6P7LBV",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 83.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798652103589
-  },
   {
    "title": "PEARLPET Plastic Storage Jars, 18-Pack 200ml",
    "price": 442.0,
@@ -59,7 +44,7 @@
    "discount_pct": 57,
    "is_lowest": true,
    "worth_score": 89.5,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798650008420
   },
   {
@@ -194,8 +179,23 @@
    "discount_pct": 56,
    "is_lowest": true,
    "worth_score": 83.5,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798644811664
+  },
+  {
+   "title": "Dabur Dia Control Juice 500ML Pack",
+   "price": 150.0,
+   "regular_price": 249.0,
+   "deal_url": "https://www.amazon.in/dp/B0H69VGTZX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41aIFb0MXfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H69VGTZXA15APWRK6P7LBV",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798652103589
   },
   {
    "title": "Tokyo Talkies Women Sweatshirt",
