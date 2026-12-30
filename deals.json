@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-30T18:36:31.962178Z",
+ "fetched_at": "2026-12-30T18:38:29.825835Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Wipro One Way Switch, 16A, Pack of 10",
+   "price": 921.0,
+   "regular_price": 1473.0,
+   "deal_url": "https://www.amazon.in/dp/B0BNNH98ZJ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31jm9rfOqZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BNNH98ZJAJ6SIZC8YQDZX",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 78.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798655381728
+  },
   {
    "title": "Transformers Kids Bumblebee Action Figure 7-Inch",
    "price": 576.0,
