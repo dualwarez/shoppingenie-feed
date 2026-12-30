@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T19:28:31.124298Z",
+ "fetched_at": "2026-12-30T19:31:18.474645Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -59,7 +59,7 @@
    "discount_pct": 47,
    "is_lowest": true,
    "worth_score": 86.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798655655561
   },
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798648372295
   },
   {
+   "title": "STRIDERS Canteen 465ml",
+   "price": 118.0,
+   "regular_price": 222.0,
+   "deal_url": "https://www.amazon.in/dp/B0FYXZN9BK?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51zrzmWy7yL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FYXZN9BKA2GTG1HPYW8M2P",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 88.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798658077266
+  },
+  {
    "title": "Girls Cotton Dress 2-Pack",
    "price": 151.0,
    "regular_price": 267.0,
@@ -286,21 +301,6 @@
    "worth_score": 83.5,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798644811664
-  },
-  {
-   "title": "Tokyo Talkies Women Sweatshirt",
-   "price": 247.0,
-   "regular_price": 479.0,
-   "deal_url": "https://www.amazon.in/dp/B0FRSV7R9Q?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/411hZCuT1LL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FRSV7R9QA1WYWER0W24N8S",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 82.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798642597034
   }
  ]
 }
