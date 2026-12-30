@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T20:26:31.117721Z",
+ "fetched_at": "2026-12-30T20:28:31.924296Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,51 @@
    "worth_score": 78.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798646371550
+  },
+  {
+   "title": "MANGO Eau De Toilette Women 100ml",
+   "price": 1040.0,
+   "regular_price": 1973.0,
+   "deal_url": "https://www.myntra.com/42805460",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/JULY/15/h6kWnlsw_f39fd760b00942d28a78d6606dc98743.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "42805460",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798645942810
+  },
+  {
+   "title": "Dr. Equipment Thermoware Casserole Set of 3 2000ML",
+   "price": 737.0,
+   "regular_price": 1249.0,
+   "deal_url": "https://www.amazon.in/dp/B0978WMP61?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41m7Bi16kyS.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0978WMP61AXOGFIT0PZZ7G",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 82.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798645569322
+  },
+  {
+   "title": "INSTAPLAY Soundbar Speaker 10W",
+   "price": 545.0,
+   "regular_price": 923.0,
+   "deal_url": "https://www.amazon.in/dp/B0CQTQJH89?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31sJs+HN0oL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CQTQJH89AJ6SIZC8YQDZX",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798645252357
   }
  ]
 }
