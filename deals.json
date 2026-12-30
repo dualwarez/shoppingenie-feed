@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T18:42:31.801854Z",
+ "fetched_at": "2026-12-30T18:44:31.284688Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -361,6 +361,21 @@
    "worth_score": 80.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798639535195
+  },
+  {
+   "title": "Milton Stainless Steel Casserole 790ml",
+   "price": 215.0,
+   "regular_price": 345.0,
+   "deal_url": "https://www.amazon.in/dp/B07Z3MRM3Q?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41ADUHlIcFL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07Z3MRM3QAXOGFIT0PZZ7G",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 80.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798639526071
   }
  ]
 }
