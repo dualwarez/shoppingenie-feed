@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-30T20:14:31.036134Z",
+ "fetched_at": "2026-12-30T20:16:31.561048Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Lifelong Oatmeal Mug, 430ml, 1 Pack",
-   "price": 217.0,
-   "regular_price": 299.0,
-   "deal_url": "https://www.amazon.in/dp/B0FJ8C51JM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31sJ1WSpcHL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FJ8C51JMAXOGFIT0PZZ7G",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 76.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798660053559
-  },
   {
    "title": "Amazon Basics Cable Management Box, Black",
    "price": 338.0,
