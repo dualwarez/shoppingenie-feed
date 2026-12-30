@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T16:46:44.776620Z",
+ "fetched_at": "2026-12-30T16:48:46.924382Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 85.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798637095739
-  },
-  {
-   "title": "ATHENA LIFESTYLE Casual Top",
-   "price": 175.0,
-   "regular_price": 247.0,
-   "deal_url": "https://www.amazon.in/dp/B0FG2JX6JX?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41jqHUxTbyL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FG2JX6JXA1WYWER0W24N8S",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 75.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798636526892
-  },
-  {
-   "title": "AGARO Face Eyebrow Razor Women 3-Pack",
-   "price": 99.0,
-   "regular_price": 168.0,
-   "deal_url": "https://www.amazon.in/dp/B0FLQDPCXM?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41cGTsjaoHL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FLQDPCXMA15APWRK6P7LBV",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 79.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798635590277
   }
  ]
 }
