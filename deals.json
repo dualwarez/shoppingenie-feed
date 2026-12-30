@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T21:01:36.393577Z",
+ "fetched_at": "2026-12-30T21:02:32.545438Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,96 @@
    "worth_score": 76.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798648372295
+  },
+  {
+   "title": "Girls Cotton Dress 2-Pack",
+   "price": 151.0,
+   "regular_price": 267.0,
+   "deal_url": "https://www.amazon.in/dp/B0GYXX5V7K?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/315YKAQMYEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GYXX5V7KA1WYWER0W24N8S",
+   "discount_pct": 43,
+   "is_lowest": true,
+   "worth_score": 81.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798647050794
+  },
+  {
+   "title": "LeatherKraft Mens Loafer Flat",
+   "price": 405.0,
+   "regular_price": 589.0,
+   "deal_url": "https://www.amazon.in/dp/B0F34YRHSC?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31NqZJPl-0L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F34YRHSCA1WYWER0W24N8S",
+   "discount_pct": 31,
+   "is_lowest": false,
+   "worth_score": 78.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798646371550
+  },
+  {
+   "title": "MANGO Eau De Toilette Women 100ml",
+   "price": 1040.0,
+   "regular_price": 1973.0,
+   "deal_url": "https://www.myntra.com/42805460",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/JULY/15/h6kWnlsw_f39fd760b00942d28a78d6606dc98743.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "42805460",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798645942810
+  },
+  {
+   "title": "Dr. Equipment Thermoware Casserole Set of 3 2000ML",
+   "price": 737.0,
+   "regular_price": 1249.0,
+   "deal_url": "https://www.amazon.in/dp/B0978WMP61?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41m7Bi16kyS.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0978WMP61AXOGFIT0PZZ7G",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 82.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798645569322
+  },
+  {
+   "title": "INSTAPLAY Soundbar Speaker 10W",
+   "price": 545.0,
+   "regular_price": 923.0,
+   "deal_url": "https://www.amazon.in/dp/B0CQTQJH89?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31sJs+HN0oL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CQTQJH89AJ6SIZC8YQDZX",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798645252357
+  },
+  {
+   "title": "ZEISS Macro Lens Canon EF Mount",
+   "price": 48924.0,
+   "regular_price": 94374.0,
+   "deal_url": "https://www.amazon.in/dp/B0163K1DBK?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Z8s3xqp4L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0163K1DBKAJ6SIZC8YQDZX",
+   "discount_pct": 48,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798645038909
   }
  ]
 }
