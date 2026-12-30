@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-30T19:18:30.716953Z",
+ "fetched_at": "2026-12-30T19:20:59.803430Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "STRIDERS Canteen 465ml",
-   "price": 118.0,
-   "regular_price": 222.0,
-   "deal_url": "https://www.amazon.in/dp/B0FYXZN9BK?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51zrzmWy7yL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FYXZN9BKA2GTG1HPYW8M2P",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 88.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798658077266
-  },
   {
    "title": "Dunlop Tennis Racquet Unstrung",
    "price": 4867.0,
@@ -59,7 +44,7 @@
    "discount_pct": 43,
    "is_lowest": true,
    "worth_score": 82.7,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798655667569
   },
   {
@@ -74,7 +59,7 @@
    "discount_pct": 47,
    "is_lowest": true,
    "worth_score": 86.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798655655561
   },
   {
