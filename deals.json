@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T19:01:36.712538Z",
+ "fetched_at": "2026-12-30T19:02:32.129478Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -59,7 +59,7 @@
    "discount_pct": 47,
    "is_lowest": true,
    "worth_score": 86.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798655655561
   },
   {
@@ -301,6 +301,66 @@
    "worth_score": 82.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798642597034
+  },
+  {
+   "title": "MILTON Fiesta Jr. Casserole Set of 3 450ml",
+   "price": 813.0,
+   "regular_price": 1498.0,
+   "deal_url": "https://www.amazon.in/dp/B07YLC3HTL?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41h+K3q0SZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07YLC3HTLAXOGFIT0PZZ7G",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 85.4,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798642150524
+  },
+  {
+   "title": "Aqua BP Card Holder",
+   "price": 36.0,
+   "regular_price": 50.0,
+   "deal_url": "https://www.amazon.in/dp/B0DT3JWVTR?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/411GsInrySL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DT3JWVTRA1WYWER0W24N8S",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 77.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798642112084
+  },
+  {
+   "title": "Pure Source India Ceramic Burner 1pc",
+   "price": 105.0,
+   "regular_price": 179.0,
+   "deal_url": "https://www.amazon.in/dp/B07HFBCGMB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41MkO0yA5SL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07HFBCGMBA2AL6IVND0I91F",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798641993160
+  },
+  {
+   "title": "MILTON Copper Water Bottle 850ml",
+   "price": 799.0,
+   "regular_price": 1235.0,
+   "deal_url": "https://www.amazon.in/dp/B0CGD8ZPQX?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Clh4PAbUL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CGD8ZPQXAXOGFIT0PZZ7G",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798639535195
   }
  ]
 }
