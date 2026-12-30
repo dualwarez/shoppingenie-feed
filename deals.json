@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T21:21:01.284666Z",
+ "fetched_at": "2026-12-30T21:22:31.617380Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 76.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798648372295
-  },
-  {
-   "title": "Girls Cotton Dress 2-Pack",
-   "price": 151.0,
-   "regular_price": 267.0,
-   "deal_url": "https://www.amazon.in/dp/B0GYXX5V7K?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/315YKAQMYEL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GYXX5V7KA1WYWER0W24N8S",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 81.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798647050794
-  },
-  {
-   "title": "LeatherKraft Mens Loafer Flat",
-   "price": 405.0,
-   "regular_price": 589.0,
-   "deal_url": "https://www.amazon.in/dp/B0F34YRHSC?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31NqZJPl-0L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F34YRHSCA1WYWER0W24N8S",
-   "discount_pct": 31,
-   "is_lowest": false,
-   "worth_score": 78.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798646371550
   }
  ]
 }
