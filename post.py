@@ -96,10 +96,7 @@ def main():
         cap = build_caption(d)
         ok = False
         if d.get("image_url"):
-            # Use sendMessage with preview so image appears compact (small thumbnail like old format) instead of large expanded sendPhoto card
-            r = tg("sendMessage", {"chat_id": CHAT, "text": d["image_url"] + "
-
-" + cap, "disable_web_page_preview": "false"})
+            r = tg("sendPhoto", {"chat_id": CHAT, "photo": d["image_url"], "caption": cap})
             ok = bool(r.get("ok"))
             if not ok:
                 print("sendPhoto failed:", r.get("error") or r.get("description"))
