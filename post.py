@@ -6,7 +6,7 @@ TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 CHAT = os.environ.get("CHAT_ID", "@dhan2deal")
 AFF_TAG = "dualwarez-21"
 VIGLINK_KEY = "a7e37b5f6ff1de9cb410158b1013e54a"
-MAX_PER_RUN = 10
+MAX_PER_RUN = 25
 STATE_FILE = "state.json"
 
 
