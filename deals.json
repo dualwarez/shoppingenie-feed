@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T20:26:25.483570Z",
+ "fetched_at": "2026-12-31T20:28:25.419954Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 86.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798742585720
-  },
-  {
-   "title": "CIR Adult Large Disposable Underpads 2-Pack",
-   "price": 340.0,
-   "regular_price": 516.0,
-   "deal_url": "https://www.amazon.in/dp/B0HJCT13MR?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41cj6LPNZUL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HJCT13MRA15APWRK6P7LBV",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 81.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798742344959
-  },
-  {
-   "title": "Gear Large Laptop Backpack 27L",
-   "price": 389.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B0DRCN9RG5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31QUJkSOqmL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DRCN9RG5AXOGFIT0PZZ7G",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 79.5,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798742063740
   }
  ]
 }
