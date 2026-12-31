@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T16:20:59.356815Z",
+ "fetched_at": "2026-12-31T16:22:28.937429Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 81.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798721886516
-  },
-  {
-   "title": "Pintex Casual Trousers Men",
-   "price": 229.0,
-   "regular_price": 356.0,
-   "deal_url": "https://www.amazon.in/dp/B0GYJN5NCQ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wRIEA9vGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GYJN5NCQA1WYWER0W24N8S",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798721768302
   }
  ]
 }
