@@ -1,7 +1,52 @@
 {
- "fetched_at": "2026-12-31T14:12:27.051324Z",
+ "fetched_at": "2026-12-31T14:14:27.092717Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Kenneth Cole Men's Watch",
+   "price": 2148.0,
+   "regular_price": 3899.0,
+   "deal_url": "https://www.amazon.in/dp/B0DQPXRC1H?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xKHDJz2YL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DQPXRC1HA1JFLV2BUSJ5AK",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798726097265
+  },
+  {
+   "title": "Ant PC Shine20 Cleaner Kit",
+   "price": 199.0,
+   "regular_price": 312.0,
+   "deal_url": "https://www.amazon.in/dp/B0DVT5W4VR?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41fCD5oDaKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DVT5W4VRAJ6SIZC8YQDZX",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798725920794
+  },
+  {
+   "title": "Kingston 128GB microSD Card with Adapter",
+   "price": 1999.0,
+   "regular_price": 2900.0,
+   "deal_url": "https://www.amazon.in/dp/B0FCZTYSN6?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41yw1234wZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FCZTYSN6AJ6SIZC8YQDZX",
+   "discount_pct": 31,
+   "is_lowest": false,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798725563050
+  },
   {
    "title": "Tokyo Talkies Women Dress",
    "price": 192.0,
@@ -149,7 +194,7 @@
    "discount_pct": 74,
    "is_lowest": true,
    "worth_score": 92.8,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798720828120
   },
   {
@@ -301,6 +346,51 @@
    "worth_score": 75.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798716883241
+  },
+  {
+   "title": "Puma Womens Shoes",
+   "price": 1803.0,
+   "regular_price": 3059.0,
+   "deal_url": "https://www.amazon.in/dp/B0FCGBGS65?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21rJpMPY-iL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FCGBGS65A1WYWER0W24N8S",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716878670
+  },
+  {
+   "title": "tu casa Cotton Flex Lamp 26Inch",
+   "price": 249.0,
+   "regular_price": 415.0,
+   "deal_url": "https://www.amazon.in/dp/B08D44R62D?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/211d8uUJW5L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08D44R62DA2AL6IVND0I91F",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 79.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798716670478
+  },
+  {
+   "title": "Cello Melamine Mugs Set of 4 200ml",
+   "price": 322.0,
+   "regular_price": 485.0,
+   "deal_url": "https://www.amazon.in/dp/B07XY51NZQ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31-KYx7btaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07XY51NZQAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 81.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716364698
   }
  ]
 }
