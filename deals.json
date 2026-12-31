@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T11:40:55.478155Z",
+ "fetched_at": "2026-12-31T11:42:30.388538Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,66 +301,6 @@
    "worth_score": 80.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798708004362
-  },
-  {
-   "title": "Godrej Interio Mattress King Bed",
-   "price": 33565.0,
-   "regular_price": 52465.0,
-   "deal_url": "https://www.amazon.in/dp/B08WJ1GNZY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BazymNLeL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08WJ1GNZYAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798707812705
-  },
-  {
-   "title": "MILTON Copper Charge Water Bottle 930ml",
-   "price": 799.0,
-   "regular_price": 1235.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGD7QD1R?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21x01V7kKQL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGD7QD1RAXOGFIT0PZZ7G",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 76.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798707398147
-  },
-  {
-   "title": "Colors Queen Matte Lipstick Women 22-Pack",
-   "price": 113.0,
-   "regular_price": 140.0,
-   "deal_url": "https://www.amazon.in/dp/B0BT1WKFK2?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41xQIEjXqYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BT1WKFK2A15APWRK6P7LBV",
-   "discount_pct": 19,
-   "is_lowest": true,
-   "worth_score": 76.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798707184482
-  },
-  {
-   "title": "Orista Posture Corrector Full Length",
-   "price": 559.0,
-   "regular_price": 1287.0,
-   "deal_url": "https://www.amazon.in/dp/B0FBX5Q9Y1?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41vn0Uk77OL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FBX5Q9Y1A2AL6IVND0I91F",
-   "discount_pct": 57,
-   "is_lowest": true,
-   "worth_score": 87.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798706866511
   }
  ]
 }
