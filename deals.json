@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T03:04:30.143494Z",
+ "fetched_at": "2026-12-31T03:06:33.225139Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "zaxty Memory Foam Car Pillow 2-Pack",
+   "price": 516.0,
+   "regular_price": 999.0,
+   "deal_url": "https://www.amazon.in/dp/B0CJSRG3K6?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51+Ka9dR8zL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CJSRG3K6A2AL6IVND0I91F",
+   "discount_pct": 48,
+   "is_lowest": true,
+   "worth_score": 85.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798685918480
+  },
   {
    "title": "The Pets Company Nail Clipper Small",
    "price": 117.0,
@@ -286,21 +301,6 @@
    "worth_score": 79.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798662486866
-  },
-  {
-   "title": "BEMBIKA Kids Shoulder Bag Sling",
-   "price": 308.0,
-   "regular_price": 584.0,
-   "deal_url": "https://www.amazon.in/dp/B0DDCJW1SW?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Xq3g1u1wL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DDCJW1SWA15APWRK6P7LBV",
-   "discount_pct": 47,
-   "is_lowest": false,
-   "worth_score": 85.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798662242361
   }
  ]
 }
