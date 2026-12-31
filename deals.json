@@ -1,7 +1,67 @@
 {
- "fetched_at": "2026-12-31T18:54:25.894505Z",
+ "fetched_at": "2026-12-31T18:56:25.788879Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "KORREL SEEDS Gardening Tool Set of 3-Piece",
+   "price": 85.0,
+   "regular_price": 168.0,
+   "deal_url": "https://www.amazon.in/dp/B0GXXRY27T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31E0hnlY6uL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GXXRY27TA2AL6IVND0I91F",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 87.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798743022112
+  },
+  {
+   "title": "Presto! Bamboo Kitchen Towels Pack of 2",
+   "price": 213.0,
+   "regular_price": 369.0,
+   "deal_url": "https://www.amazon.in/dp/B0HGGM9JBX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41guEaRQShL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HGGM9JBXA15APWRK6P7LBV",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 84.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798742976667
+  },
+  {
+   "title": "Resistance Power Band Light Exercise",
+   "price": 36.0,
+   "regular_price": 68.0,
+   "deal_url": "https://www.amazon.in/dp/B01JEBV6PS?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xSYc1xmJL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B01JEBV6PSAXOGFIT0PZZ7G",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 88.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798742875856
+  },
+  {
+   "title": "Jack & Jones Men Slim Tshirt",
+   "price": 460.0,
+   "regular_price": 920.0,
+   "deal_url": "https://www.amazon.in/dp/B0DY1P7VVN?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41-orqStzFL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DY1P7VVNA1WYWER0W24N8S",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 86.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798742585720
+  },
   {
    "title": "CIR Adult Large Disposable Underpads 2-Pack",
    "price": 340.0,
@@ -44,7 +104,7 @@
    "discount_pct": 56,
    "is_lowest": true,
    "worth_score": 89.2,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798741924158
   },
   {
