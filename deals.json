@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T07:31:21.850625Z",
+ "fetched_at": "2026-12-31T07:32:28.697972Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "WROGN Men's Stainless Steel Watch",
+   "price": 623.0,
+   "regular_price": 3475.0,
+   "deal_url": "https://www.myntra.com/25806056",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/25806056/2023/11/10/44c88257-803b-4d92-94c6-3e131e02be111699576214767WROGNMenBlackDialGreyStrapsAnalogueWatchHOBWRG04141.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "25806056",
+   "discount_pct": 82,
+   "is_lowest": false,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798701911921
+  },
   {
    "title": "Amazon Basics Aluminium Tripod 35-125cm",
    "price": 255.0,
