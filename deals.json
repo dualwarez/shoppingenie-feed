@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T10:14:30.376902Z",
+ "fetched_at": "2026-12-31T10:16:35.836153Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Set Wet Perfume for 18ml",
-   "price": 50.0,
-   "regular_price": 99.0,
-   "deal_url": "https://www.amazon.in/dp/B0HK3HB3V7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41qDXzQ3qEL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HK3HB3V7A15APWRK6P7LBV",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 75.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798711492553
-  },
-  {
-   "title": "WROGN Men's Lenticular Sliders",
-   "price": 423.0,
-   "regular_price": 759.0,
-   "deal_url": "https://www.amazon.in/dp/B0GX163BH9?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21urtXdtgcL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GX163BH9A1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 84.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798711110993
-  },
   {
    "title": "TEMPERIA Hair Pins Women Girls 4pcs",
    "price": 75.0,
@@ -74,7 +44,7 @@
    "discount_pct": 70,
    "is_lowest": true,
    "worth_score": 93.5,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798710144524
   },
   {
@@ -301,6 +271,36 @@
    "worth_score": 77.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798703456276
+  },
+  {
+   "title": "Nivia Football Men Women Size 5",
+   "price": 438.0,
+   "regular_price": 639.0,
+   "deal_url": "https://www.amazon.in/dp/B0H6PSMZKF?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51MANj88NfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H6PSMZKFAXOGFIT0PZZ7G",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 82.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798703444237
+  },
+  {
+   "title": "RR Signature Exhaust Fan Male 100mm",
+   "price": 549.0,
+   "regular_price": 999.0,
+   "deal_url": "https://www.amazon.in/dp/B0C81Y3Y5W?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/218tfW6-LKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C81Y3Y5WAXOGFIT0PZZ7G",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798703049233
   }
  ]
 }
