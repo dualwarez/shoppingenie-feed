@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T19:46:42.009455Z",
+ "fetched_at": "2026-12-31T19:48:30.849073Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Flamingo Soft Collar Extra Large",
+   "price": 152.0,
+   "regular_price": 284.0,
+   "deal_url": "https://www.amazon.in/dp/B077PCDKPY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51lnQZYbnqL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B077PCDKPYA15APWRK6P7LBV",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 86.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798745616780
+  },
   {
    "title": "Amazon Basics Metal Organizer 2-Tier 40.9L",
    "price": 279.0,
@@ -14,7 +29,7 @@
    "discount_pct": 33,
    "is_lowest": true,
    "worth_score": 81.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798744436672
   },
   {
@@ -74,7 +89,7 @@
    "discount_pct": 47,
    "is_lowest": true,
    "worth_score": 83.5,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798743787262
   },
   {
@@ -104,7 +119,7 @@
    "discount_pct": 32,
    "is_lowest": true,
    "worth_score": 83.7,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798743625951
   },
   {
@@ -301,6 +316,21 @@
    "worth_score": 83.9,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798740989052
+  },
+  {
+   "title": "Crystal Teak Wood Steel Chopping Board",
+   "price": 383.0,
+   "regular_price": 919.0,
+   "deal_url": "https://www.amazon.in/dp/B0FCBPNHX7?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41tMInPozgL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FCBPNHX7AXOGFIT0PZZ7G",
+   "discount_pct": 58,
+   "is_lowest": true,
+   "worth_score": 87.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798740884768
   }
  ]
 }
