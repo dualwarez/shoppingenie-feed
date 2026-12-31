@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T19:44:30.055253Z",
+ "fetched_at": "2026-12-31T19:46:42.009455Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Flamingo Soft Collar Extra Large",
-   "price": 152.0,
-   "regular_price": 284.0,
-   "deal_url": "https://www.amazon.in/dp/B077PCDKPY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51lnQZYbnqL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B077PCDKPYA15APWRK6P7LBV",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 86.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798745616780
-  },
   {
    "title": "Amazon Basics Metal Organizer 2-Tier 40.9L",
    "price": 279.0,
@@ -89,7 +74,7 @@
    "discount_pct": 47,
    "is_lowest": true,
    "worth_score": 83.5,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798743787262
   },
   {
@@ -119,7 +104,7 @@
    "discount_pct": 32,
    "is_lowest": true,
    "worth_score": 83.7,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798743625951
   },
   {
@@ -301,6 +286,21 @@
    "worth_score": 93.5,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798741766989
+  },
+  {
+   "title": "ASUS Wireless Optical Mouse Ambidextrous",
+   "price": 349.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B0895XWJWK?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Gr2rQMl5L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0895XWJWKAJ6SIZC8YQDZX",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 83.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798740989052
   }
  ]
 }
