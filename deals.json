@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T17:38:29.315837Z",
+ "fetched_at": "2026-12-31T17:40:57.322020Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Royaloak Wooden Dressing Table with Stool",
+   "price": 17651.0,
+   "regular_price": 36023.0,
+   "deal_url": "https://www.amazon.in/dp/B0DDTD7TQB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41b3Odu6-WL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DDTD7TQBAXOGFIT0PZZ7G",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 84.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798737951715
+  },
   {
    "title": "Home Centre Quadro Queen Bed Storage",
    "price": 20412.0,
@@ -286,21 +301,6 @@
    "worth_score": 86.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798722506766
-  },
-  {
-   "title": "CELLMASTER Smartwatch Charger Cable Universal",
-   "price": 31.0,
-   "regular_price": 57.0,
-   "deal_url": "https://www.amazon.in/dp/B0DM2SPHZ3?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41MdopyyVfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DM2SPHZ3AJ6SIZC8YQDZX",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 84.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798722494011
   }
  ]
 }
