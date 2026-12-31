@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T06:34:41.357704Z",
+ "fetched_at": "2026-12-31T06:36:31.510722Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Signoraware Plastic Dinner Set 36pcs",
+   "price": 1471.0,
+   "regular_price": 2246.0,
+   "deal_url": "https://www.amazon.in/dp/B00JJH4CSG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51JQH3SamdL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00JJH4CSGAXOGFIT0PZZ7G",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 82.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798698469137
+  },
   {
    "title": "CELLO Glass Champagne Tumblers Set of 6 210ml",
    "price": 626.0,
