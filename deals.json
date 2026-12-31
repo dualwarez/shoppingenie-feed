@@ -1,52 +1,7 @@
 {
- "fetched_at": "2026-12-31T13:08:32.193509Z",
+ "fetched_at": "2026-12-31T13:11:00.875353Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Tosaa Non Stick Dosa Tawa 28cm",
-   "price": 889.0,
-   "regular_price": 1521.0,
-   "deal_url": "https://www.amazon.in/dp/B0GF2P1XS5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/214g-Oi-uZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GF2P1XS5AXOGFIT0PZZ7G",
-   "discount_pct": 42,
-   "is_lowest": false,
-   "worth_score": 81.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798722155985
-  },
-  {
-   "title": "Impakto Mens Spade Sneakers Casual Shoes",
-   "price": 657.0,
-   "regular_price": 1019.0,
-   "deal_url": "https://www.amazon.in/dp/B0F13P6PWJ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31kQFZB0wLL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F13P6PWJA1WYWER0W24N8S",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798721886516
-  },
-  {
-   "title": "Pintex Casual Trousers Men",
-   "price": 229.0,
-   "regular_price": 356.0,
-   "deal_url": "https://www.amazon.in/dp/B0GYJN5NCQ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wRIEA9vGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GYJN5NCQA1WYWER0W24N8S",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798721768302
-  },
   {
    "title": "RIVACASE Laptop Sleeve 13.3-14inch",
    "price": 221.0,
@@ -239,7 +194,7 @@
    "discount_pct": 41,
    "is_lowest": true,
    "worth_score": 83.7,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798717569581
   },
   {
@@ -316,6 +271,66 @@
    "worth_score": 86.6,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798715434940
+  },
+  {
+   "title": "Flomaster Seat Cover Set of 3",
+   "price": 513.0,
+   "regular_price": 1629.0,
+   "deal_url": "https://www.amazon.in/dp/B00V0AN254?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41O23Oj3yGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00V0AN254A2AL6IVND0I91F",
+   "discount_pct": 69,
+   "is_lowest": true,
+   "worth_score": 89.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798714833392
+  },
+  {
+   "title": "tu casa Wooden Night Lamp 13Inch",
+   "price": 817.0,
+   "regular_price": 1268.0,
+   "deal_url": "https://www.amazon.in/dp/B0DS87DBDV?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WBnc4LatL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DS87DBDVA2AL6IVND0I91F",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 82.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798714487260
+  },
+  {
+   "title": "Galaxy Home Decor Blackout 4ft Pack of 1",
+   "price": 99.0,
+   "regular_price": 309.0,
+   "deal_url": "https://www.amazon.in/dp/B0FQ5L2F67?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41JOUtU2yFL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FQ5L2F67A2AL6IVND0I91F",
+   "discount_pct": 68,
+   "is_lowest": true,
+   "worth_score": 89.5,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798713352167
+  },
+  {
+   "title": "Colorbar Vegan Nail Lacquer 8ml",
+   "price": 72.0,
+   "regular_price": 113.0,
+   "deal_url": "https://www.amazon.in/dp/B09SPYKLDK?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31gjwpF+DhL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09SPYKLDKA15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 80.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798713340512
   }
  ]
 }
