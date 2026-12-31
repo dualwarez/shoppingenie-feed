@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T11:18:29.184933Z",
+ "fetched_at": "2026-12-31T11:21:12.762061Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 89.9,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798706459017
-  },
-  {
-   "title": "Sedell Paris Foundation Brush",
-   "price": 339.0,
-   "regular_price": 899.0,
-   "deal_url": "https://www.amazon.in/dp/B0FMP7JVPV?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31qkpmMn6cL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FMP7JVPVA15APWRK6P7LBV",
-   "discount_pct": 62,
-   "is_lowest": true,
-   "worth_score": 83.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798705863453
-  },
-  {
-   "title": "ADIDAS Running Shoes Men",
-   "price": 1701.0,
-   "regular_price": 4599.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm6a997d02fb6ba?pid=SHOG4YNCJHJJRKDC&lid=LSTSHOG4YNCJHJJRKDCD45MVC&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/shoe/l/c/n/-original-imah852mybmewrzy.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "SHOG4YNCJHJJRKDCLSTSHOG4YNCJHJJRKDCD45MVC",
-   "discount_pct": 63,
-   "is_lowest": true,
-   "worth_score": 89.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798704891611
   }
  ]
 }
