@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T22:26:30.869621Z",
+ "fetched_at": "2026-12-31T22:28:26.796016Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -14,7 +14,7 @@
    "discount_pct": 43,
    "is_lowest": true,
    "worth_score": 82.8,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798748869466
   },
   {
@@ -109,16 +109,16 @@
   },
   {
    "title": "Flamingo Soft Collar Extra Large",
-   "price": 152.0,
+   "price": 143.0,
    "regular_price": 284.0,
    "deal_url": "https://www.amazon.in/dp/B077PCDKPY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/51lnQZYbnqL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B077PCDKPYA15APWRK6P7LBV",
-   "discount_pct": 46,
+   "discount_pct": 50,
    "is_lowest": true,
-   "worth_score": 86.2,
+   "worth_score": 87.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798745616780
   },
