@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T17:40:57.322020Z",
+ "fetched_at": "2026-12-31T17:42:27.308090Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Royaloak Wooden Dressing Table with Stool",
-   "price": 17651.0,
-   "regular_price": 36023.0,
-   "deal_url": "https://www.amazon.in/dp/B0DDTD7TQB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41b3Odu6-WL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DDTD7TQBAXOGFIT0PZZ7G",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 84.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798737951715
-  },
   {
    "title": "Home Centre Quadro Queen Bed Storage",
    "price": 20412.0,
@@ -196,6 +181,21 @@
    "worth_score": 85.2,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798727554285
+  },
+  {
+   "title": "Royaloak Wooden Dressing Table with Stool",
+   "price": 17651.0,
+   "regular_price": 36023.0,
+   "deal_url": "https://www.amazon.in/dp/B0DDTD7TQB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41b3Odu6-WL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DDTD7TQBAXOGFIT0PZZ7G",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 84.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798737951715
   },
   {
    "title": "Cult Steel Cycle Pump",
