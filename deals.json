@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T05:14:29.652479Z",
+ "fetched_at": "2026-12-31T05:16:32.069974Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,21 +183,6 @@
    "timestamp": 1798685918480
   },
   {
-   "title": "Prima Mega Plastic Cabinet Medium",
-   "price": 2884.0,
-   "regular_price": 7309.0,
-   "deal_url": "https://www.amazon.in/dp/B0C3J3W29W?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51Z7GZ99gBL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C3J3W29WAXOGFIT0PZZ7G",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 88.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798693312220
-  },
-  {
    "title": "The Pets Company Nail Clipper Small",
    "price": 117.0,
    "regular_price": 175.0,
@@ -301,6 +286,21 @@
    "worth_score": 82.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798683532935
+  },
+  {
+   "title": "ATTRO Glassox Glass Lunch Box 620ml",
+   "price": 255.0,
+   "regular_price": 399.0,
+   "deal_url": "https://www.amazon.in/dp/B0DNMR9FFJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/510r9WBNboL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DNMR9FFJAXOGFIT0PZZ7G",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 78.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798683149384
   }
  ]
 }
