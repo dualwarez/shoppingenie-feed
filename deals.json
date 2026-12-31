@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T07:04:31.143442Z",
+ "fetched_at": "2026-12-31T07:06:30.175372Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Boldfit Posture Corrector Belt",
-   "price": 299.0,
-   "regular_price": 399.0,
-   "deal_url": "https://www.amazon.in/dp/B0GHX848PP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/416yOjcuexL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GHX848PPA15APWRK6P7LBV",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798700082109
-  },
   {
    "title": "ABOUT SPACE King Size Frame 74inches",
    "price": 9787.0,
@@ -301,6 +286,36 @@
    "worth_score": 85.3,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798690709147
+  },
+  {
+   "title": "WROGN Men's Lace-up Sneakers",
+   "price": 554.0,
+   "regular_price": 1399.0,
+   "deal_url": "https://www.amazon.in/dp/B0GWZYKXCT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21DInBv1qTL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GWZYKXCTA1WYWER0W24N8S",
+   "discount_pct": 60,
+   "is_lowest": true,
+   "worth_score": 90.8,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798690688585
+  },
+  {
+   "title": "Solimo Stainless Lunch Set of 4 Pack 350ml",
+   "price": 341.0,
+   "regular_price": 557.0,
+   "deal_url": "https://www.amazon.in/dp/B0CYH5RXQ7?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41YFSKBZqrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CYH5RXQ7AXOGFIT0PZZ7G",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 82.4,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798690570077
   }
  ]
 }
