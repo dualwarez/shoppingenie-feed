@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T14:10:55.758698Z",
+ "fetched_at": "2026-12-31T14:12:27.051324Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Kingston 128GB microSD Card with Adapter",
-   "price": 1999.0,
-   "regular_price": 2900.0,
-   "deal_url": "https://www.amazon.in/dp/B0FCZTYSN6?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41yw1234wZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FCZTYSN6AJ6SIZC8YQDZX",
-   "discount_pct": 31,
-   "is_lowest": false,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798725563050
-  },
   {
    "title": "Tokyo Talkies Women Dress",
    "price": 192.0,
@@ -301,6 +286,21 @@
    "worth_score": 83.7,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798717569581
+  },
+  {
+   "title": "MILTON Steel Lunch Box Set, 6-Pack",
+   "price": 393.0,
+   "regular_price": 589.0,
+   "deal_url": "https://www.amazon.in/dp/B09N3FM2XH?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41VFGZ+ZRWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09N3FM2XHAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 75.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716883241
   }
  ]
 }
