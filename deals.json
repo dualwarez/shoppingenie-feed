@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T15:16:30.617338Z",
+ "fetched_at": "2026-12-31T15:18:43.419890Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "SKADIOO Digital TDS Meter",
+   "price": 99.0,
+   "regular_price": 155.0,
+   "deal_url": "https://www.amazon.in/dp/B0D83Z62D3?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31NxtQ-tzKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D83Z62D3AJ6SIZC8YQDZX",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 75.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798729910056
+  },
   {
    "title": "Gear Astro Cat Kids Backpack 19L",
    "price": 349.0,
@@ -183,21 +198,6 @@
    "timestamp": 1798722155985
   },
   {
-   "title": "SKADIOO Digital TDS Meter",
-   "price": 99.0,
-   "regular_price": 155.0,
-   "deal_url": "https://www.amazon.in/dp/B0D83Z62D3?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31NxtQ-tzKL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D83Z62D3AJ6SIZC8YQDZX",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 75.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798729910056
-  },
-  {
    "title": "Impakto Mens Spade Sneakers Casual Shoes",
    "price": 657.0,
    "regular_price": 1019.0,
@@ -301,6 +301,21 @@
    "worth_score": 80.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798720321181
+  },
+  {
+   "title": "MILTON Water Jug Plastic 1900ml",
+   "price": 233.0,
+   "regular_price": 385.0,
+   "deal_url": "https://www.amazon.in/dp/B0GC7JSWJM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41OZxFu70YL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GC7JSWJMAXOGFIT0PZZ7G",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798719594094
   }
  ]
 }
