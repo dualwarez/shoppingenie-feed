@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T04:20:58.899929Z",
+ "fetched_at": "2026-12-31T04:22:33.389015Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Spykar Men Sweatshirt",
-   "price": 782.0,
-   "regular_price": 1539.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGTW2M8N?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/11ZNTdwFk3L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGTW2M8NA1WYWER0W24N8S",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 84.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798690247530
-  },
   {
    "title": "STRIDERS XL Sandwich Box Kids",
    "price": 187.0,
@@ -301,6 +286,21 @@
    "worth_score": 80.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798679814079
+  },
+  {
+   "title": "Lux Nitro Men's Briefs Pack of 5",
+   "price": 340.0,
+   "regular_price": 746.0,
+   "deal_url": "https://www.amazon.in/dp/B0GSZ317RP?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41ZC8k0CLAL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GSZ317RPA1WYWER0W24N8S",
+   "discount_pct": 54,
+   "is_lowest": true,
+   "worth_score": 75.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798679666994
   }
  ]
 }
