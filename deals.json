@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T17:26:30.099733Z",
+ "fetched_at": "2026-12-31T17:28:26.374786Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Home Centre Quadro Queen Bed Storage",
-   "price": 20412.0,
-   "regular_price": 29399.0,
-   "deal_url": "https://www.amazon.in/dp/B08CDMVRG1?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41A32kCxGbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08CDMVRG1AXOGFIT0PZZ7G",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 78.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798736492357
-  },
   {
    "title": "Orient Electric Air Cooler 125L",
    "price": 8880.0,
@@ -301,6 +286,21 @@
    "worth_score": 84.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798722494011
+  },
+  {
+   "title": "Tosaa Non Stick Dosa Tawa 28cm",
+   "price": 889.0,
+   "regular_price": 1521.0,
+   "deal_url": "https://www.amazon.in/dp/B0GF2P1XS5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/214g-Oi-uZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GF2P1XS5AXOGFIT0PZZ7G",
+   "discount_pct": 42,
+   "is_lowest": false,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798722155985
   }
  ]
 }
