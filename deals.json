@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T12:44:29.164732Z",
+ "fetched_at": "2026-12-31T12:46:26.880332Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Crystal Plastic Quick Sprouter Standard",
+   "price": 189.0,
+   "regular_price": 281.0,
+   "deal_url": "https://www.amazon.in/dp/B00N30PG4O?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51DfFqwc9VL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00N30PG4OAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 80.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798720321181
+  },
   {
    "title": "MILTON Water Jug Plastic 1900ml",
    "price": 233.0,
@@ -286,21 +301,6 @@
    "worth_score": 82.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798712064885
-  },
-  {
-   "title": "Set Wet Perfume for 18ml",
-   "price": 50.0,
-   "regular_price": 99.0,
-   "deal_url": "https://www.amazon.in/dp/B0HK3HB3V7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41qDXzQ3qEL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HK3HB3V7A15APWRK6P7LBV",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 75.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798711492553
   }
  ]
 }
