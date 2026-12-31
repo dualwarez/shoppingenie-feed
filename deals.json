@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T12:12:33.480788Z",
+ "fetched_at": "2026-12-31T12:14:30.085439Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798713352167
   },
   {
+   "title": "haus & kinder Microfiber Double 1 Pack",
+   "price": 249.0,
+   "regular_price": 669.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm3dbbc7d9e58b1?pid=BDSHDU9MRSSWDGKA&lid=LSTBDSHDU9MRSSWDGKAG0DQUH&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/bedsheet/f/m/w/flora-fantasia-ultra-soft-double-microfiber-bedsheet-double-flat-enriched-0-original-imahhfa2skx2jcub.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "BDSHDU9MRSSWDGKALSTBDSHDU9MRSSWDGKAG0DQUH",
+   "discount_pct": 63,
+   "is_lowest": true,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798718765491
+  },
+  {
    "title": "Colorbar Vegan Nail Lacquer 8ml",
    "price": 72.0,
    "regular_price": 113.0,
@@ -286,21 +301,6 @@
    "worth_score": 94.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798710382113
-  },
-  {
-   "title": "Reebok Mens Sneakers",
-   "price": 1679.0,
-   "regular_price": 5529.0,
-   "deal_url": "https://www.amazon.in/dp/B0GP6VD2MN?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31BPDGy1iYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GP6VD2MNA1WYWER0W24N8S",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 93.5,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798710144524
   }
  ]
 }
