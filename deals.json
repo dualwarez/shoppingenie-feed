@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T05:44:28.222645Z",
+ "fetched_at": "2026-12-31T05:46:29.527415Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Razer Gaming Mouse, USB, Adult",
+   "price": 1399.0,
+   "regular_price": 4499.0,
+   "deal_url": "https://www.amazon.in/dp/B094Q1GJSD?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31hY1CQHShL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B094Q1GJSDAJ6SIZC8YQDZX",
+   "discount_pct": 69,
+   "is_lowest": true,
+   "worth_score": 93.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798694762190
+  },
   {
    "title": "PHILIPS LED Bulb B22 Pack of 2",
    "price": 131.0,
@@ -29,7 +44,7 @@
    "discount_pct": 42,
    "is_lowest": true,
    "worth_score": 84.4,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798694046116
   },
   {
@@ -181,21 +196,6 @@
    "worth_score": 84.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798690247530
-  },
-  {
-   "title": "Razer Gaming Mouse, USB, Adult",
-   "price": 1399.0,
-   "regular_price": 4499.0,
-   "deal_url": "https://www.amazon.in/dp/B094Q1GJSD?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31hY1CQHShL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B094Q1GJSDAJ6SIZC8YQDZX",
-   "discount_pct": 69,
-   "is_lowest": true,
-   "worth_score": 93.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798694762190
   },
   {
    "title": "STRIDERS XL Sandwich Box Kids",
