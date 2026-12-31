@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T08:31:28.141056Z",
+ "fetched_at": "2026-12-31T08:32:27.627456Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "ADIDAS Running Shoes Men",
+   "price": 1701.0,
+   "regular_price": 4599.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm6a997d02fb6ba?pid=SHOG4YNCJHJJRKDC&lid=LSTSHOG4YNCJHJJRKDCD45MVC&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/shoe/l/c/n/-original-imah852mybmewrzy.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "SHOG4YNCJHJJRKDCLSTSHOG4YNCJHJJRKDCD45MVC",
+   "discount_pct": 63,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798704891611
+  },
   {
    "title": "Game Wired Mouse USB 4-Button Ergonomic",
    "price": 120.0,
@@ -286,21 +301,6 @@
    "worth_score": 82.6,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798695771450
-  },
-  {
-   "title": "Solimo Photo Frames Set of 15",
-   "price": 705.0,
-   "regular_price": 1131.0,
-   "deal_url": "https://www.amazon.in/dp/B082L8N1BC?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51JA6y2h87L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B082L8N1BCA2AL6IVND0I91F",
-   "discount_pct": 38,
-   "is_lowest": false,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798695689865
   }
  ]
 }
