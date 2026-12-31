@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T02:31:20.517397Z",
+ "fetched_at": "2026-12-31T02:32:33.949312Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -316,96 +316,6 @@
    "worth_score": 78.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798655381728
-  },
-  {
-   "title": "Transformers Kids Bumblebee Action Figure 7-Inch",
-   "price": 576.0,
-   "regular_price": 799.0,
-   "deal_url": "https://www.amazon.in/dp/B0CBKR9MH9?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51Wf4q-Y70L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CBKR9MH9A2GTG1HPYW8M2P",
-   "discount_pct": 28,
-   "is_lowest": true,
-   "worth_score": 83.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798652937633
-  },
-  {
-   "title": "Dabur Dia Control Juice 500ML Pack",
-   "price": 150.0,
-   "regular_price": 249.0,
-   "deal_url": "https://www.amazon.in/dp/B0H69VGTZX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41aIFb0MXfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H69VGTZXA15APWRK6P7LBV",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 83.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798652103589
-  },
-  {
-   "title": "PEARLPET Plastic Storage Jars, 18-Pack 200ml",
-   "price": 442.0,
-   "regular_price": 1309.0,
-   "deal_url": "https://www.amazon.in/dp/B0FKGR3TFS?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41b-scdbCFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FKGR3TFSAXOGFIT0PZZ7G",
-   "discount_pct": 66,
-   "is_lowest": true,
-   "worth_score": 92.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798650569647
-  },
-  {
-   "title": "MILTON Copper Water Bottle 930ml",
-   "price": 813.0,
-   "regular_price": 1235.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGD6CG88?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Qs50zHKsL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGD6CG88AXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 76.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798650493813
-  },
-  {
-   "title": "Zima Leto Women’s Cotton Jumpsuit",
-   "price": 169.0,
-   "regular_price": 389.0,
-   "deal_url": "https://www.amazon.in/dp/B0F3J3KHG6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/416tFHhdIGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F3J3KHG6A1WYWER0W24N8S",
-   "discount_pct": 57,
-   "is_lowest": true,
-   "worth_score": 89.5,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798650008420
-  },
-  {
-   "title": "SIGNORA WARE Container Set, 1.1L, 2-Pack",
-   "price": 176.0,
-   "regular_price": 319.0,
-   "deal_url": "https://www.amazon.in/dp/B014R9WB06?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21m7e260nPL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B014R9WB06AXOGFIT0PZZ7G",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 85.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798648375934
   }
  ]
 }
