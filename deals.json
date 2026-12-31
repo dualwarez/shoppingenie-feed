@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T19:54:35.660641Z",
+ "fetched_at": "2026-12-31T19:56:28.066522Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Doms Pencil Box Pack of 50",
+   "price": 120.0,
+   "regular_price": 285.0,
+   "deal_url": "https://www.amazon.in/dp/B07D685SXH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41pA0B9xrXL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07D685SXHA1WYWER0W24N8S",
+   "discount_pct": 58,
+   "is_lowest": true,
+   "worth_score": 89.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798746236397
+  },
   {
    "title": "Flamingo Soft Collar Extra Large",
    "price": 152.0,
@@ -29,7 +44,7 @@
    "discount_pct": 33,
    "is_lowest": true,
    "worth_score": 81.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798744436672
   },
   {
@@ -168,6 +183,21 @@
    "timestamp": 1798743022112
   },
   {
+   "title": "Scorist Sunflower Seeds 500g Pack",
+   "price": 100.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0GFGMH1KG?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41vgOm5AjzL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GFGMH1KGA15APWRK6P7LBV",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 76.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798746606712
+  },
+  {
    "title": "Presto! Bamboo Kitchen Towels Pack of 2",
    "price": 213.0,
    "regular_price": 369.0,
@@ -271,51 +301,6 @@
    "worth_score": 79.6,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798741814995
-  },
-  {
-   "title": "Amazon Basics Electric Rice Cooker 1.8L",
-   "price": 956.0,
-   "regular_price": 2319.0,
-   "deal_url": "https://www.amazon.in/dp/B0CJF3YSM3?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31+t3Jd00VL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CJF3YSM3AXOGFIT0PZZ7G",
-   "discount_pct": 59,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798741783146
-  },
-  {
-   "title": "Amazon Basics 3 Burner Stove 5G",
-   "price": 1113.0,
-   "regular_price": 3278.0,
-   "deal_url": "https://www.amazon.in/dp/B0GFWVT1TZ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41UEXc1EKsL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GFWVT1TZAXOGFIT0PZZ7G",
-   "discount_pct": 66,
-   "is_lowest": true,
-   "worth_score": 93.5,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798741766989
-  },
-  {
-   "title": "ASUS Wireless Optical Mouse Ambidextrous",
-   "price": 349.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B0895XWJWK?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Gr2rQMl5L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0895XWJWKAJ6SIZC8YQDZX",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 83.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798740989052
   }
  ]
 }
