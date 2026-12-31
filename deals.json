@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T11:38:28.516981Z",
+ "fetched_at": "2026-12-31T11:40:55.478155Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "MILTON Steel Lunch Box Set, 6-Pack",
+   "price": 393.0,
+   "regular_price": 589.0,
+   "deal_url": "https://www.amazon.in/dp/B09N3FM2XH?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41VFGZ+ZRWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09N3FM2XHAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 75.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716883241
+  },
+  {
+   "title": "Puma Womens Shoes",
+   "price": 1803.0,
+   "regular_price": 3059.0,
+   "deal_url": "https://www.amazon.in/dp/B0FCGBGS65?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21rJpMPY-iL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FCGBGS65A1WYWER0W24N8S",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716878670
+  },
   {
    "title": "tu casa Cotton Flex Lamp 26Inch",
    "price": 249.0,
@@ -14,7 +44,7 @@
    "discount_pct": 40,
    "is_lowest": true,
    "worth_score": 79.0,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798716670478
   },
   {
