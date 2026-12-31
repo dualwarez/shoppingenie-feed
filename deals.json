@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T15:52:31.928507Z",
+ "fetched_at": "2026-12-31T15:54:44.028715Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,36 @@
    "worth_score": 84.2,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798720835299
+  },
+  {
+   "title": "RIVACASE Laptop Bag 15.6\" 15.6Inches",
+   "price": 524.0,
+   "regular_price": 2053.0,
+   "deal_url": "https://www.amazon.in/dp/B07Q6YBK93?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41jmAxeFQrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07Q6YBK93AJ6SIZC8YQDZX",
+   "discount_pct": 74,
+   "is_lowest": true,
+   "worth_score": 92.8,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798720828120
+  },
+  {
+   "title": "Crystal Plastic Quick Sprouter Standard",
+   "price": 189.0,
+   "regular_price": 281.0,
+   "deal_url": "https://www.amazon.in/dp/B00N30PG4O?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51DfFqwc9VL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00N30PG4OAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 80.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798720321181
   }
  ]
 }
