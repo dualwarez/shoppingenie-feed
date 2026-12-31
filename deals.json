@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T06:14:29.573581Z",
+ "fetched_at": "2026-12-31T06:16:32.169564Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Parachute Advansed Hair Growth Serum 30ml",
-   "price": 199.0,
-   "regular_price": 368.0,
-   "deal_url": "https://www.amazon.in/dp/B0FTZ1LRDV?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41oz7KJNxsL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FTZ1LRDVA15APWRK6P7LBV",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 85.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798696093535
-  },
-  {
-   "title": "Intex Swim Vest Child 2-4 Year",
-   "price": 131.0,
-   "regular_price": 222.0,
-   "deal_url": "https://www.amazon.in/dp/B00PJ96RJA?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41TpiZ0nNtL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00PJ96RJAA2GTG1HPYW8M2P",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 82.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798696029619
-  },
   {
    "title": "SIMPARTE Serving Tray Kids 2-Pack",
    "price": 79.0,
@@ -149,7 +119,7 @@
    "discount_pct": 64,
    "is_lowest": true,
    "worth_score": 90.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798693919241
   },
   {
@@ -254,7 +224,7 @@
    "discount_pct": 39,
    "is_lowest": true,
    "worth_score": 82.4,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798690570077
   },
   {
@@ -389,7 +359,7 @@
    "discount_pct": 48,
    "is_lowest": true,
    "worth_score": 80.4,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798685571959
   },
   {
@@ -421,6 +391,81 @@
    "worth_score": 89.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798684973918
+  },
+  {
+   "title": "Juarez Wireless Lavalier Microphone",
+   "price": 1149.0,
+   "regular_price": 1752.0,
+   "deal_url": "https://www.amazon.in/dp/B0F84C7BNN?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31iphUZiUGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F84C7BNNA1WYWER0W24N8S",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 81.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798684047640
+  },
+  {
+   "title": "Milton Stacko Plastic Container Set of 4",
+   "price": 556.0,
+   "regular_price": 849.0,
+   "deal_url": "https://www.amazon.in/dp/B0GM1H23ZV?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51xJTrdaQEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GM1H23ZVAXOGFIT0PZZ7G",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798683780749
+  },
+  {
+   "title": "CareFoam Cervical Memory Foam Pillow 3.5Inch",
+   "price": 435.0,
+   "regular_price": 683.0,
+   "deal_url": "https://www.amazon.in/dp/B0FM3BTMC2?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/517Zm7QSGbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FM3BTMC2A2AL6IVND0I91F",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 82.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798683532935
+  },
+  {
+   "title": "ATTRO Glassox Glass Lunch Box 620ml",
+   "price": 255.0,
+   "regular_price": 399.0,
+   "deal_url": "https://www.amazon.in/dp/B0DNMR9FFJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/510r9WBNboL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DNMR9FFJAXOGFIT0PZZ7G",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 78.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798683149384
+  },
+  {
+   "title": "Flamingo Knee Stabilizer Sleeve X-Large",
+   "price": 236.0,
+   "regular_price": 374.0,
+   "deal_url": "https://www.amazon.in/dp/B0CW3DV268?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31tWQu1mRpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CW3DV268A15APWRK6P7LBV",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 82.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798683090169
   }
  ]
 }
