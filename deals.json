@@ -1,7 +1,52 @@
 {
- "fetched_at": "2026-12-31T08:34:41.446224Z",
+ "fetched_at": "2026-12-31T08:36:26.949274Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Sedell Paris Foundation Brush",
+   "price": 339.0,
+   "regular_price": 899.0,
+   "deal_url": "https://www.amazon.in/dp/B0FMP7JVPV?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31qkpmMn6cL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FMP7JVPVA15APWRK6P7LBV",
+   "discount_pct": 62,
+   "is_lowest": true,
+   "worth_score": 83.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798705863453
+  },
+  {
+   "title": "ADIDAS Running Shoes Men",
+   "price": 1701.0,
+   "regular_price": 4599.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm6a997d02fb6ba?pid=SHOG4YNCJHJJRKDC&lid=LSTSHOG4YNCJHJJRKDCD45MVC&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/shoe/l/c/n/-original-imah852mybmewrzy.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "SHOG4YNCJHJJRKDCLSTSHOG4YNCJHJJRKDCD45MVC",
+   "discount_pct": 63,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798704891611
+  },
+  {
+   "title": "Game Wired Mouse USB 4-Button Ergonomic",
+   "price": 120.0,
+   "regular_price": 194.0,
+   "deal_url": "https://www.amazon.in/dp/B0FPDLH858?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31HrTq4mYML.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FPDLH858AJ6SIZC8YQDZX",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798704453628
+  },
   {
    "title": "GEONIX Portable Speaker 16W",
    "price": 1199.0,
@@ -89,7 +134,7 @@
    "discount_pct": 74,
    "is_lowest": true,
    "worth_score": 94.0,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798702450271
   },
   {
@@ -271,36 +316,6 @@
    "worth_score": 82.6,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798695771450
-  },
-  {
-   "title": "Solimo Photo Frames Set of 15",
-   "price": 705.0,
-   "regular_price": 1131.0,
-   "deal_url": "https://www.amazon.in/dp/B082L8N1BC?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51JA6y2h87L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B082L8N1BCA2AL6IVND0I91F",
-   "discount_pct": 38,
-   "is_lowest": false,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798695689865
-  },
-  {
-   "title": "Razer Gaming Mouse, USB, Adult",
-   "price": 1399.0,
-   "regular_price": 4499.0,
-   "deal_url": "https://www.amazon.in/dp/B094Q1GJSD?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31hY1CQHShL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B094Q1GJSDAJ6SIZC8YQDZX",
-   "discount_pct": 69,
-   "is_lowest": true,
-   "worth_score": 93.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798694762190
   }
  ]
 }
