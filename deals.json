@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T16:32:26.445855Z",
+ "fetched_at": "2026-12-31T16:34:26.240483Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Pintex Casual Trousers Men",
-   "price": 256.0,
-   "regular_price": 504.0,
-   "deal_url": "https://www.amazon.in/dp/B0GYJNBFLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31x7JXOC-uL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GYJNBFLYA1WYWER0W24N8S",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 87.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798733193726
-  },
   {
    "title": "Signoraware Copper Bottle Set, 5-Piece 900Ml",
    "price": 1310.0,
@@ -196,6 +181,21 @@
    "worth_score": 85.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798726097265
+  },
+  {
+   "title": "Pintex Casual Trousers Men",
+   "price": 256.0,
+   "regular_price": 504.0,
+   "deal_url": "https://www.amazon.in/dp/B0GYJNBFLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31x7JXOC-uL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GYJNBFLYA1WYWER0W24N8S",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798733193726
   },
   {
    "title": "Ant PC Shine20 Cleaner Kit",
