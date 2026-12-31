@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T15:08:30.739039Z",
+ "fetched_at": "2026-12-31T15:10:58.466683Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,81 @@
    "worth_score": 80.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798719594094
+  },
+  {
+   "title": "SJ Organics Neem Cake Enhancer Pack of 5",
+   "price": 242.0,
+   "regular_price": 399.0,
+   "deal_url": "https://www.amazon.in/dp/B0CZ6XM32G?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31SVbmJIrtL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CZ6XM32GA2AL6IVND0I91F",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.7,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798719344784
+  },
+  {
+   "title": "Puma Mens Sneakers",
+   "price": 1214.0,
+   "regular_price": 1744.0,
+   "deal_url": "https://www.amazon.in/dp/B0BFDZJR7W?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31i7iLT2RvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BFDZJR7WA1WYWER0W24N8S",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 79.0,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798719294703
+  },
+  {
+   "title": "haus & kinder Microfiber Double 1 Pack",
+   "price": 249.0,
+   "regular_price": 669.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm3dbbc7d9e58b1?pid=BDSHDU9MRSSWDGKA&lid=LSTBDSHDU9MRSSWDGKAG0DQUH&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/bedsheet/f/m/w/flora-fantasia-ultra-soft-double-microfiber-bedsheet-double-flat-enriched-0-original-imahhfa2skx2jcub.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "BDSHDU9MRSSWDGKALSTBDSHDU9MRSSWDGKAG0DQUH",
+   "discount_pct": 63,
+   "is_lowest": true,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798718765491
+  },
+  {
+   "title": "MILTON Water Jug 1900ml",
+   "price": 233.0,
+   "regular_price": 340.0,
+   "deal_url": "https://www.amazon.in/dp/B0GC5WHGBG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41lEs1JBYGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GC5WHGBGAXOGFIT0PZZ7G",
+   "discount_pct": 31,
+   "is_lowest": false,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798718415193
+  },
+  {
+   "title": "adidas Mens Running Shoe",
+   "price": 1080.0,
+   "regular_price": 1538.0,
+   "deal_url": "https://www.amazon.in/dp/B08CVGF164?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31me-vo5uQL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08CVGF164A1WYWER0W24N8S",
+   "discount_pct": 30,
+   "is_lowest": false,
+   "worth_score": 78.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798718397334
   }
  ]
 }
