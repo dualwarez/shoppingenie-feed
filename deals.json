@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T20:31:30.313356Z",
+ "fetched_at": "2026-12-31T20:32:26.595479Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Solo Memo White Small Pack of 2 3.7inch",
-   "price": 110.0,
-   "regular_price": 193.0,
-   "deal_url": "https://www.amazon.in/dp/B0D8LFYGLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31BjUzqPGaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D8LFYGLYA1WYWER0W24N8S",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 82.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798748869466
-  },
   {
    "title": "Philips Wiz LED Smart E27 6-Pack",
    "price": 2681.0,
@@ -196,6 +181,21 @@
    "worth_score": 83.5,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798743787262
+  },
+  {
+   "title": "Solo Memo White Small Pack of 2 3.7inch",
+   "price": 110.0,
+   "regular_price": 193.0,
+   "deal_url": "https://www.amazon.in/dp/B0D8LFYGLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31BjUzqPGaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D8LFYGLYA1WYWER0W24N8S",
+   "discount_pct": 43,
+   "is_lowest": true,
+   "worth_score": 82.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798748869466
   },
   {
    "title": "Dabur Coconut Oil 550ml",
