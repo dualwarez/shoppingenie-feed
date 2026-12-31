@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T07:26:30.626401Z",
+ "fetched_at": "2026-12-31T07:28:31.636300Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Amazon Basics Aluminium Tripod 35-125cm",
-   "price": 255.0,
-   "regular_price": 369.0,
-   "deal_url": "https://www.amazon.in/dp/B0DPGNMYV1?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Xrq2w6C8L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DPGNMYV1AJ6SIZC8YQDZX",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 80.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798701200454
-  },
   {
    "title": "Boldfit Posture Corrector Belt",
    "price": 299.0,
@@ -198,6 +183,21 @@
    "timestamp": 1798694357764
   },
   {
+   "title": "Amazon Basics Aluminium Tripod 35-125cm",
+   "price": 255.0,
+   "regular_price": 369.0,
+   "deal_url": "https://www.amazon.in/dp/B0DPGNMYV1?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Xrq2w6C8L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DPGNMYV1AJ6SIZC8YQDZX",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 80.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798701200454
+  },
+  {
    "title": "NMII Glass Women Girls 12 Set of 12",
    "price": 141.0,
    "regular_price": 243.0,
@@ -301,21 +301,6 @@
    "worth_score": 86.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798691675892
-  },
-  {
-   "title": "SignoraWare Stainless Steel Set 350ml Set of 4",
-   "price": 567.0,
-   "regular_price": 1144.0,
-   "deal_url": "https://www.amazon.in/dp/B0FQWJ4XVW?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41oUAUlQRNL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FQWJ4XVWAXOGFIT0PZZ7G",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 85.3,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798690709147
   }
  ]
 }
