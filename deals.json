@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T05:01:36.566549Z",
+ "fetched_at": "2026-12-31T05:02:47.460874Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "ATTRO Plastic Lunch Box Kids 1590ml",
+   "price": 159.0,
+   "regular_price": 289.0,
+   "deal_url": "https://www.amazon.in/dp/B0D4Z4JTLD?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41iSWbSth4L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D4Z4JTLDAXOGFIT0PZZ7G",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 85.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798692623121
+  },
   {
    "title": "Parachute Advansed Protein Shampoo 650ml",
    "price": 200.0,
@@ -59,7 +74,7 @@
    "discount_pct": 39,
    "is_lowest": true,
    "worth_score": 82.4,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798690570077
   },
   {
@@ -286,36 +301,6 @@
    "worth_score": 78.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798683149384
-  },
-  {
-   "title": "Flamingo Knee Stabilizer Sleeve X-Large",
-   "price": 236.0,
-   "regular_price": 374.0,
-   "deal_url": "https://www.amazon.in/dp/B0CW3DV268?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31tWQu1mRpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CW3DV268A15APWRK6P7LBV",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 82.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798683090169
-  },
-  {
-   "title": "Clay Craft Ceramic Dinner Set of 18 Pieces",
-   "price": 6524.0,
-   "regular_price": 11032.0,
-   "deal_url": "https://www.amazon.in/dp/B08MY4BMNB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41N0wgzXVzL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08MY4BMNBAXOGFIT0PZZ7G",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 84.0,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798682089804
   }
  ]
 }
