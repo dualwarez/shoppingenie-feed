@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T06:44:51.531133Z",
+ "fetched_at": "2026-12-31T06:46:43.162024Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 82.4,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798690570077
-  },
-  {
-   "title": "Spykar Men Sweatshirt",
-   "price": 782.0,
-   "regular_price": 1539.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGTW2M8N?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/11ZNTdwFk3L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGTW2M8NA1WYWER0W24N8S",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 84.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798690247530
   }
  ]
 }
