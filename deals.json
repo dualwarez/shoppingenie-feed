@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T22:56:26.284677Z",
+ "fetched_at": "2026-12-31T22:58:28.216517Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -169,16 +169,16 @@
   },
   {
    "title": "Scotch-Brite Mesh Scrub Net Scrubber",
-   "price": 211.0,
+   "price": 199.0,
    "regular_price": 369.0,
    "deal_url": "https://www.amazon.in/dp/B0FZTH464R?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41NKrE-x5LL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0FZTH464RAJ6SIZC8YQDZX",
-   "discount_pct": 43,
+   "discount_pct": 46,
    "is_lowest": true,
-   "worth_score": 85.0,
+   "worth_score": 86.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798744022240
   },
