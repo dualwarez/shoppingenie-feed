@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T20:24:26.242060Z",
+ "fetched_at": "2026-12-31T20:26:25.483570Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Philips Wiz LED Smart E27 6-Pack",
+   "price": 2681.0,
+   "regular_price": 3591.0,
+   "deal_url": "https://www.amazon.in/dp/B0BB25KXTB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51eE6z1+LeL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BB25KXTBA2AL6IVND0I91F",
+   "discount_pct": 25,
+   "is_lowest": true,
+   "worth_score": 77.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798748366009
+  },
+  {
+   "title": "ASUS Motherboard AMD Ryzen Desktop 192GB",
+   "price": 11652.0,
+   "regular_price": 17927.0,
+   "deal_url": "https://www.amazon.in/dp/B0DPLPL5KJ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/419pfkM22EL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DPLPL5KJAJ6SIZC8YQDZX",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 82.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798748238335
+  },
   {
    "title": "Wild Stone Edge Perfume Men 50ml",
    "price": 249.0,
