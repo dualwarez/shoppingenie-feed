@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T10:06:29.959651Z",
+ "fetched_at": "2026-12-31T10:08:27.814051Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "WROGN Men's Lenticular Sliders",
+   "price": 423.0,
+   "regular_price": 759.0,
+   "deal_url": "https://www.amazon.in/dp/B0GX163BH9?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21urtXdtgcL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GX163BH9A1WYWER0W24N8S",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 84.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798711110993
+  },
   {
    "title": "TEMPERIA Hair Pins Women Girls 4pcs",
    "price": 75.0,
@@ -286,21 +301,6 @@
    "worth_score": 82.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798703444237
-  },
-  {
-   "title": "RR Signature Exhaust Fan Male 100mm",
-   "price": 549.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B0C81Y3Y5W?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/218tfW6-LKL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C81Y3Y5WAXOGFIT0PZZ7G",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 84.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798703049233
   }
  ]
 }
