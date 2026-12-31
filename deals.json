@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T08:04:29.376184Z",
+ "fetched_at": "2026-12-31T08:06:30.271893Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "RR Signature Exhaust Fan Male 100mm",
+   "price": 549.0,
+   "regular_price": 999.0,
+   "deal_url": "https://www.amazon.in/dp/B0C81Y3Y5W?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/218tfW6-LKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C81Y3Y5WAXOGFIT0PZZ7G",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798703049233
+  },
+  {
+   "title": "Peppa Pig Kitchen Toy Unisex 3+",
+   "price": 205.0,
+   "regular_price": 798.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itme46c5a7954ce5?pid=DDHHYYERZBJDJHNH&lid=LSTDDHHYYERZBJDJHNH88OFNH&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/doll-doll-house/4/e/a/-original-imahcsjtzjjvdjev.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "DDHHYYERZBJDJHNHLSTDDHHYYERZBJDJHNH88OFNH",
+   "discount_pct": 74,
+   "is_lowest": true,
+   "worth_score": 94.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798702450271
+  },
   {
    "title": "Funskool Chu Parade Game Kids",
    "price": 141.0,
@@ -44,7 +74,7 @@
    "discount_pct": 31,
    "is_lowest": true,
    "worth_score": 80.3,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798701200454
   },
   {
@@ -271,36 +301,6 @@
    "worth_score": 90.3,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798693919241
-  },
-  {
-   "title": "Puma Men Sneakers",
-   "price": 1111.0,
-   "regular_price": 1973.0,
-   "deal_url": "https://www.amazon.in/dp/B0D6VR3S91?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31XIzH6IUaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D6VR3S91A1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 78.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798693886131
-  },
-  {
-   "title": "Prima Mega Plastic Cabinet Medium",
-   "price": 2884.0,
-   "regular_price": 7309.0,
-   "deal_url": "https://www.amazon.in/dp/B0C3J3W29W?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51Z7GZ99gBL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C3J3W29WAXOGFIT0PZZ7G",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 88.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798693312220
   }
  ]
 }
