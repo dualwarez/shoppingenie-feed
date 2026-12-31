@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T01:06:39.908899Z",
+ "fetched_at": "2026-12-31T01:08:30.194566Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -14,12 +14,12 @@
    "discount_pct": 51,
    "is_lowest": true,
    "worth_score": 85.3,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798677191395
   },
   {
    "title": "Crompton LED Strip Light, 5m, Pack of 10",
-   "price": 292.0,
+   "price": 1630.0,
    "regular_price": 3780.0,
    "deal_url": "https://www.amazon.in/dp/B0B6FGZ2TY?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41JOMptIBmL.jpg",
