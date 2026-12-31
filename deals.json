@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T18:56:25.788879Z",
+ "fetched_at": "2026-12-31T18:58:31.708876Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,66 +301,6 @@
    "worth_score": 87.2,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798733193726
-  },
-  {
-   "title": "Signoraware Copper Bottle Set, 5-Piece 900Ml",
-   "price": 1310.0,
-   "regular_price": 2539.0,
-   "deal_url": "https://www.amazon.in/dp/B07548QSVR?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Ozo50iR0L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07548QSVRAXOGFIT0PZZ7G",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 87.3,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798732347721
-  },
-  {
-   "title": "Ferrero Rocher Dark Chocolate Tablets Pack",
-   "price": 303.0,
-   "regular_price": 411.0,
-   "deal_url": "https://www.amazon.in/dp/B09D9NX13D?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41psbIlamaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09D9NX13DA15APWRK6P7LBV",
-   "discount_pct": 26,
-   "is_lowest": true,
-   "worth_score": 75.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798731914007
-  },
-  {
-   "title": "Oshea EDP Perfume Women 100ml",
-   "price": 275.0,
-   "regular_price": 377.0,
-   "deal_url": "https://www.amazon.in/dp/B0FZKQQRPH?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41N0dCjb4PL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FZKQQRPHA15APWRK6P7LBV",
-   "discount_pct": 27,
-   "is_lowest": false,
-   "worth_score": 75.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798731669491
-  },
-  {
-   "title": "RARE RABBIT Men's Cotton Blend Shorts",
-   "price": 481.0,
-   "regular_price": 859.0,
-   "deal_url": "https://www.amazon.in/dp/B0G6YY7FYZ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/315aHMu5dvL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G6YY7FYZA1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 87.7,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798730329185
   }
  ]
 }
