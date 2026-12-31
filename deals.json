@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T06:54:30.955885Z",
+ "fetched_at": "2026-12-31T06:56:29.630075Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -209,7 +209,7 @@
    "discount_pct": 64,
    "is_lowest": true,
    "worth_score": 90.3,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798693919241
   },
   {
@@ -316,126 +316,6 @@
    "worth_score": 82.4,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798690570077
-  },
-  {
-   "title": "Spykar Men Sweatshirt",
-   "price": 782.0,
-   "regular_price": 1539.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGTW2M8N?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/11ZNTdwFk3L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGTW2M8NA1WYWER0W24N8S",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 84.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798690247530
-  },
-  {
-   "title": "STRIDERS XL Sandwich Box Kids",
-   "price": 187.0,
-   "regular_price": 288.0,
-   "deal_url": "https://www.amazon.in/dp/B0FZKBLJXS?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51U2Y-TXXML.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FZKBLJXSA2GTG1HPYW8M2P",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 81.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798689722918
-  },
-  {
-   "title": "Larah Borosil Opalware Dinner Set 27pc",
-   "price": 1581.0,
-   "regular_price": 2525.0,
-   "deal_url": "https://www.amazon.in/dp/B0824FTQK2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41t1CilqHnL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0824FTQK2AXOGFIT0PZZ7G",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 83.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798688762240
-  },
-  {
-   "title": "Antina Skipping Rope Adjustable",
-   "price": 69.0,
-   "regular_price": 233.0,
-   "deal_url": "https://www.amazon.in/dp/B0HCL6RGBX?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41uK7Fjhv-L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HCL6RGBXAXOGFIT0PZZ7G",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 86.8,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798688171317
-  },
-  {
-   "title": "Wildcraft Men’s Regular Fit Shorts",
-   "price": 344.0,
-   "regular_price": 583.0,
-   "deal_url": "https://www.amazon.in/dp/B0FRSQGHV2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/315qR5qfR6L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FRSQGHV2A1WYWER0W24N8S",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 84.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798687468132
-  },
-  {
-   "title": "Pureit Max Water Purifier 10L",
-   "price": 7999.0,
-   "regular_price": 11000.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm7f39a109128ae?pid=WAPFSKAFTNGVZA6F&lid=LSTWAPFSKAFTNGVZA6FRFFKSI&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/water-purifier/0/e/z/-original-imahba3zczqycdcs.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "WAPFSKAFTNGVZA6FLSTWAPFSKAFTNGVZA6FRFFKSI",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 84.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798686662071
-  },
-  {
-   "title": "zaxty Memory Foam Car Pillow 2-Pack",
-   "price": 516.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B0CJSRG3K6?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51+Ka9dR8zL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CJSRG3K6A2AL6IVND0I91F",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 85.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798685918480
-  },
-  {
-   "title": "The Pets Company Nail Clipper Small",
-   "price": 117.0,
-   "regular_price": 175.0,
-   "deal_url": "https://www.amazon.in/dp/B07CNZGX6Y?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31CqQVZ8hbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07CNZGX6YA2AL6IVND0I91F",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 78.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798685582954
   }
  ]
 }
