@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T17:52:29.661964Z",
+ "fetched_at": "2026-12-31T17:54:29.858881Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Milton Kids Water Bottle 520ml",
-   "price": 230.0,
-   "regular_price": 350.0,
-   "deal_url": "https://www.amazon.in/dp/B07PBBCZKW?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41FC0ePjK7L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07PBBCZKWAXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": false,
-   "worth_score": 79.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798738910019
-  },
-  {
-   "title": "MILTON Water Bottle 1L Pack of 6",
-   "price": 198.0,
-   "regular_price": 375.0,
-   "deal_url": "https://www.amazon.in/dp/B0FLPT5LJ1?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41-ux4Z8FbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FLPT5LJ1AXOGFIT0PZZ7G",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 85.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798738738236
-  },
   {
    "title": "Royaloak Wooden Dressing Table with Stool",
    "price": 17651.0,
@@ -301,6 +271,51 @@
    "worth_score": 82.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798725563050
+  },
+  {
+   "title": "Tokyo Talkies Women Dress",
+   "price": 192.0,
+   "regular_price": 349.0,
+   "deal_url": "https://www.amazon.in/dp/B0F4FWYWYS?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41jus1UGJYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F4FWYWYSA1WYWER0W24N8S",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 84.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798723095653
+  },
+  {
+   "title": "Attro Divine Lunch Box Kids 590ml",
+   "price": 93.0,
+   "regular_price": 175.0,
+   "deal_url": "https://www.amazon.in/dp/B0C9PYMXGL?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41hC4TgJ7gL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C9PYMXGLAXOGFIT0PZZ7G",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798722506766
+  },
+  {
+   "title": "CELLMASTER Smartwatch Charger Cable Universal",
+   "price": 31.0,
+   "regular_price": 57.0,
+   "deal_url": "https://www.amazon.in/dp/B0DM2SPHZ3?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41MdopyyVfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DM2SPHZ3AJ6SIZC8YQDZX",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798722494011
   }
  ]
 }
