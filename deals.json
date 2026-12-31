@@ -1,52 +1,7 @@
 {
- "fetched_at": "2026-12-31T02:18:29.639513Z",
+ "fetched_at": "2026-12-31T02:21:00.175693Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "ATTRO Glassox Glass Lunch Box 620ml",
-   "price": 255.0,
-   "regular_price": 399.0,
-   "deal_url": "https://www.amazon.in/dp/B0DNMR9FFJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/510r9WBNboL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DNMR9FFJAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 78.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798683149384
-  },
-  {
-   "title": "Flamingo Knee Stabilizer Sleeve X-Large",
-   "price": 236.0,
-   "regular_price": 374.0,
-   "deal_url": "https://www.amazon.in/dp/B0CW3DV268?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31tWQu1mRpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CW3DV268A15APWRK6P7LBV",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 82.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798683090169
-  },
-  {
-   "title": "Clay Craft Ceramic Dinner Set of 18 Pieces",
-   "price": 6524.0,
-   "regular_price": 11032.0,
-   "deal_url": "https://www.amazon.in/dp/B08MY4BMNB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41N0wgzXVzL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08MY4BMNBAXOGFIT0PZZ7G",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 84.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798682089804
-  },
   {
    "title": "Stoa Paris Queen Bedsheet Set, 2pc",
    "price": 999.0,
@@ -74,7 +29,7 @@
    "discount_pct": 74,
    "is_lowest": true,
    "worth_score": 88.0,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798680162874
   },
   {
@@ -119,7 +74,7 @@
    "discount_pct": 60,
    "is_lowest": true,
    "worth_score": 90.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798679573302
   },
   {
@@ -301,6 +256,51 @@
    "worth_score": 76.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798655926753
+  },
+  {
+   "title": "Milton Thermosteel Water Bottle 180ml",
+   "price": 350.0,
+   "regular_price": 560.0,
+   "deal_url": "https://www.amazon.in/dp/B0GRG7BYX9?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/3173YBuEznL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GRG7BYX9AXOGFIT0PZZ7G",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798655784742
+  },
+  {
+   "title": "Panasonic LED Downlight, 2-Pack 3W",
+   "price": 183.0,
+   "regular_price": 319.0,
+   "deal_url": "https://www.amazon.in/dp/B0HBKFCF3N?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21O4BcwAHsL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HBKFCF3NA2AL6IVND0I91F",
+   "discount_pct": 43,
+   "is_lowest": true,
+   "worth_score": 82.7,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798655667569
+  },
+  {
+   "title": "tu casa Fabric Pendant Light Brown",
+   "price": 379.0,
+   "regular_price": 713.0,
+   "deal_url": "https://www.amazon.in/dp/B07RYL18FX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41KdxW3hk3L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07RYL18FXA2AL6IVND0I91F",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.3,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798655655561
   }
  ]
 }
