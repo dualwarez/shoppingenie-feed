@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T07:21:02.509710Z",
+ "fetched_at": "2026-12-31T07:22:29.738711Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -134,7 +134,7 @@
    "discount_pct": 39,
    "is_lowest": true,
    "worth_score": 82.6,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798695771450
   },
   {
