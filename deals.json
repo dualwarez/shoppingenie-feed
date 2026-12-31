@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T16:26:42.476964Z",
+ "fetched_at": "2026-12-31T16:28:25.213072Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Pintex Casual Trousers Men",
+   "price": 256.0,
+   "regular_price": 504.0,
+   "deal_url": "https://www.amazon.in/dp/B0GYJNBFLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31x7JXOC-uL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GYJNBFLYA1WYWER0W24N8S",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798733193726
+  },
   {
    "title": "Signoraware Copper Bottle Set, 5-Piece 900Ml",
    "price": 1310.0,
@@ -286,21 +301,6 @@
    "worth_score": 81.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798721886516
-  },
-  {
-   "title": "Pintex Casual Trousers Men",
-   "price": 229.0,
-   "regular_price": 356.0,
-   "deal_url": "https://www.amazon.in/dp/B0GYJN5NCQ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wRIEA9vGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GYJN5NCQA1WYWER0W24N8S",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798721768302
   }
  ]
 }
