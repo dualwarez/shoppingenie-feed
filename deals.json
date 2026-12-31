@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T07:18:32.249393Z",
+ "fetched_at": "2026-12-31T07:21:02.509710Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Amazon Basics Aluminium Tripod 35-125cm",
-   "price": 255.0,
-   "regular_price": 369.0,
-   "deal_url": "https://www.amazon.in/dp/B0DPGNMYV1?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Xrq2w6C8L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DPGNMYV1AJ6SIZC8YQDZX",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 80.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798701200454
-  },
   {
    "title": "Boldfit Posture Corrector Belt",
    "price": 299.0,
@@ -316,21 +301,6 @@
    "worth_score": 85.3,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798690709147
-  },
-  {
-   "title": "WROGN Men's Lace-up Sneakers",
-   "price": 554.0,
-   "regular_price": 1399.0,
-   "deal_url": "https://www.amazon.in/dp/B0GWZYKXCT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21DInBv1qTL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GWZYKXCTA1WYWER0W24N8S",
-   "discount_pct": 60,
-   "is_lowest": true,
-   "worth_score": 90.8,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798690688585
   }
  ]
 }
