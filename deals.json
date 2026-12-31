@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T11:44:35.851846Z",
+ "fetched_at": "2026-12-31T11:46:34.557054Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Kinetik Men Perfume 100ml",
-   "price": 113.0,
-   "regular_price": 349.0,
-   "deal_url": "https://www.amazon.in/dp/B0GTRJJWMP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51jcTLIxt4L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GTRJJWMPA15APWRK6P7LBV",
-   "discount_pct": 68,
-   "is_lowest": true,
-   "worth_score": 86.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798715434940
-  },
   {
    "title": "Flomaster Seat Cover Set of 3",
    "price": 513.0,
@@ -301,6 +286,21 @@
    "worth_score": 87.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798706866511
+  },
+  {
+   "title": "Razer Streaming Webcam",
+   "price": 1776.0,
+   "regular_price": 3999.0,
+   "deal_url": "https://www.amazon.in/dp/B076QK6489?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31T6GgAUwXL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B076QK6489AJ6SIZC8YQDZX",
+   "discount_pct": 56,
+   "is_lowest": true,
+   "worth_score": 89.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798706459017
   }
  ]
 }
