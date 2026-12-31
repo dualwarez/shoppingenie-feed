@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T19:50:54.108062Z",
+ "fetched_at": "2026-12-31T19:52:25.625871Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Doms Pencil Box Pack of 50",
+   "price": 120.0,
+   "regular_price": 285.0,
+   "deal_url": "https://www.amazon.in/dp/B07D685SXH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41pA0B9xrXL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07D685SXHA1WYWER0W24N8S",
+   "discount_pct": 58,
+   "is_lowest": true,
+   "worth_score": 89.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798746236397
+  },
   {
    "title": "Flamingo Soft Collar Extra Large",
    "price": 152.0,
@@ -181,21 +196,6 @@
    "worth_score": 84.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798742976667
-  },
-  {
-   "title": "Doms Pencil Box Pack of 50",
-   "price": 120.0,
-   "regular_price": 285.0,
-   "deal_url": "https://www.amazon.in/dp/B07D685SXH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41pA0B9xrXL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07D685SXHA1WYWER0W24N8S",
-   "discount_pct": 58,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798746236397
   },
   {
    "title": "Resistance Power Band Light Exercise",
