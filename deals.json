@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T11:26:29.276042Z",
+ "fetched_at": "2026-12-31T11:28:31.032430Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Kinetik Men Perfume 100ml",
-   "price": 113.0,
-   "regular_price": 349.0,
-   "deal_url": "https://www.amazon.in/dp/B0GTRJJWMP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51jcTLIxt4L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GTRJJWMPA15APWRK6P7LBV",
-   "discount_pct": 68,
-   "is_lowest": true,
-   "worth_score": 86.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798715434940
-  },
   {
    "title": "Flomaster Seat Cover Set of 3",
    "price": 513.0,
@@ -196,6 +181,21 @@
    "worth_score": 84.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798709866104
+  },
+  {
+   "title": "Kinetik Men Perfume 100ml",
+   "price": 113.0,
+   "regular_price": 349.0,
+   "deal_url": "https://www.amazon.in/dp/B0GTRJJWMP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51jcTLIxt4L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GTRJJWMPA15APWRK6P7LBV",
+   "discount_pct": 68,
+   "is_lowest": true,
+   "worth_score": 86.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798715434940
   },
   {
    "title": "Amazon Brand Symbol Men's Bomber 2XL",
