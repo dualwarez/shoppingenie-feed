@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T02:54:47.572407Z",
+ "fetched_at": "2026-12-31T02:56:29.986762Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Clazkit Dinosaur Lunch Box, 1120ml,",
-   "price": 377.0,
-   "regular_price": 542.0,
-   "deal_url": "https://www.amazon.in/dp/B0G2H2X71B?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41ITBWJ0biL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G2H2X71BAXOGFIT0PZZ7G",
-   "discount_pct": 30,
-   "is_lowest": true,
-   "worth_score": 80.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798685003673
-  },
-  {
-   "title": "Noble Monk Men's Cotton Polo T-Shirt",
-   "price": 221.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B0D6BLKCHT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41DXmotovpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D6BLKCHTA1WYWER0W24N8S",
-   "discount_pct": 78,
-   "is_lowest": true,
-   "worth_score": 89.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798684973918
-  },
   {
    "title": "Juarez Wireless Lavalier Microphone",
    "price": 1149.0,
@@ -301,6 +271,36 @@
    "worth_score": 85.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798660926576
+  },
+  {
+   "title": "BOROSIL Kulhad Cup Set of 6 pcs 200ml",
+   "price": 309.0,
+   "regular_price": 685.0,
+   "deal_url": "https://www.amazon.in/dp/B0FG367Z4M?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41ccp3YSYrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FG367Z4MAXOGFIT0PZZ7G",
+   "discount_pct": 55,
+   "is_lowest": true,
+   "worth_score": 88.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798660299917
+  },
+  {
+   "title": "Lifelong Oatmeal Mug, 430ml, 1 Pack",
+   "price": 217.0,
+   "regular_price": 299.0,
+   "deal_url": "https://www.amazon.in/dp/B0FJ8C51JM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31sJ1WSpcHL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FJ8C51JMAXOGFIT0PZZ7G",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.1,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798660053559
   }
  ]
 }
