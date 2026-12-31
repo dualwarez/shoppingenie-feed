@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T11:16:39.117176Z",
+ "fetched_at": "2026-12-31T11:18:29.184933Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Flomaster Seat Cover Set of 3",
+   "price": 513.0,
+   "regular_price": 1629.0,
+   "deal_url": "https://www.amazon.in/dp/B00V0AN254?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41O23Oj3yGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00V0AN254A2AL6IVND0I91F",
+   "discount_pct": 69,
+   "is_lowest": true,
+   "worth_score": 89.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798714833392
+  },
+  {
+   "title": "tu casa Wooden Night Lamp 13Inch",
+   "price": 817.0,
+   "regular_price": 1268.0,
+   "deal_url": "https://www.amazon.in/dp/B0DS87DBDV?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WBnc4LatL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DS87DBDVA2AL6IVND0I91F",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 82.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798714487260
+  },
   {
    "title": "Galaxy Home Decor Blackout 4ft Pack of 1",
    "price": 99.0,
