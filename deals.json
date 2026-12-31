@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T11:36:33.473180Z",
+ "fetched_at": "2026-12-31T11:38:28.516981Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "tu casa Cotton Flex Lamp 26Inch",
+   "price": 249.0,
+   "regular_price": 415.0,
+   "deal_url": "https://www.amazon.in/dp/B08D44R62D?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/211d8uUJW5L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08D44R62DA2AL6IVND0I91F",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 79.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716670478
+  },
+  {
+   "title": "Cello Melamine Mugs Set of 4 200ml",
+   "price": 322.0,
+   "regular_price": 485.0,
+   "deal_url": "https://www.amazon.in/dp/B07XY51NZQ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31-KYx7btaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07XY51NZQAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 81.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798716364698
+  },
   {
    "title": "Kinetik Men Perfume 100ml",
    "price": 113.0,
@@ -59,7 +89,7 @@
    "discount_pct": 68,
    "is_lowest": true,
    "worth_score": 89.5,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798713352167
   },
   {
