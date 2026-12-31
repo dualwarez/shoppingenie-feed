@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T20:12:26.531763Z",
+ "fetched_at": "2026-12-31T20:14:29.421437Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -29,7 +29,7 @@
    "discount_pct": 33,
    "is_lowest": true,
    "worth_score": 81.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798744436672
   },
   {
@@ -301,21 +301,6 @@
    "worth_score": 93.5,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798741766989
-  },
-  {
-   "title": "ASUS Wireless Optical Mouse Ambidextrous",
-   "price": 349.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B0895XWJWK?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Gr2rQMl5L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0895XWJWKAJ6SIZC8YQDZX",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 83.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798740989052
   }
  ]
 }
