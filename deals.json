@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T15:56:39.088416Z",
+ "fetched_at": "2026-12-31T15:58:30.754439Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Signoraware Copper Bottle Set, 5-Piece 900Ml",
-   "price": 1310.0,
-   "regular_price": 2539.0,
-   "deal_url": "https://www.amazon.in/dp/B07548QSVR?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Ozo50iR0L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07548QSVRAXOGFIT0PZZ7G",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 87.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798732347721
-  },
   {
    "title": "Ferrero Rocher Dark Chocolate Tablets Pack",
    "price": 303.0,
@@ -301,6 +286,21 @@
    "worth_score": 81.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798721768302
+  },
+  {
+   "title": "RIVACASE Laptop Sleeve 13.3-14inch",
+   "price": 221.0,
+   "regular_price": 735.0,
+   "deal_url": "https://www.amazon.in/dp/B07Q9PLW49?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41+PRd+hL2L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07Q9PLW49AJ6SIZC8YQDZX",
+   "discount_pct": 70,
+   "is_lowest": true,
+   "worth_score": 81.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798721119244
   }
  ]
 }
