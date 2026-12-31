@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T17:24:26.180252Z",
+ "fetched_at": "2026-12-31T17:26:30.099733Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 84.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798722494011
-  },
-  {
-   "title": "Tosaa Non Stick Dosa Tawa 28cm",
-   "price": 889.0,
-   "regular_price": 1521.0,
-   "deal_url": "https://www.amazon.in/dp/B0GF2P1XS5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/214g-Oi-uZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GF2P1XS5AXOGFIT0PZZ7G",
-   "discount_pct": 42,
-   "is_lowest": false,
-   "worth_score": 81.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798722155985
   }
  ]
 }
