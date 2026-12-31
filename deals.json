@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T06:58:26.414865Z",
+ "fetched_at": "2026-12-31T07:01:38.186881Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "ABOUT SPACE King Size Frame 74inches",
+   "price": 9787.0,
+   "regular_price": 13749.0,
+   "deal_url": "https://www.amazon.in/dp/B0GQC59CJ1?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51WqveSkCtL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GQC59CJ1AXOGFIT0PZZ7G",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 80.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798699485014
+  },
   {
    "title": "Signoraware Plastic Dinner Set 36pcs",
    "price": 1471.0,
@@ -286,21 +301,6 @@
    "worth_score": 90.8,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798690688585
-  },
-  {
-   "title": "Solimo Stainless Lunch Set of 4 Pack 350ml",
-   "price": 341.0,
-   "regular_price": 557.0,
-   "deal_url": "https://www.amazon.in/dp/B0CYH5RXQ7?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YFSKBZqrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CYH5RXQ7AXOGFIT0PZZ7G",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 82.4,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798690570077
   }
  ]
 }
