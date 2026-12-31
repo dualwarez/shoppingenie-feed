@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T08:44:28.382243Z",
+ "fetched_at": "2026-12-31T08:46:33.735690Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Sedell Paris Foundation Brush",
+   "price": 339.0,
+   "regular_price": 899.0,
+   "deal_url": "https://www.amazon.in/dp/B0FMP7JVPV?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31qkpmMn6cL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FMP7JVPVA15APWRK6P7LBV",
+   "discount_pct": 62,
+   "is_lowest": true,
+   "worth_score": 83.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798705863453
+  },
   {
    "title": "ADIDAS Running Shoes Men",
    "price": 1701.0,
@@ -29,7 +44,7 @@
    "discount_pct": 38,
    "is_lowest": true,
    "worth_score": 81.6,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798704453628
   },
   {
@@ -286,21 +301,6 @@
    "worth_score": 75.4,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798695797441
-  },
-  {
-   "title": "KOSBINS Plastic Dustbin 60L",
-   "price": 1210.0,
-   "regular_price": 1969.0,
-   "deal_url": "https://www.amazon.in/dp/B0FFMTNT76?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/3106jfw-ydL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FFMTNT76AJ6SIZC8YQDZX",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 82.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798695771450
   }
  ]
 }
