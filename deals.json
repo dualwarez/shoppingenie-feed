@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T14:34:31.100971Z",
+ "fetched_at": "2026-12-31T14:36:33.887997Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Cult Steel Cycle Pump",
+   "price": 449.0,
+   "regular_price": 799.0,
+   "deal_url": "https://www.amazon.in/dp/B0HNK6ND27?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21nAdsxrJCL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HNK6ND27AXOGFIT0PZZ7G",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798727474829
+  },
+  {
+   "title": "Amazon Basics A4 Magnetic Clip Folder",
+   "price": 162.0,
+   "regular_price": 251.0,
+   "deal_url": "https://www.amazon.in/dp/B0D6V8HSJV?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Mbw5yFlNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D6V8HSJVAJ6SIZC8YQDZX",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798727031241
+  },
   {
    "title": "Kenneth Cole Men's Watch",
    "price": 2148.0,
@@ -239,7 +269,7 @@
    "discount_pct": 39,
    "is_lowest": true,
    "worth_score": 83.7,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798719344784
   },
   {
@@ -286,51 +316,6 @@
    "worth_score": 80.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798718415193
-  },
-  {
-   "title": "adidas Mens Running Shoe",
-   "price": 1080.0,
-   "regular_price": 1538.0,
-   "deal_url": "https://www.amazon.in/dp/B08CVGF164?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31me-vo5uQL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08CVGF164A1WYWER0W24N8S",
-   "discount_pct": 30,
-   "is_lowest": false,
-   "worth_score": 78.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798718397334
-  },
-  {
-   "title": "CELLO Foldable Plastic Cabinet 4 Tier",
-   "price": 2258.0,
-   "regular_price": 4444.0,
-   "deal_url": "https://www.amazon.in/dp/B0GD7LR77R?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41oX0Fcl6nL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GD7LR77RA2AL6IVND0I91F",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 84.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798718377923
-  },
-  {
-   "title": "Reebok Men's Running Shoes",
-   "price": 1500.0,
-   "regular_price": 2541.0,
-   "deal_url": "https://www.amazon.in/dp/B0GS4Q1N2D?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21FR5P5XdZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GS4Q1N2DA1WYWER0W24N8S",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 83.7,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798717569581
   }
  ]
 }
