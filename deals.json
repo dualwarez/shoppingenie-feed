@@ -1,7 +1,52 @@
 {
- "fetched_at": "2026-12-31T05:36:32.253692Z",
+ "fetched_at": "2026-12-31T05:38:29.686196Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Razer Gaming Mouse, USB, Adult",
+   "price": 1399.0,
+   "regular_price": 4499.0,
+   "deal_url": "https://www.amazon.in/dp/B094Q1GJSD?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31hY1CQHShL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B094Q1GJSDAJ6SIZC8YQDZX",
+   "discount_pct": 69,
+   "is_lowest": true,
+   "worth_score": 93.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798694762190
+  },
+  {
+   "title": "PHILIPS LED Bulb B22 Pack of 2",
+   "price": 131.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B016W0ZY8O?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41I6n-eeRrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B016W0ZY8OA2AL6IVND0I91F",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798694357764
+  },
+  {
+   "title": "NMII Glass Women Girls 12 Set of 12",
+   "price": 141.0,
+   "regular_price": 243.0,
+   "deal_url": "https://www.amazon.in/dp/B0DF7YT58P?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51C0eD5XgXL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DF7YT58PA1JFLV2BUSJ5AK",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 84.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798694046116
+  },
   {
    "title": "Solimo Stainless Steel Set 470ml Set of 7",
    "price": 635.0,
@@ -224,7 +269,7 @@
    "discount_pct": 27,
    "is_lowest": true,
    "worth_score": 84.0,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798686662071
   },
   {
@@ -256,51 +301,6 @@
    "worth_score": 78.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798685582954
-  },
-  {
-   "title": "The Pets Company Nail Clipper Large",
-   "price": 94.0,
-   "regular_price": 181.0,
-   "deal_url": "https://www.amazon.in/dp/B07CPBPKVC?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31CqQVZ8hbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07CPBPKVCA2AL6IVND0I91F",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798685571959
-  },
-  {
-   "title": "Clazkit Dinosaur Lunch Box, 1120ml,",
-   "price": 377.0,
-   "regular_price": 542.0,
-   "deal_url": "https://www.amazon.in/dp/B0G2H2X71B?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41ITBWJ0biL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G2H2X71BAXOGFIT0PZZ7G",
-   "discount_pct": 30,
-   "is_lowest": true,
-   "worth_score": 80.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798685003673
-  },
-  {
-   "title": "Noble Monk Men's Cotton Polo T-Shirt",
-   "price": 221.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B0D6BLKCHT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41DXmotovpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D6BLKCHTA1WYWER0W24N8S",
-   "discount_pct": 78,
-   "is_lowest": true,
-   "worth_score": 89.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798684973918
   }
  ]
 }
