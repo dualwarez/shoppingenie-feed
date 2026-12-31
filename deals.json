@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T07:58:27.885253Z",
+ "fetched_at": "2026-12-31T08:01:37.747139Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Lifelong Kids Raincoat Boys Girls 6-7Y",
-   "price": 345.0,
-   "regular_price": 476.0,
-   "deal_url": "https://www.amazon.in/dp/B0GKN74556?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41mQ9331GGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GKN74556AXOGFIT0PZZ7G",
-   "discount_pct": 28,
-   "is_lowest": true,
-   "worth_score": 77.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798703456276
-  },
-  {
-   "title": "Nivia Football Men Women Size 5",
-   "price": 438.0,
-   "regular_price": 639.0,
-   "deal_url": "https://www.amazon.in/dp/B0H6PSMZKF?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51MANj88NfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H6PSMZKFAXOGFIT0PZZ7G",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 82.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798703444237
-  },
   {
    "title": "RR Signature Exhaust Fan Male 100mm",
    "price": 549.0,
@@ -44,7 +14,7 @@
    "discount_pct": 45,
    "is_lowest": true,
    "worth_score": 84.6,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798703049233
   },
   {
@@ -346,51 +316,6 @@
    "worth_score": 78.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798693886131
-  },
-  {
-   "title": "Prima Mega Plastic Cabinet Medium",
-   "price": 2884.0,
-   "regular_price": 7309.0,
-   "deal_url": "https://www.amazon.in/dp/B0C3J3W29W?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51Z7GZ99gBL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C3J3W29WAXOGFIT0PZZ7G",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 88.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798693312220
-  },
-  {
-   "title": "ATTRO Plastic Lunch Box Kids 1590ml",
-   "price": 159.0,
-   "regular_price": 289.0,
-   "deal_url": "https://www.amazon.in/dp/B0D4Z4JTLD?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41iSWbSth4L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D4Z4JTLDAXOGFIT0PZZ7G",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 85.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798692623121
-  },
-  {
-   "title": "Parachute Advansed Protein Shampoo 650ml",
-   "price": 200.0,
-   "regular_price": 399.0,
-   "deal_url": "https://www.amazon.in/dp/B0GQV6ZD9S?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31FEss6aAwL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GQV6ZD9SA15APWRK6P7LBV",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 86.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798691675892
   }
  ]
 }
