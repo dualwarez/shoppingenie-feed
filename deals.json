@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T20:28:25.419954Z",
+ "fetched_at": "2026-12-31T20:31:30.313356Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Solo Memo White Small Pack of 2 3.7inch",
+   "price": 110.0,
+   "regular_price": 193.0,
+   "deal_url": "https://www.amazon.in/dp/B0D8LFYGLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31BjUzqPGaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D8LFYGLYA1WYWER0W24N8S",
+   "discount_pct": 43,
+   "is_lowest": true,
+   "worth_score": 82.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798748869466
+  },
   {
    "title": "Philips Wiz LED Smart E27 6-Pack",
    "price": 2681.0,
@@ -286,21 +301,6 @@
    "worth_score": 88.0,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798742875856
-  },
-  {
-   "title": "Jack & Jones Men Slim Tshirt",
-   "price": 460.0,
-   "regular_price": 920.0,
-   "deal_url": "https://www.amazon.in/dp/B0DY1P7VVN?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41-orqStzFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DY1P7VVNA1WYWER0W24N8S",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 86.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798742585720
   }
  ]
 }
