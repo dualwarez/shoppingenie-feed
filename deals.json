@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T09:01:51.959581Z",
+ "fetched_at": "2026-12-31T09:02:25.903859Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Colors Queen Matte Lipstick Women 22-Pack",
+   "price": 113.0,
+   "regular_price": 140.0,
+   "deal_url": "https://www.amazon.in/dp/B0BT1WKFK2?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xQIEjXqYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BT1WKFK2A15APWRK6P7LBV",
+   "discount_pct": 19,
+   "is_lowest": true,
+   "worth_score": 76.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798707184482
+  },
   {
    "title": "Orista Posture Corrector Full Length",
    "price": 559.0,
@@ -59,7 +74,7 @@
    "discount_pct": 63,
    "is_lowest": true,
    "worth_score": 89.0,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798704891611
   },
   {
@@ -301,6 +316,36 @@
    "worth_score": 85.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798696093535
+  },
+  {
+   "title": "Intex Swim Vest Child 2-4 Year",
+   "price": 131.0,
+   "regular_price": 222.0,
+   "deal_url": "https://www.amazon.in/dp/B00PJ96RJA?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41TpiZ0nNtL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00PJ96RJAA2GTG1HPYW8M2P",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 82.8,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798696029619
+  },
+  {
+   "title": "SIMPARTE Serving Tray Kids 2-Pack",
+   "price": 79.0,
+   "regular_price": 145.0,
+   "deal_url": "https://www.amazon.in/dp/B07P8SV66M?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41O97SDH75L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07P8SV66MAXOGFIT0PZZ7G",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 75.4,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798695797441
   }
  ]
 }
