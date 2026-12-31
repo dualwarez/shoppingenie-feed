@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T08:38:29.947795Z",
+ "fetched_at": "2026-12-31T08:41:00.922183Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Sedell Paris Foundation Brush",
+   "price": 339.0,
+   "regular_price": 899.0,
+   "deal_url": "https://www.amazon.in/dp/B0FMP7JVPV?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31qkpmMn6cL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FMP7JVPVA15APWRK6P7LBV",
+   "discount_pct": 62,
+   "is_lowest": true,
+   "worth_score": 83.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798705863453
+  },
   {
    "title": "ADIDAS Running Shoes Men",
    "price": 1701.0,
