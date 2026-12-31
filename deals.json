@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T03:52:31.324297Z",
+ "fetched_at": "2026-12-31T03:54:46.461736Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Larah Borosil Opalware Dinner Set 27pc",
+   "price": 1581.0,
+   "regular_price": 2525.0,
+   "deal_url": "https://www.amazon.in/dp/B0824FTQK2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41t1CilqHnL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0824FTQK2AXOGFIT0PZZ7G",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 83.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798688762240
+  },
+  {
+   "title": "Antina Skipping Rope Adjustable",
+   "price": 69.0,
+   "regular_price": 233.0,
+   "deal_url": "https://www.amazon.in/dp/B0HCL6RGBX?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41uK7Fjhv-L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HCL6RGBXAXOGFIT0PZZ7G",
+   "discount_pct": 70,
+   "is_lowest": true,
+   "worth_score": 86.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798688171317
+  },
   {
    "title": "Wildcraft Men’s Regular Fit Shorts",
    "price": 344.0,
@@ -229,7 +259,7 @@
   },
   {
    "title": "Lux Nitro Men's Briefs Pack of 4",
-   "price": 275.0,
+   "price": 69.0,
    "regular_price": 429.0,
    "deal_url": "https://www.amazon.in/dp/B0DZT29158?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/410Tt4BlDJL.jpg",
@@ -271,36 +301,6 @@
    "worth_score": 90.3,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798679573302
-  },
-  {
-   "title": "PHILIPS LED Cabinet Light, 6W, 4-Pack",
-   "price": 793.0,
-   "regular_price": 1285.0,
-   "deal_url": "https://www.amazon.in/dp/B0CPYKVXZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41sHp2lj9NL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CPYKVXZ4A2AL6IVND0I91F",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 83.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798679394715
-  },
-  {
-   "title": "Wipro LED Panel 12W Pack10 Pack of 10",
-   "price": 1591.0,
-   "regular_price": 3216.0,
-   "deal_url": "https://www.amazon.in/dp/B0CR3HBW6W?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51iCJFV1VaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CR3HBW6WA2AL6IVND0I91F",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 85.3,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798677191395
   }
  ]
 }
