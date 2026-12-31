@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T01:42:35.508489Z",
+ "fetched_at": "2026-12-31T01:44:31.315889Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798660299917
   },
   {
+   "title": "Stoa Paris Queen Bedsheet Set, 2pc",
+   "price": 999.0,
+   "regular_price": 1464.0,
+   "deal_url": "https://www.amazon.in/dp/B0BVRPKF6L?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41h-gNJY4ML.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BVRPKF6LA2AL6IVND0I91F",
+   "discount_pct": 32,
+   "is_lowest": true,
+   "worth_score": 80.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798681118426
+  },
+  {
    "title": "Lifelong Oatmeal Mug, 430ml, 1 Pack",
    "price": 217.0,
    "regular_price": 299.0,
@@ -286,21 +301,6 @@
    "worth_score": 86.3,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798655655561
-  },
-  {
-   "title": "Wipro One Way Switch, 16A, Pack of 10",
-   "price": 921.0,
-   "regular_price": 1473.0,
-   "deal_url": "https://www.amazon.in/dp/B0BNNH98ZJ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31jm9rfOqZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BNNH98ZJAJ6SIZC8YQDZX",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 78.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798655381728
   }
  ]
 }
