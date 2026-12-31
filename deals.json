@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T18:28:28.475269Z",
+ "fetched_at": "2026-12-31T18:31:20.236208Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "MILTON Lunch Box Set 3-Pack 490ml",
+   "price": 230.0,
+   "regular_price": 420.0,
+   "deal_url": "https://www.amazon.in/dp/B0GHXM1FBN?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41ctAHP0tVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GHXM1FBNAXOGFIT0PZZ7G",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 82.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798740470923
+  },
+  {
+   "title": "Skechers Watch",
+   "price": 881.0,
+   "regular_price": 1473.0,
+   "deal_url": "https://www.amazon.in/dp/B0FX5ZBVLC?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21UvAUZh8VL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FX5ZBVLCA1JFLV2BUSJ5AK",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 86.1,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798740411800
+  },
   {
    "title": "Milton Kids Water Bottle 520ml",
    "price": 230.0,
@@ -271,36 +301,6 @@
    "worth_score": 85.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798726097265
-  },
-  {
-   "title": "Ant PC Shine20 Cleaner Kit",
-   "price": 199.0,
-   "regular_price": 312.0,
-   "deal_url": "https://www.amazon.in/dp/B0DVT5W4VR?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41fCD5oDaKL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DVT5W4VRAJ6SIZC8YQDZX",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798725920794
-  },
-  {
-   "title": "Kingston 128GB microSD Card with Adapter",
-   "price": 1999.0,
-   "regular_price": 2900.0,
-   "deal_url": "https://www.amazon.in/dp/B0FCZTYSN6?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41yw1234wZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FCZTYSN6AJ6SIZC8YQDZX",
-   "discount_pct": 31,
-   "is_lowest": false,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798725563050
   }
  ]
 }
