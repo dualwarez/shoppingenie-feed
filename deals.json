@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T05:51:11.550811Z",
+ "fetched_at": "2026-12-31T05:52:31.753842Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -44,7 +44,7 @@
    "discount_pct": 42,
    "is_lowest": true,
    "worth_score": 84.4,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798694046116
   },
   {
@@ -269,7 +269,7 @@
    "discount_pct": 27,
    "is_lowest": true,
    "worth_score": 84.0,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798686662071
   },
   {
@@ -301,6 +301,51 @@
    "worth_score": 78.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798685582954
+  },
+  {
+   "title": "The Pets Company Nail Clipper Large",
+   "price": 94.0,
+   "regular_price": 181.0,
+   "deal_url": "https://www.amazon.in/dp/B07CPBPKVC?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31CqQVZ8hbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07CPBPKVCA2AL6IVND0I91F",
+   "discount_pct": 48,
+   "is_lowest": true,
+   "worth_score": 80.4,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798685571959
+  },
+  {
+   "title": "Clazkit Dinosaur Lunch Box, 1120ml,",
+   "price": 377.0,
+   "regular_price": 542.0,
+   "deal_url": "https://www.amazon.in/dp/B0G2H2X71B?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41ITBWJ0biL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G2H2X71BAXOGFIT0PZZ7G",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798685003673
+  },
+  {
+   "title": "Noble Monk Men's Cotton Polo T-Shirt",
+   "price": 221.0,
+   "regular_price": 999.0,
+   "deal_url": "https://www.amazon.in/dp/B0D6BLKCHT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41DXmotovpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D6BLKCHTA1WYWER0W24N8S",
+   "discount_pct": 78,
+   "is_lowest": true,
+   "worth_score": 89.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798684973918
   }
  ]
 }
