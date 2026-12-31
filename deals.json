@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T01:16:24.904431Z",
+ "fetched_at": "2026-12-31T01:18:30.018184Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "PHILIPS LED Cabinet Light, 6W, 4-Pack",
-   "price": 793.0,
-   "regular_price": 1285.0,
-   "deal_url": "https://www.amazon.in/dp/B0CPYKVXZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41sHp2lj9NL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CPYKVXZ4A2AL6IVND0I91F",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 83.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798679394715
-  },
   {
    "title": "Wipro LED Panel 12W Pack10 Pack of 10",
    "price": 1591.0,
@@ -29,12 +14,12 @@
    "discount_pct": 51,
    "is_lowest": true,
    "worth_score": 85.3,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798677191395
   },
   {
    "title": "Crompton LED Strip Light, 5m, Pack of 10",
-   "price": 292.0,
+   "price": 1630.0,
    "regular_price": 3780.0,
    "deal_url": "https://www.amazon.in/dp/B0B6FGZ2TY?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41JOMptIBmL.jpg",
@@ -301,6 +286,21 @@
    "worth_score": 76.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798650493813
+  },
+  {
+   "title": "Zima Leto Women’s Cotton Jumpsuit",
+   "price": 169.0,
+   "regular_price": 389.0,
+   "deal_url": "https://www.amazon.in/dp/B0F3J3KHG6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/416tFHhdIGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F3J3KHG6A1WYWER0W24N8S",
+   "discount_pct": 57,
+   "is_lowest": true,
+   "worth_score": 89.5,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798650008420
   }
  ]
 }
