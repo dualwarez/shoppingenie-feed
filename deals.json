@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T10:26:43.619073Z",
+ "fetched_at": "2026-12-31T10:28:29.347747Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,21 +183,6 @@
    "timestamp": 1798707184482
   },
   {
-   "title": "Lapgrade Battery for Sony VGN Series",
-   "price": 502.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B00TO2M0QC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41FqfEZ0gnL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00TO2M0QCAJ6SIZC8YQDZX",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 82.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798712064885
-  },
-  {
    "title": "Orista Posture Corrector Full Length",
    "price": 559.0,
    "regular_price": 1287.0,
@@ -301,6 +286,21 @@
    "worth_score": 77.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798703855279
+  },
+  {
+   "title": "Lifelong Kids Raincoat Boys Girls 6-7Y",
+   "price": 345.0,
+   "regular_price": 476.0,
+   "deal_url": "https://www.amazon.in/dp/B0GKN74556?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41mQ9331GGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GKN74556AXOGFIT0PZZ7G",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 77.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798703456276
   }
  ]
 }
