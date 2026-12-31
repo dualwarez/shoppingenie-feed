@@ -1,7 +1,52 @@
 {
- "fetched_at": "2026-12-31T12:34:29.652919Z",
+ "fetched_at": "2026-12-31T12:36:31.270129Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "MILTON Water Jug Plastic 1900ml",
+   "price": 233.0,
+   "regular_price": 385.0,
+   "deal_url": "https://www.amazon.in/dp/B0GC7JSWJM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41OZxFu70YL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GC7JSWJMAXOGFIT0PZZ7G",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798719594094
+  },
+  {
+   "title": "SJ Organics Neem Cake Enhancer Pack of 5",
+   "price": 242.0,
+   "regular_price": 399.0,
+   "deal_url": "https://www.amazon.in/dp/B0CZ6XM32G?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31SVbmJIrtL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CZ6XM32GA2AL6IVND0I91F",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798719344784
+  },
+  {
+   "title": "Puma Mens Sneakers",
+   "price": 1214.0,
+   "regular_price": 1744.0,
+   "deal_url": "https://www.amazon.in/dp/B0BFDZJR7W?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31i7iLT2RvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BFDZJR7WA1WYWER0W24N8S",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 79.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798719294703
+  },
   {
    "title": "haus & kinder Microfiber Double 1 Pack",
    "price": 249.0,
@@ -256,51 +301,6 @@
    "worth_score": 75.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798711492553
-  },
-  {
-   "title": "WROGN Men's Lenticular Sliders",
-   "price": 423.0,
-   "regular_price": 759.0,
-   "deal_url": "https://www.amazon.in/dp/B0GX163BH9?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21urtXdtgcL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GX163BH9A1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 84.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798711110993
-  },
-  {
-   "title": "TEMPERIA Hair Pins Women Girls 4pcs",
-   "price": 75.0,
-   "regular_price": 105.0,
-   "deal_url": "https://www.amazon.in/dp/B0DTYXX95Y?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41LlfY4CPhL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DTYXX95YA15APWRK6P7LBV",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 78.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798710738213
-  },
-  {
-   "title": "Oakcraft Storage Organizer Unit",
-   "price": 801.0,
-   "regular_price": 3692.0,
-   "deal_url": "https://www.amazon.in/dp/B0D2KKXWK3?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31eEDHHVUwL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D2KKXWK3AXOGFIT0PZZ7G",
-   "discount_pct": 78,
-   "is_lowest": true,
-   "worth_score": 94.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798710382113
   }
  ]
 }
