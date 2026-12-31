@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T10:08:27.814051Z",
+ "fetched_at": "2026-12-31T10:11:13.262408Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798706866511
   },
   {
+   "title": "Set Wet Perfume for 18ml",
+   "price": 50.0,
+   "regular_price": 99.0,
+   "deal_url": "https://www.amazon.in/dp/B0HK3HB3V7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41qDXzQ3qEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HK3HB3V7A15APWRK6P7LBV",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 75.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798711492553
+  },
+  {
    "title": "Razer Streaming Webcam",
    "price": 1776.0,
    "regular_price": 3999.0,
@@ -286,21 +301,6 @@
    "worth_score": 77.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798703456276
-  },
-  {
-   "title": "Nivia Football Men Women Size 5",
-   "price": 438.0,
-   "regular_price": 639.0,
-   "deal_url": "https://www.amazon.in/dp/B0H6PSMZKF?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51MANj88NfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H6PSMZKFAXOGFIT0PZZ7G",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 82.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798703444237
   }
  ]
 }
