@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T15:31:31.158500Z",
+ "fetched_at": "2026-12-31T15:32:44.925743Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Moody Cedar Spice Perfume Men 100ml",
+   "price": 359.0,
+   "regular_price": 512.0,
+   "deal_url": "https://www.amazon.in/dp/B0DFCWNPG6?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31vWrJdBayL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DFCWNPG6A15APWRK6P7LBV",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 80.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798729980405
+  },
   {
    "title": "SKADIOO Digital TDS Meter",
    "price": 99.0,
@@ -286,21 +301,6 @@
    "worth_score": 92.8,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798720828120
-  },
-  {
-   "title": "Crystal Plastic Quick Sprouter Standard",
-   "price": 189.0,
-   "regular_price": 281.0,
-   "deal_url": "https://www.amazon.in/dp/B00N30PG4O?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51DfFqwc9VL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00N30PG4OAXOGFIT0PZZ7G",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798720321181
   }
  ]
 }
