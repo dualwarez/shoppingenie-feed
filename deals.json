@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T19:58:29.346457Z",
+ "fetched_at": "2026-12-31T20:01:44.202156Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Scorist Sunflower Seeds 500g Pack",
+   "price": 100.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0GFGMH1KG?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41vgOm5AjzL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GFGMH1KGA15APWRK6P7LBV",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 76.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798746606712
+  },
   {
    "title": "Doms Pencil Box Pack of 50",
    "price": 120.0,
@@ -286,21 +301,6 @@
    "worth_score": 79.6,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798741814995
-  },
-  {
-   "title": "Amazon Basics Electric Rice Cooker 1.8L",
-   "price": 956.0,
-   "regular_price": 2319.0,
-   "deal_url": "https://www.amazon.in/dp/B0CJF3YSM3?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31+t3Jd00VL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CJF3YSM3AXOGFIT0PZZ7G",
-   "discount_pct": 59,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798741783146
   }
  ]
 }
