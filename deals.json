@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T11:52:32.807821Z",
+ "fetched_at": "2026-12-31T11:54:31.027028Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Reebok Men's Running Shoes",
+   "price": 1500.0,
+   "regular_price": 2541.0,
+   "deal_url": "https://www.amazon.in/dp/B0GS4Q1N2D?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21FR5P5XdZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GS4Q1N2DA1WYWER0W24N8S",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 83.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798717569581
+  },
   {
    "title": "MILTON Steel Lunch Box Set, 6-Pack",
    "price": 393.0,
@@ -286,21 +301,6 @@
    "worth_score": 91.0,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798708872694
-  },
-  {
-   "title": "Frendo Metal Die-Cast SUV Toy",
-   "price": 156.0,
-   "regular_price": 249.0,
-   "deal_url": "https://www.amazon.in/dp/B0FZC1MBXD?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41UJ75wwjlL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FZC1MBXDA2GTG1HPYW8M2P",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 80.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798708004362
   }
  ]
 }
