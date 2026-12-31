@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-31T03:31:21.146967Z",
+ "fetched_at": "2026-12-31T03:32:32.843320Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Pureit Max Water Purifier 10L",
-   "price": 7999.0,
-   "regular_price": 11000.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm7f39a109128ae?pid=WAPFSKAFTNGVZA6F&lid=LSTWAPFSKAFTNGVZA6FRFFKSI&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/water-purifier/0/e/z/-original-imahba3zczqycdcs.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "WAPFSKAFTNGVZA6FLSTWAPFSKAFTNGVZA6FRFFKSI",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 84.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798686662071
-  },
   {
    "title": "zaxty Memory Foam Car Pillow 2-Pack",
    "price": 516.0,
@@ -198,6 +183,36 @@
    "timestamp": 1798681118426
   },
   {
+   "title": "Wildcraft Men’s Regular Fit Shorts",
+   "price": 344.0,
+   "regular_price": 583.0,
+   "deal_url": "https://www.amazon.in/dp/B0FRSQGHV2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/315qR5qfR6L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FRSQGHV2A1WYWER0W24N8S",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798687468132
+  },
+  {
+   "title": "Pureit Max Water Purifier 10L",
+   "price": 7999.0,
+   "regular_price": 11000.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm7f39a109128ae?pid=WAPFSKAFTNGVZA6F&lid=LSTWAPFSKAFTNGVZA6FRFFKSI&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/water-purifier/0/e/z/-original-imahba3zczqycdcs.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "WAPFSKAFTNGVZA6FLSTWAPFSKAFTNGVZA6FRFFKSI",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 84.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798686662071
+  },
+  {
    "title": "Nayasa Organizer Box Set of 4",
    "price": 100.0,
    "regular_price": 383.0,
@@ -286,21 +301,6 @@
    "worth_score": 85.3,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798677191395
-  },
-  {
-   "title": "Crompton LED Strip Light, 5m, Pack of 10",
-   "price": 1630.0,
-   "regular_price": 3780.0,
-   "deal_url": "https://www.amazon.in/dp/B0B6FGZ2TY?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41JOMptIBmL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0B6FGZ2TYA2AL6IVND0I91F",
-   "discount_pct": 57,
-   "is_lowest": true,
-   "worth_score": 90.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798677131301
   }
  ]
 }
