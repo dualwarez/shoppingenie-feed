@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T09:08:26.596583Z",
+ "fetched_at": "2026-12-31T09:11:14.686848Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "MILTON Copper Charge Water Bottle 930ml",
-   "price": 799.0,
-   "regular_price": 1235.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGD7QD1R?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21x01V7kKQL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGD7QD1RAXOGFIT0PZZ7G",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 76.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798707398147
-  },
-  {
-   "title": "Colors Queen Matte Lipstick Women 22-Pack",
-   "price": 113.0,
-   "regular_price": 140.0,
-   "deal_url": "https://www.amazon.in/dp/B0BT1WKFK2?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41xQIEjXqYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BT1WKFK2A15APWRK6P7LBV",
-   "discount_pct": 19,
-   "is_lowest": true,
-   "worth_score": 76.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798707184482
-  },
   {
    "title": "Orista Posture Corrector Full Length",
    "price": 559.0,
@@ -89,7 +59,7 @@
    "discount_pct": 63,
    "is_lowest": true,
    "worth_score": 89.0,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798704891611
   },
   {
@@ -301,6 +271,36 @@
    "worth_score": 84.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798697532449
+  },
+  {
+   "title": "Clovia Women's Slim Yoga Pants",
+   "price": 360.0,
+   "regular_price": 503.0,
+   "deal_url": "https://www.amazon.in/dp/B0BR3FH6FS?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Y9nHb7KOL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BR3FH6FSA1WYWER0W24N8S",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 77.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798696739707
+  },
+  {
+   "title": "Parachute Advansed Hair Growth Serum 30ml",
+   "price": 199.0,
+   "regular_price": 368.0,
+   "deal_url": "https://www.amazon.in/dp/B0FTZ1LRDV?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41oz7KJNxsL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FTZ1LRDVA15APWRK6P7LBV",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 85.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798696093535
   }
  ]
 }
