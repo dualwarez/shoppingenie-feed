@@ -1,7 +1,37 @@
 {
- "fetched_at": "2026-12-31T10:34:25.995316Z",
+ "fetched_at": "2026-12-31T10:36:43.228114Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lapgrade Battery for Sony VGN Series",
+   "price": 502.0,
+   "regular_price": 999.0,
+   "deal_url": "https://www.amazon.in/dp/B00TO2M0QC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41FqfEZ0gnL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00TO2M0QCAJ6SIZC8YQDZX",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 82.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798712064885
+  },
+  {
+   "title": "Set Wet Perfume for 18ml",
+   "price": 50.0,
+   "regular_price": 99.0,
+   "deal_url": "https://www.amazon.in/dp/B0HK3HB3V7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41qDXzQ3qEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HK3HB3V7A15APWRK6P7LBV",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 75.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798711492553
+  },
   {
    "title": "WROGN Men's Lenticular Sliders",
    "price": 423.0,
@@ -59,7 +89,7 @@
    "discount_pct": 70,
    "is_lowest": true,
    "worth_score": 93.5,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798710144524
   },
   {
@@ -153,6 +183,21 @@
    "timestamp": 1798707398147
   },
   {
+   "title": "Ritu Wooden Chopping Board",
+   "price": 73.0,
+   "regular_price": 135.0,
+   "deal_url": "https://www.amazon.in/dp/B00AFL9RG2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41PXsvPUyJL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00AFL9RG2AXOGFIT0PZZ7G",
+   "discount_pct": 46,
+   "is_lowest": false,
+   "worth_score": 84.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798712332963
+  },
+  {
    "title": "Colors Queen Matte Lipstick Women 22-Pack",
    "price": 113.0,
    "regular_price": 140.0,
@@ -181,51 +226,6 @@
    "worth_score": 87.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798706866511
-  },
-  {
-   "title": "Ritu Wooden Chopping Board",
-   "price": 73.0,
-   "regular_price": 135.0,
-   "deal_url": "https://www.amazon.in/dp/B00AFL9RG2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41PXsvPUyJL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00AFL9RG2AXOGFIT0PZZ7G",
-   "discount_pct": 46,
-   "is_lowest": false,
-   "worth_score": 84.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798712332963
-  },
-  {
-   "title": "Lapgrade Battery for Sony VGN Series",
-   "price": 502.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B00TO2M0QC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41FqfEZ0gnL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00TO2M0QCAJ6SIZC8YQDZX",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 82.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798712064885
-  },
-  {
-   "title": "Set Wet Perfume for 18ml",
-   "price": 50.0,
-   "regular_price": 99.0,
-   "deal_url": "https://www.amazon.in/dp/B0HK3HB3V7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41qDXzQ3qEL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HK3HB3V7A15APWRK6P7LBV",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 75.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798711492553
   },
   {
    "title": "Razer Streaming Webcam",
