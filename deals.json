@@ -1,7 +1,67 @@
 {
- "fetched_at": "2026-12-31T13:41:04.014955Z",
+ "fetched_at": "2026-12-31T13:42:27.628568Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Tokyo Talkies Women Dress",
+   "price": 192.0,
+   "regular_price": 349.0,
+   "deal_url": "https://www.amazon.in/dp/B0F4FWYWYS?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41jus1UGJYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F4FWYWYSA1WYWER0W24N8S",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 84.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798723095653
+  },
+  {
+   "title": "Attro Divine Lunch Box Kids 590ml",
+   "price": 93.0,
+   "regular_price": 175.0,
+   "deal_url": "https://www.amazon.in/dp/B0C9PYMXGL?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41hC4TgJ7gL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C9PYMXGLAXOGFIT0PZZ7G",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798722506766
+  },
+  {
+   "title": "CELLMASTER Smartwatch Charger Cable Universal",
+   "price": 31.0,
+   "regular_price": 57.0,
+   "deal_url": "https://www.amazon.in/dp/B0DM2SPHZ3?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41MdopyyVfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DM2SPHZ3AJ6SIZC8YQDZX",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798722494011
+  },
+  {
+   "title": "Tosaa Non Stick Dosa Tawa 28cm",
+   "price": 889.0,
+   "regular_price": 1521.0,
+   "deal_url": "https://www.amazon.in/dp/B0GF2P1XS5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/214g-Oi-uZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GF2P1XS5AXOGFIT0PZZ7G",
+   "discount_pct": 42,
+   "is_lowest": false,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798722155985
+  },
   {
    "title": "Impakto Mens Spade Sneakers Casual Shoes",
    "price": 657.0,
@@ -59,7 +119,7 @@
    "discount_pct": 74,
    "is_lowest": true,
    "worth_score": 94.2,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798721083955
   },
   {
@@ -74,7 +134,7 @@
    "discount_pct": 70,
    "is_lowest": true,
    "worth_score": 84.2,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798720835299
   },
   {
@@ -89,7 +149,7 @@
    "discount_pct": 74,
    "is_lowest": true,
    "worth_score": 92.8,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798720828120
   },
   {
@@ -241,66 +301,6 @@
    "worth_score": 75.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798716883241
-  },
-  {
-   "title": "Puma Womens Shoes",
-   "price": 1803.0,
-   "regular_price": 3059.0,
-   "deal_url": "https://www.amazon.in/dp/B0FCGBGS65?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21rJpMPY-iL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FCGBGS65A1WYWER0W24N8S",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 84.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798716878670
-  },
-  {
-   "title": "tu casa Cotton Flex Lamp 26Inch",
-   "price": 249.0,
-   "regular_price": 415.0,
-   "deal_url": "https://www.amazon.in/dp/B08D44R62D?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/211d8uUJW5L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08D44R62DA2AL6IVND0I91F",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 79.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798716670478
-  },
-  {
-   "title": "Cello Melamine Mugs Set of 4 200ml",
-   "price": 322.0,
-   "regular_price": 485.0,
-   "deal_url": "https://www.amazon.in/dp/B07XY51NZQ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31-KYx7btaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07XY51NZQAXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798716364698
-  },
-  {
-   "title": "Kinetik Men Perfume 100ml",
-   "price": 113.0,
-   "regular_price": 349.0,
-   "deal_url": "https://www.amazon.in/dp/B0GTRJJWMP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51jcTLIxt4L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GTRJJWMPA15APWRK6P7LBV",
-   "discount_pct": 68,
-   "is_lowest": true,
-   "worth_score": 86.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798715434940
   }
  ]
 }
