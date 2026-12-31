@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T02:44:30.333984Z",
+ "fetched_at": "2026-12-31T02:46:34.029470Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 76.1,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798660053559
-  },
-  {
-   "title": "Amazon Basics Cable Management Box, Black",
-   "price": 338.0,
-   "regular_price": 509.0,
-   "deal_url": "https://www.amazon.in/dp/B0CTGK3S1Q?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31JqKAPmMrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CTGK3S1QAJ6SIZC8YQDZX",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 80.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798658374089
   }
  ]
 }
