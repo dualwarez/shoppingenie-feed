@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T01:51:00.233643Z",
+ "fetched_at": "2026-12-31T01:52:31.438363Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Stoa Paris Queen Bedsheet Set, 2pc",
-   "price": 999.0,
-   "regular_price": 1464.0,
-   "deal_url": "https://www.amazon.in/dp/B0BVRPKF6L?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41h-gNJY4ML.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BVRPKF6LA2AL6IVND0I91F",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 80.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798681118426
-  },
-  {
-   "title": "Nayasa Organizer Box Set of 4",
-   "price": 100.0,
-   "regular_price": 383.0,
-   "deal_url": "https://www.amazon.in/dp/B0GG9PJ1M5?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41T5wD3ba5L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GG9PJ1M5A2AL6IVND0I91F",
-   "discount_pct": 74,
-   "is_lowest": true,
-   "worth_score": 88.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798680162874
-  },
   {
    "title": "Lux Nitro Men's Briefs Pack of 4",
    "price": 275.0,
@@ -109,7 +79,7 @@
   },
   {
    "title": "Crompton LED Strip Light, 5m, Pack of 10",
-   "price": 1630.0,
+   "price": 292.0,
    "regular_price": 3780.0,
    "deal_url": "https://www.amazon.in/dp/B0B6FGZ2TY?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41JOMptIBmL.jpg",
@@ -301,6 +271,36 @@
    "worth_score": 86.3,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798655655561
+  },
+  {
+   "title": "Wipro One Way Switch, 16A, Pack of 10",
+   "price": 921.0,
+   "regular_price": 1473.0,
+   "deal_url": "https://www.amazon.in/dp/B0BNNH98ZJ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31jm9rfOqZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BNNH98ZJAJ6SIZC8YQDZX",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 78.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798655381728
+  },
+  {
+   "title": "Transformers Kids Bumblebee Action Figure 7-Inch",
+   "price": 576.0,
+   "regular_price": 799.0,
+   "deal_url": "https://www.amazon.in/dp/B0CBKR9MH9?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51Wf4q-Y70L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CBKR9MH9A2GTG1HPYW8M2P",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 83.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798652937633
   }
  ]
 }
