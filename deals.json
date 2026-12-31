@@ -1,7 +1,22 @@
 {
- "fetched_at": "2026-12-31T02:06:31.405094Z",
+ "fetched_at": "2026-12-31T02:08:28.079323Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Clay Craft Ceramic Dinner Set of 18 Pieces",
+   "price": 6524.0,
+   "regular_price": 11032.0,
+   "deal_url": "https://www.amazon.in/dp/B08MY4BMNB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41N0wgzXVzL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08MY4BMNBAXOGFIT0PZZ7G",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798682089804
+  },
   {
    "title": "Stoa Paris Queen Bedsheet Set, 2pc",
    "price": 999.0,
@@ -286,21 +301,6 @@
    "worth_score": 82.7,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798655667569
-  },
-  {
-   "title": "tu casa Fabric Pendant Light Brown",
-   "price": 379.0,
-   "regular_price": 713.0,
-   "deal_url": "https://www.amazon.in/dp/B07RYL18FX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41KdxW3hk3L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07RYL18FXA2AL6IVND0I91F",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 86.3,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798655655561
   }
  ]
 }
