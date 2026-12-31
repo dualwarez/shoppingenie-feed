@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-31T12:54:28.041782Z",
+ "fetched_at": "2026-12-31T12:56:43.153954Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Crystal Plastic Quick Sprouter Standard",
-   "price": 189.0,
-   "regular_price": 281.0,
-   "deal_url": "https://www.amazon.in/dp/B00N30PG4O?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51DfFqwc9VL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00N30PG4OAXOGFIT0PZZ7G",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798720321181
-  },
-  {
-   "title": "MILTON Water Jug Plastic 1900ml",
-   "price": 233.0,
-   "regular_price": 385.0,
-   "deal_url": "https://www.amazon.in/dp/B0GC7JSWJM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41OZxFu70YL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GC7JSWJMAXOGFIT0PZZ7G",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 80.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798719594094
-  },
   {
    "title": "SJ Organics Neem Cake Enhancer Pack of 5",
    "price": 242.0,
@@ -316,6 +286,21 @@
    "worth_score": 75.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798711492553
+  },
+  {
+   "title": "WROGN Men's Lenticular Sliders",
+   "price": 423.0,
+   "regular_price": 759.0,
+   "deal_url": "https://www.amazon.in/dp/B0GX163BH9?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21urtXdtgcL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GX163BH9A1WYWER0W24N8S",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 84.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798711110993
   }
  ]
 }
