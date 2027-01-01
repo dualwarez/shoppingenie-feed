@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T16:31:12.740162Z",
+ "fetched_at": "2027-01-01T16:32:39.543098Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 80.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798808166692
-  },
-  {
-   "title": "Bembika Cloth Diaper Baby Set Set of 8",
-   "price": 255.0,
-   "regular_price": 1649.0,
-   "deal_url": "https://www.amazon.in/dp/B084ZQDFCP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41s8veEUQQS.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B084ZQDFCPA15APWRK6P7LBV",
-   "discount_pct": 85,
-   "is_lowest": true,
-   "worth_score": 76.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798808116593
   }
  ]
 }
