@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T13:42:39.271532Z",
+ "fetched_at": "2027-01-01T13:44:25.579108Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Gear Cross Training Duffel Bag",
-   "price": 189.0,
-   "regular_price": 339.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm45d7c6acbfefd?pid=DFBHRBR2TZZPPMKS&lid=LSTDFBHRBR2TZZPPMKSKYYEKR&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/duffel-bag/z/r/s/23-5-cross-training-duffel-2-duf2crstng0403-gym-duffel-bag-23-5-original-imahrbr2wjhpwdqw.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "DFBHRBR2TZZPPMKSLSTDFBHRBR2TZZPPMKSKYYEKR",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 89.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798810040841
-  },
   {
    "title": "boAt Storm Infinity Smartwatch 550mAh",
    "price": 1199.0,
@@ -183,6 +168,21 @@
    "timestamp": 1798802094508
   },
   {
+   "title": "Athom Living Cotton Bath Towel 75x150cm",
+   "price": 252.0,
+   "regular_price": 385.0,
+   "deal_url": "https://www.amazon.in/dp/B07PDMQR5Q?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/513qkhKtr9L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07PDMQR5QA2AL6IVND0I91F",
+   "discount_pct": 35,
+   "is_lowest": false,
+   "worth_score": 79.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798801276134
+  },
+  {
    "title": "Amul Men’s Cotton Vest Pack of 5",
    "price": 289.0,
    "regular_price": 580.0,
@@ -198,19 +198,19 @@
    "timestamp": 1798810626302
   },
   {
-   "title": "Athom Living Cotton Bath Towel 75x150cm",
-   "price": 252.0,
-   "regular_price": 385.0,
-   "deal_url": "https://www.amazon.in/dp/B07PDMQR5Q?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/513qkhKtr9L.jpg",
+   "title": "Gear Cross Training Duffel Bag",
+   "price": 189.0,
+   "regular_price": 339.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm45d7c6acbfefd?pid=DFBHRBR2TZZPPMKS&lid=LSTDFBHRBR2TZZPPMKSKYYEKR&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/duffel-bag/z/r/s/23-5-cross-training-duffel-2-duf2crstng0403-gym-duffel-bag-23-5-original-imahrbr2wjhpwdqw.jpeg",
    "category": "General",
-   "store": "Amazon",
-   "source_id": "B07PDMQR5QA2AL6IVND0I91F",
-   "discount_pct": 35,
-   "is_lowest": false,
-   "worth_score": 79.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798801276134
+   "store": "Flipkart",
+   "source_id": "DFBHRBR2TZZPPMKSLSTDFBHRBR2TZZPPMKSKYYEKR",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798810040841
   },
   {
    "title": "FunBizz Wooden Construction Vehicles Puzzle Kids",
