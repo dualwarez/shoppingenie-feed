@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T04:01:33.804155Z",
+ "fetched_at": "2027-01-01T04:02:25.795358Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Steelbird Full Face Helmet M",
+   "price": 2090.0,
+   "regular_price": 3450.0,
+   "deal_url": "https://www.amazon.in/dp/B07MWCDZRX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41AoCNGTFlL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07MWCDZRXA2AL6IVND0I91F",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798775679759
+  },
+  {
+   "title": "Cetaphil Baby Lotion & Set 50ml",
+   "price": 145.0,
+   "regular_price": 525.0,
+   "deal_url": "https://www.amazon.in/dp/B0HD6WSL3Z?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41sjzbdi4wL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HD6WSL3ZA15APWRK6P7LBV",
+   "discount_pct": 72,
+   "is_lowest": true,
+   "worth_score": 82.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798774926402
+  },
   {
    "title": "CG Electric Kettle 1.5L",
    "price": 383.0,
@@ -14,7 +44,7 @@
    "discount_pct": 42,
    "is_lowest": true,
    "worth_score": 83.0,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798774501140
   },
   {
@@ -183,21 +213,6 @@
    "timestamp": 1798769697756
   },
   {
-   "title": "Cetaphil Baby Lotion & Set 50ml",
-   "price": 145.0,
-   "regular_price": 525.0,
-   "deal_url": "https://www.amazon.in/dp/B0HD6WSL3Z?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41sjzbdi4wL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HD6WSL3ZA15APWRK6P7LBV",
-   "discount_pct": 72,
-   "is_lowest": true,
-   "worth_score": 82.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798774926402
-  },
-  {
    "title": "Pureit Vertical Water Geyser 15L",
    "price": 3979.0,
    "regular_price": 6199.0,
@@ -286,21 +301,6 @@
    "worth_score": 78.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798767067175
-  },
-  {
-   "title": "Solo Memo White Small Pack of 2 3.7inch",
-   "price": 110.0,
-   "regular_price": 193.0,
-   "deal_url": "https://www.amazon.in/dp/B0D8LFYGLY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31BjUzqPGaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D8LFYGLYA1WYWER0W24N8S",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 82.8,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798748869466
   }
  ]
 }
