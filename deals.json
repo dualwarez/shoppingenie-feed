@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T11:18:24.920168Z",
+ "fetched_at": "2027-01-01T11:20:54.170294Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "S.J ORGANICS NPK 19-19-19 Fertilizer 1Kg",
+   "price": 85.0,
+   "regular_price": 169.0,
+   "deal_url": "https://www.amazon.in/dp/B0FH25KPZB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/419fKm8+txL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FH25KPZBA2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798802094508
+  },
   {
    "title": "Athom Living Cotton Bath Towel 75x150cm",
    "price": 252.0,
@@ -89,7 +104,7 @@
    "discount_pct": 48,
    "is_lowest": true,
    "worth_score": 86.9,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798800636746
   },
   {
@@ -286,66 +301,6 @@
    "worth_score": 76.0,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798795806790
-  },
-  {
-   "title": "CAHOOT Men's Casual Trousers",
-   "price": 339.0,
-   "regular_price": 600.0,
-   "deal_url": "https://www.amazon.in/dp/B0F9WMD1VH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BUuERCWAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F9WMD1VHA1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 77.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795177536
-  },
-  {
-   "title": "Marks & Spencer Women Trouser",
-   "price": 599.0,
-   "regular_price": 974.0,
-   "deal_url": "https://www.amazon.in/dp/B0BSGVRF6J?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31YN0pf2vbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BSGVRF6JA1WYWER0W24N8S",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 80.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795165364
-  },
-  {
-   "title": "Action Women's Platform Sandals",
-   "price": 265.0,
-   "regular_price": 441.0,
-   "deal_url": "https://www.amazon.in/dp/B0FCXX1SHC?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41OG3qYO-NL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FCXX1SHCA1WYWER0W24N8S",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795116297
-  },
-  {
-   "title": "CG Beluga Air Cooler 115L Home",
-   "price": 6819.0,
-   "regular_price": 10990.0,
-   "deal_url": "https://www.amazon.in/dp/B0GKH4HQBY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31FwyAMtx7L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GKH4HQBYAXOGFIT0PZZ7G",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798793612279
   }
  ]
 }
