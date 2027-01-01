@@ -1,7 +1,82 @@
 {
- "fetched_at": "2027-01-01T09:12:25.500024Z",
+ "fetched_at": "2027-01-01T09:14:45.620277Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "CG Beluga Air Cooler 115L Home",
+   "price": 6819.0,
+   "regular_price": 10990.0,
+   "deal_url": "https://www.amazon.in/dp/B0GKH4HQBY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31FwyAMtx7L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GKH4HQBYAXOGFIT0PZZ7G",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798793612279
+  },
+  {
+   "title": "Philips LED Bulb B22 Pack of 1 16Watt",
+   "price": 169.0,
+   "regular_price": 285.0,
+   "deal_url": "https://www.amazon.in/dp/B07PMQ84M1?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41d5sqvNbTL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07PMQ84M1A2AL6IVND0I91F",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 79.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798793229165
+  },
+  {
+   "title": "Little's Baby Diapers XL 52 Pack 17kg",
+   "price": 509.0,
+   "regular_price": 1349.0,
+   "deal_url": "https://www.amazon.in/dp/B0HBPXWQ2Q?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41lt-Qp6eXL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HBPXWQ2QA15APWRK6P7LBV",
+   "discount_pct": 62,
+   "is_lowest": true,
+   "worth_score": 86.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798792663392
+  },
+  {
+   "title": "Nirlon Non Stick Aluminium Kitchen Set of 4",
+   "price": 1006.0,
+   "regular_price": 1623.0,
+   "deal_url": "https://www.amazon.in/dp/B08DLN4CR3?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41DvggSjPgL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08DLN4CR3AXOGFIT0PZZ7G",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 75.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798791734664
+  },
+  {
+   "title": "Mumma's LIFE Stainless Steel Idli Cooker",
+   "price": 369.0,
+   "regular_price": 699.0,
+   "deal_url": "https://www.amazon.in/dp/B0HH9P9RHJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31l0m5SA3ZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HH9P9RHJAXOGFIT0PZZ7G",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798791730297
+  },
   {
    "title": "AM SAFE Disinfectant Cleaner 500ml",
    "price": 57.0,
@@ -14,7 +89,7 @@
    "discount_pct": 36,
    "is_lowest": true,
    "worth_score": 81.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798790677204
   },
   {
@@ -44,7 +119,7 @@
    "discount_pct": 32,
    "is_lowest": true,
    "worth_score": 79.3,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798790444080
   },
   {
@@ -89,7 +164,7 @@
    "discount_pct": 52,
    "is_lowest": true,
    "worth_score": 87.5,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798789635957
   },
   {
@@ -226,81 +301,6 @@
    "worth_score": 85.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798785214623
-  },
-  {
-   "title": "Amazon Basics Dual Monitor Stand Adjustable",
-   "price": 1200.0,
-   "regular_price": 2099.0,
-   "deal_url": "https://www.amazon.in/dp/B076B3Q8JR?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41byBhguBvL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B076B3Q8JRAJ6SIZC8YQDZX",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 83.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798784763407
-  },
-  {
-   "title": "NOVITA Spin Mop Set 1+1",
-   "price": 604.0,
-   "regular_price": 999.0,
-   "deal_url": "https://www.amazon.in/dp/B0H45JZ424?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/417C8ee6WfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H45JZ424AJ6SIZC8YQDZX",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 84.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798784659325
-  },
-  {
-   "title": "UNIfringe Women Pajama Top",
-   "price": 268.0,
-   "regular_price": 430.0,
-   "deal_url": "https://www.amazon.in/dp/B0DT12353M?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Nry8hXCVL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DT12353MA1WYWER0W24N8S",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798784204614
-  },
-  {
-   "title": "United Colors of Benetton Bottle 1470ml",
-   "price": 323.0,
-   "regular_price": 507.0,
-   "deal_url": "https://www.amazon.in/dp/B0H1MWX6ZD?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/3137Hf5OgdL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H1MWX6ZDAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798783146887
-  },
-  {
-   "title": "Janasya Women's Georgette A-line Dress",
-   "price": 326.0,
-   "regular_price": 534.0,
-   "deal_url": "https://www.amazon.in/dp/B0DYYVGX1S?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41RjB6qgoRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DYYVGX1SA1WYWER0W24N8S",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 83.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798783005525
   }
  ]
 }
