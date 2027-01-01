@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T07:42:26.301592Z",
+ "fetched_at": "2027-01-01T07:44:25.014755Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 81.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798779970978
-  },
-  {
-   "title": "FX10 Car Perfume Gel Freshener 125g",
-   "price": 117.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.amazon.in/dp/B0H514KP2T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YQBOHQgRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H514KP2TA2AL6IVND0I91F",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 83.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798779628501
   }
  ]
 }
