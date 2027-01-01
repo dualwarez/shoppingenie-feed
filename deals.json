@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T00:31:12.640690Z",
+ "fetched_at": "2027-01-01T00:32:25.987942Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -14,7 +14,7 @@
    "discount_pct": 43,
    "is_lowest": true,
    "worth_score": 82.8,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798748869466
   },
   {
@@ -109,16 +109,16 @@
   },
   {
    "title": "Flamingo Soft Collar Extra Large",
-   "price": 143.0,
+   "price": 152.0,
    "regular_price": 284.0,
    "deal_url": "https://www.amazon.in/dp/B077PCDKPY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/51lnQZYbnqL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B077PCDKPYA15APWRK6P7LBV",
-   "discount_pct": 50,
+   "discount_pct": 46,
    "is_lowest": true,
-   "worth_score": 87.3,
+   "worth_score": 86.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798745616780
   },
@@ -169,16 +169,16 @@
   },
   {
    "title": "Scotch-Brite Mesh Scrub Net Scrubber",
-   "price": 199.0,
+   "price": 211.0,
    "regular_price": 369.0,
    "deal_url": "https://www.amazon.in/dp/B0FZTH464R?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41NKrE-x5LL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0FZTH464RAJ6SIZC8YQDZX",
-   "discount_pct": 46,
+   "discount_pct": 43,
    "is_lowest": true,
-   "worth_score": 86.1,
+   "worth_score": 85.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798744022240
   },
