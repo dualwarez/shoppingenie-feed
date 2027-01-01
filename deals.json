@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T09:46:26.751845Z",
+ "fetched_at": "2027-01-01T09:48:26.309541Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "HomeTown Garcia Fabric Lounger",
-   "price": 43303.0,
-   "regular_price": 63378.0,
-   "deal_url": "https://www.amazon.in/dp/B082XH2TSJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Ra8v+FNIL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B082XH2TSJAXOGFIT0PZZ7G",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 80.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798796098183
-  },
   {
    "title": "VILLAIN Men Eau De Parfum 50ml",
    "price": 149.0,
