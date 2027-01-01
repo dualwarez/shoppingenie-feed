@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T14:28:24.759793Z",
+ "fetched_at": "2027-01-01T14:31:30.717439Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "FOSSIL Analog Watch Men 44MM",
+   "price": 6646.0,
+   "regular_price": 15995.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmf3zh3y47zq3sq?pid=WATET6SFZAPGJPHR&lid=LSTWATET6SFZAPGJPHRXTMUF5&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/j2tbo280/watch/p/h/r/fs5280i-fossil-original-imaetxmxy3xpah2j.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "WATET6SFZAPGJPHRLSTWATET6SFZAPGJPHRXTMUF5",
+   "discount_pct": 58,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798812568828
+  },
   {
    "title": "Impakto Studio Mens Sneakers Casual",
    "price": 424.0,
@@ -286,21 +301,6 @@
    "worth_score": 79.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798801276134
-  },
-  {
-   "title": "FunBizz Wooden Construction Vehicles Puzzle Kids",
-   "price": 62.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.amazon.in/dp/B0H6PNKGCX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51FIDqaktWL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H6PNKGCXA15APWRK6P7LBV",
-   "discount_pct": 69,
-   "is_lowest": true,
-   "worth_score": 82.1,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798801194513
   }
  ]
 }
