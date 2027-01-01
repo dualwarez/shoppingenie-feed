@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T14:12:27.946854Z",
+ "fetched_at": "2027-01-01T14:14:25.667470Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 82.1,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798801194513
-  },
-  {
-   "title": "Chaimaa Chamomile Tea, 15 Sachets",
-   "price": 380.0,
-   "regular_price": 649.0,
-   "deal_url": "https://www.amazon.in/dp/B0F62WBWMZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41P6MdGzr-L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F62WBWMZA15APWRK6P7LBV",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 84.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798801156309
-  },
-  {
-   "title": "Tokyo Talkies Women's Short Sleeve Dress",
-   "price": 194.0,
-   "regular_price": 429.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4FGPS1G?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41-Ao9ZbkAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4FGPS1GA1WYWER0W24N8S",
-   "discount_pct": 55,
-   "is_lowest": true,
-   "worth_score": 88.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798800659775
   }
  ]
 }
