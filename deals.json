@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T01:52:34.408139Z",
+ "fetched_at": "2027-01-01T01:54:26.214788Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Amazon Basics Sanitary Women 80 Pack 2",
-   "price": 248.0,
-   "regular_price": 379.0,
-   "deal_url": "https://www.amazon.in/dp/B0G14VNZ28?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Ed1izPcpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G14VNZ28A15APWRK6P7LBV",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 81.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798767541992
-  },
   {
    "title": "Boldfit Rain Cover Backpack Adjustable",
    "price": 149.0,
@@ -196,6 +181,21 @@
    "worth_score": 84.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798744114541
+  },
+  {
+   "title": "Amazon Basics Sanitary Women 80 Pack 2",
+   "price": 248.0,
+   "regular_price": 379.0,
+   "deal_url": "https://www.amazon.in/dp/B0G14VNZ28?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Ed1izPcpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G14VNZ28A15APWRK6P7LBV",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 81.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798767541992
   },
   {
    "title": "Scotch-Brite Mesh Scrub Net Scrubber",
