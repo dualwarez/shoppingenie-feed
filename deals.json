@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T05:52:30.538568Z",
+ "fetched_at": "2027-01-01T05:54:25.542918Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 82.1,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798774926402
-  },
-  {
-   "title": "CG Electric Kettle 1.5L",
-   "price": 383.0,
-   "regular_price": 655.0,
-   "deal_url": "https://www.amazon.in/dp/B0GSQH6CSB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31WhdslA2qL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GSQH6CSBAXOGFIT0PZZ7G",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 83.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798774501140
-  },
-  {
-   "title": "Prestige Castlite Cast Iron 20cm 0.8L",
-   "price": 955.0,
-   "regular_price": 1489.0,
-   "deal_url": "https://www.amazon.in/dp/B0G5Y7CBXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/410r4jJliGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G5Y7CBXYAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 82.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798774496802
   }
  ]
 }
