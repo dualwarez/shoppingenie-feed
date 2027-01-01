@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T14:22:24.754585Z",
+ "fetched_at": "2027-01-01T14:24:37.716860Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -14,7 +14,7 @@
    "discount_pct": 58,
    "is_lowest": true,
    "worth_score": 89.0,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798812568828
   },
   {
@@ -316,96 +316,6 @@
    "worth_score": 82.1,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798801194513
-  },
-  {
-   "title": "Chaimaa Chamomile Tea, 15 Sachets",
-   "price": 380.0,
-   "regular_price": 649.0,
-   "deal_url": "https://www.amazon.in/dp/B0F62WBWMZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41P6MdGzr-L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F62WBWMZA15APWRK6P7LBV",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 84.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798801156309
-  },
-  {
-   "title": "Tokyo Talkies Women's Short Sleeve Dress",
-   "price": 194.0,
-   "regular_price": 429.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4FGPS1G?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41-Ao9ZbkAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4FGPS1GA1WYWER0W24N8S",
-   "discount_pct": 55,
-   "is_lowest": true,
-   "worth_score": 88.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798800659775
-  },
-  {
-   "title": "Puma Unisex Sneakers",
-   "price": 1362.0,
-   "regular_price": 2458.0,
-   "deal_url": "https://www.amazon.in/dp/B0CV39HY3S?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21V0JMMZRoL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CV39HY3SA1WYWER0W24N8S",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 84.3,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798800648065
-  },
-  {
-   "title": "Impakto Men Running Shoes",
-   "price": 462.0,
-   "regular_price": 884.0,
-   "deal_url": "https://www.amazon.in/dp/B0DHL9V226?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31YHnm2w9NL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DHL9V226A1WYWER0W24N8S",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 86.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798800636746
-  },
-  {
-   "title": "7Threads Women Vest",
-   "price": 183.0,
-   "regular_price": 305.0,
-   "deal_url": "https://www.amazon.in/dp/B0CM3HZLBK?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41HuxI+KWML.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CM3HZLBKA1WYWER0W24N8S",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 82.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798800414894
-  },
-  {
-   "title": "Marks & Spencer Women's Lace Bra",
-   "price": 299.0,
-   "regular_price": 644.0,
-   "deal_url": "https://www.amazon.in/dp/B0D9VVFL92?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BbrtqhhYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D9VVFL92A1WYWER0W24N8S",
-   "discount_pct": 54,
-   "is_lowest": true,
-   "worth_score": 81.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798799456786
   }
  ]
 }
