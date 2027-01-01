@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T08:48:34.986293Z",
+ "fetched_at": "2027-01-01T08:50:55.950433Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Little's Baby Diapers XL 52 Pack 17kg",
-   "price": 509.0,
-   "regular_price": 1349.0,
-   "deal_url": "https://www.amazon.in/dp/B0HBPXWQ2Q?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41lt-Qp6eXL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HBPXWQ2QA15APWRK6P7LBV",
-   "discount_pct": 62,
-   "is_lowest": true,
-   "worth_score": 86.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798792663392
-  },
   {
    "title": "Nirlon Non Stick Aluminium Kitchen Set of 4",
    "price": 1006.0,
@@ -301,6 +286,21 @@
    "worth_score": 84.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798784659325
+  },
+  {
+   "title": "UNIfringe Women Pajama Top",
+   "price": 268.0,
+   "regular_price": 430.0,
+   "deal_url": "https://www.amazon.in/dp/B0DT12353M?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Nry8hXCVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DT12353MA1WYWER0W24N8S",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798784204614
   }
  ]
 }
