@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T10:20:54.687093Z",
+ "fetched_at": "2027-01-01T10:22:43.398438Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "SJ Organics Vermicompost and Pack 2KG",
+   "price": 100.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0CZ6V73X7?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41eN6g1n15L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CZ6V73X7A2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 86.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798798519467
+  },
+  {
+   "title": "Himalaya Skin Care Combo 3pcs 100ml",
+   "price": 272.0,
+   "regular_price": 403.0,
+   "deal_url": "https://www.myntra.com/30827600",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2024/SEPTEMBER/2/f7ez1Lzt_e00014060e664391b0a16feb11d32e6b.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "30827600",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 80.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798798108031
+  },
   {
    "title": "Kesh King Shampoo 600ml",
    "price": 224.0,
@@ -286,21 +316,6 @@
    "worth_score": 79.3,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798790444080
-  },
-  {
-   "title": "Glen Electric Room Heater 1000W",
-   "price": 999.0,
-   "regular_price": 1599.0,
-   "deal_url": "https://www.amazon.in/dp/B0DMVV6XG2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51c5uFXfksL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DMVV6XG2AXOGFIT0PZZ7G",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 80.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798790066770
   }
  ]
 }
