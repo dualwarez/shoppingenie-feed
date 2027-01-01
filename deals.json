@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T19:04:41.310494Z",
+ "fetched_at": "2027-01-01T19:06:27.133133Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "L’Oréal Paris Serum 15ml",
-   "price": 187.0,
-   "regular_price": 225.0,
-   "deal_url": "https://www.amazon.in/dp/B0GCDQYR4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/317jJdFSjfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GCDQYR4PA15APWRK6P7LBV",
-   "discount_pct": 17,
-   "is_lowest": true,
-   "worth_score": 76.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798829740857
-  },
   {
    "title": "SIGNORA WARE Stainless Steel Set Set Of 4",
    "price": 486.0,
@@ -29,7 +14,7 @@
    "discount_pct": 31,
    "is_lowest": true,
    "worth_score": 80.4,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798828508869
   },
   {
@@ -198,6 +183,21 @@
    "timestamp": 1798819844042
   },
   {
+   "title": "L’Oréal Paris Serum 15ml",
+   "price": 187.0,
+   "regular_price": 225.0,
+   "deal_url": "https://www.amazon.in/dp/B0GCDQYR4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/317jJdFSjfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GCDQYR4PA15APWRK6P7LBV",
+   "discount_pct": 17,
+   "is_lowest": true,
+   "worth_score": 76.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798829740857
+  },
+  {
    "title": "Marks & Spencer Men's Slim Trousers",
    "price": 899.0,
    "regular_price": 2242.0,
@@ -301,21 +301,6 @@
    "worth_score": 88.6,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798813833593
-  },
-  {
-   "title": "FOSSIL Analog Watch Men 44MM",
-   "price": 6646.0,
-   "regular_price": 15995.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmf3zh3y47zq3sq?pid=WATET6SFZAPGJPHR&lid=LSTWATET6SFZAPGJPHRXTMUF5&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/j2tbo280/watch/p/h/r/fs5280i-fossil-original-imaetxmxy3xpah2j.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "WATET6SFZAPGJPHRLSTWATET6SFZAPGJPHRXTMUF5",
-   "discount_pct": 58,
-   "is_lowest": true,
-   "worth_score": 89.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798812568828
   }
  ]
 }
