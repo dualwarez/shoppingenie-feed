@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T13:02:25.395747Z",
+ "fetched_at": "2027-01-01T13:04:25.600485Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "French Connection Unisex Watch 39mm",
+   "price": 828.0,
+   "regular_price": 1087.0,
+   "deal_url": "https://www.amazon.in/dp/B0FTV6S8HS?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41pZH7wKYfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FTV6S8HSA1JFLV2BUSJ5AK",
+   "discount_pct": 24,
+   "is_lowest": true,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798808166692
+  },
+  {
+   "title": "Bembika Cloth Diaper Baby Set Set of 8",
+   "price": 255.0,
+   "regular_price": 1649.0,
+   "deal_url": "https://www.amazon.in/dp/B084ZQDFCP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41s8veEUQQS.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B084ZQDFCPA15APWRK6P7LBV",
+   "discount_pct": 85,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798808116593
+  },
   {
    "title": "PoPo Toys Electric Gun Pichkari",
    "price": 389.0,
@@ -271,36 +301,6 @@
    "worth_score": 86.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798798519467
-  },
-  {
-   "title": "Himalaya Skin Care Combo 3pcs 100ml",
-   "price": 272.0,
-   "regular_price": 403.0,
-   "deal_url": "https://www.myntra.com/30827600",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2024/SEPTEMBER/2/f7ez1Lzt_e00014060e664391b0a16feb11d32e6b.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "30827600",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 80.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798798108031
-  },
-  {
-   "title": "Kesh King Shampoo 600ml",
-   "price": 224.0,
-   "regular_price": 299.0,
-   "deal_url": "https://www.myntra.com/17579092",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/SEPTEMBER/4/gGiWjch4_9fca2a08c1874299a1477f45063193bc.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "17579092",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 76.5,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798797666732
   }
  ]
 }
