@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T16:10:53.163260Z",
+ "fetched_at": "2027-01-01T16:12:25.425167Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Marks & Spencer Men's Slim Trousers",
+   "price": 899.0,
+   "regular_price": 2242.0,
+   "deal_url": "https://www.amazon.in/dp/B09RSQJDZ2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31DkBFHBDVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09RSQJDZ2A1WYWER0W24N8S",
+   "discount_pct": 60,
+   "is_lowest": true,
+   "worth_score": 85.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798819183599
+  },
   {
    "title": "Rangriti Women Palazzo",
    "price": 226.0,
