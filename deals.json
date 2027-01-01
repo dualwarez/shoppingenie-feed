@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T17:56:27.487809Z",
+ "fetched_at": "2027-01-01T17:58:27.884371Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -316,6 +316,21 @@
    "worth_score": 77.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798810949760
+  },
+  {
+   "title": "Amul Men’s Cotton Vest Pack of 5",
+   "price": 289.0,
+   "regular_price": 580.0,
+   "deal_url": "https://www.amazon.in/dp/B0CQTKC5N5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41i32-M9QEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CQTKC5N5A1WYWER0W24N8S",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 86.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798810626302
   }
  ]
 }
