@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T20:42:26.436133Z",
+ "fetched_at": "2027-01-01T20:44:26.110831Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "French Connection Women Watch",
+   "price": 1299.0,
+   "regular_price": 1946.0,
+   "deal_url": "https://www.amazon.in/dp/B0FWCTLTC9?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31asrwa+cZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FWCTLTC9A1JFLV2BUSJ5AK",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 82.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798835220362
+  },
   {
    "title": "Sparkmate PU Sponge Pad Set of 2",
    "price": 20.0,
@@ -181,21 +196,6 @@
    "worth_score": 82.7,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798821623452
-  },
-  {
-   "title": "French Connection Women Watch",
-   "price": 1299.0,
-   "regular_price": 1946.0,
-   "deal_url": "https://www.amazon.in/dp/B0FWCTLTC9?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31asrwa+cZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FWCTLTC9A1JFLV2BUSJ5AK",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 82.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798835220362
   },
   {
    "title": "AQUA RED Talc Powder Set 2-Pack 100g",
