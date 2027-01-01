@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T12:01:29.115363Z",
+ "fetched_at": "2027-01-01T12:02:26.418937Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "NOBERO Men's Lightweight Sunscreen Jacket",
+   "price": 779.0,
+   "regular_price": 1195.0,
+   "deal_url": "https://www.amazon.in/dp/B0H6MYJ7SJ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41gsqtXNauL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H6MYJ7SJA1WYWER0W24N8S",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 81.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798804076560
+  },
+  {
+   "title": "Vega Scalp Massager Brush",
+   "price": 129.0,
+   "regular_price": 205.0,
+   "deal_url": "https://www.amazon.in/dp/B0CPM11P2V?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31tc+gFcdbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CPM11P2VA15APWRK6P7LBV",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 76.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798803720907
+  },
   {
    "title": "The Attic Man's Kitchen Cabinet",
    "price": 9819.0,
