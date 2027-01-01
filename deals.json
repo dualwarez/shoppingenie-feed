@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T11:46:25.171401Z",
+ "fetched_at": "2027-01-01T11:48:27.060917Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Vega Scalp Massager Brush",
+   "price": 129.0,
+   "regular_price": 205.0,
+   "deal_url": "https://www.amazon.in/dp/B0CPM11P2V?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31tc+gFcdbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CPM11P2VA15APWRK6P7LBV",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 76.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798803720907
+  },
   {
    "title": "The Attic Man's Kitchen Cabinet",
    "price": 9819.0,
@@ -59,7 +74,7 @@
    "discount_pct": 69,
    "is_lowest": true,
    "worth_score": 82.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798801194513
   },
   {
@@ -286,36 +301,6 @@
    "worth_score": 83.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798796783867
-  },
-  {
-   "title": "HomeTown Garcia Fabric Lounger",
-   "price": 43303.0,
-   "regular_price": 63378.0,
-   "deal_url": "https://www.amazon.in/dp/B082XH2TSJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Ra8v+FNIL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B082XH2TSJAXOGFIT0PZZ7G",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 80.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798796098183
-  },
-  {
-   "title": "VILLAIN Men Eau De Parfum 50ml",
-   "price": 149.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.myntra.com/39445876",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/FEBRUARY/16/t3bH6erI_af25adbf73a842928c0e858c029b5860.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "39445876",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798795806790
   }
  ]
 }
