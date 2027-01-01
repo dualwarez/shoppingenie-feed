@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T15:12:27.012814Z",
+ "fetched_at": "2027-01-01T15:14:24.313983Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "L'Oréal Paris Shampoo Refill 500ml",
+   "price": 275.0,
+   "regular_price": 359.0,
+   "deal_url": "https://www.amazon.in/dp/B0FV8LB7JS?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41+ejLQ4qbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FV8LB7JSA15APWRK6P7LBV",
+   "discount_pct": 23,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798816231711
+  },
   {
    "title": "Amazon Brand Myx Women's Dhoti Pants",
    "price": 259.0,
@@ -301,21 +316,6 @@
    "worth_score": 76.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798803720907
-  },
-  {
-   "title": "The Attic Man's Kitchen Cabinet",
-   "price": 9819.0,
-   "regular_price": 17653.0,
-   "deal_url": "https://www.amazon.in/dp/B08WCN1FS8?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41yVBUZVIpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08WCN1FS8AXOGFIT0PZZ7G",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 80.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798803095767
   }
  ]
 }
