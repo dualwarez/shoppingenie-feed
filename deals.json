@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T18:20:53.666248Z",
+ "fetched_at": "2027-01-01T18:22:25.730343Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Pspeaches Girls Cotton Kurta Set 2 Piece",
+   "price": 694.0,
+   "regular_price": 3330.0,
+   "deal_url": "https://www.amazon.in/dp/B0H6SC7X5T?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/418ZrmiDtaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H6SC7X5TA1WYWER0W24N8S",
+   "discount_pct": 79,
+   "is_lowest": false,
+   "worth_score": 81.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798827248628
+  },
   {
    "title": "French Essence Deodorant 150ml 1 Pack",
    "price": 102.0,
@@ -301,21 +316,6 @@
    "worth_score": 80.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798812036905
-  },
-  {
-   "title": "MILTON Insulated Steel Casserole 750ml",
-   "price": 200.0,
-   "regular_price": 343.0,
-   "deal_url": "https://www.amazon.in/dp/B0DZ23H649?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31scpCpRRfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DZ23H649AXOGFIT0PZZ7G",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 84.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798811666042
   }
  ]
 }
