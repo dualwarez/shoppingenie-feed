@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T05:10:53.100885Z",
+ "fetched_at": "2027-01-01T05:12:49.873389Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798775679759
   },
   {
+   "title": "Presto! Liquid Handwash 5L",
+   "price": 314.0,
+   "regular_price": 490.0,
+   "deal_url": "https://www.amazon.in/dp/B0GWRYNYV8?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/418mZFdzNmL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GWRYNYV8A15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798779970978
+  },
+  {
    "title": "Cetaphil Baby Lotion & Set 50ml",
    "price": 145.0,
    "regular_price": 525.0,
@@ -286,36 +301,6 @@
    "worth_score": 85.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798773686649
-  },
-  {
-   "title": "Wild Stone Perfume Men 50ml 2-Pack",
-   "price": 449.0,
-   "regular_price": 636.0,
-   "deal_url": "https://www.amazon.in/dp/B08WB1W73H?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41zcUAYIepL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08WB1W73HA15APWRK6P7LBV",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 75.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798772971040
-  },
-  {
-   "title": "GNC Protein Powder Male 4Kg",
-   "price": 1999.0,
-   "regular_price": 3847.0,
-   "deal_url": "https://www.myntra.com/27826856",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/27826856/2024/2/23/bba6950a-ce9c-4d76-892b-0adbfd3fc6621708688002350GNCProPerformanceBulk1340PromotesTargetedGainsDoubleChocolat1.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "27826856",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 87.8,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798772062041
   }
  ]
 }
