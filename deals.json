@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-01T11:54:26.098626Z",
+ "fetched_at": "2027-01-01T11:56:26.529558Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Vega Scalp Massager Brush",
-   "price": 129.0,
-   "regular_price": 205.0,
-   "deal_url": "https://www.amazon.in/dp/B0CPM11P2V?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31tc+gFcdbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CPM11P2VA15APWRK6P7LBV",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 76.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798803720907
-  },
-  {
-   "title": "The Attic Man's Kitchen Cabinet",
-   "price": 9819.0,
-   "regular_price": 17653.0,
-   "deal_url": "https://www.amazon.in/dp/B08WCN1FS8?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41yVBUZVIpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08WCN1FS8AXOGFIT0PZZ7G",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 80.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798803095767
-  },
-  {
-   "title": "S.J ORGANICS NPK 19-19-19 Fertilizer 1Kg",
-   "price": 85.0,
-   "regular_price": 169.0,
-   "deal_url": "https://www.amazon.in/dp/B0FH25KPZB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/419fKm8+txL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FH25KPZBA2AL6IVND0I91F",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798802094508
-  },
   {
    "title": "Athom Living Cotton Bath Towel 75x150cm",
    "price": 252.0,
@@ -74,7 +29,7 @@
    "discount_pct": 69,
    "is_lowest": true,
    "worth_score": 82.1,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798801194513
   },
   {
@@ -119,7 +74,7 @@
    "discount_pct": 45,
    "is_lowest": true,
    "worth_score": 84.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798800648065
   },
   {
@@ -134,7 +89,7 @@
    "discount_pct": 48,
    "is_lowest": true,
    "worth_score": 86.9,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798800636746
   },
   {
@@ -226,6 +181,51 @@
    "worth_score": 76.5,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798797666732
+  },
+  {
+   "title": "Vega Scalp Massager Brush",
+   "price": 129.0,
+   "regular_price": 205.0,
+   "deal_url": "https://www.amazon.in/dp/B0CPM11P2V?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31tc+gFcdbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CPM11P2VA15APWRK6P7LBV",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 76.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798803720907
+  },
+  {
+   "title": "The Attic Man's Kitchen Cabinet",
+   "price": 9819.0,
+   "regular_price": 17653.0,
+   "deal_url": "https://www.amazon.in/dp/B08WCN1FS8?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41yVBUZVIpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08WCN1FS8AXOGFIT0PZZ7G",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 80.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798803095767
+  },
+  {
+   "title": "S.J ORGANICS NPK 19-19-19 Fertilizer 1Kg",
+   "price": 85.0,
+   "regular_price": 169.0,
+   "deal_url": "https://www.amazon.in/dp/B0FH25KPZB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/419fKm8+txL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FH25KPZBA2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798802094508
   },
   {
    "title": "Mario Brown Masking Tape 6mm 12-Pack",
