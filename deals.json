@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-01T05:24:27.981209Z",
+ "fetched_at": "2027-01-01T05:26:25.577391Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "BoroPlus Moisturising Cream 200ml",
-   "price": 117.0,
-   "regular_price": 159.0,
-   "deal_url": "https://www.amazon.in/dp/B0B8QG4K3G?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31P2+B+QZGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0B8QG4K3GA15APWRK6P7LBV",
-   "discount_pct": 26,
-   "is_lowest": true,
-   "worth_score": 81.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798780225675
-  },
-  {
-   "title": "Presto! Liquid Handwash 5L",
-   "price": 314.0,
-   "regular_price": 490.0,
-   "deal_url": "https://www.amazon.in/dp/B0GWRYNYV8?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/418mZFdzNmL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GWRYNYV8A15APWRK6P7LBV",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798779970978
-  },
-  {
-   "title": "FX10 Car Perfume Gel Freshener 125g",
-   "price": 117.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.amazon.in/dp/B0H514KP2T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YQBOHQgRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H514KP2TA2AL6IVND0I91F",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 83.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798779628501
-  },
   {
    "title": "Pigeon BMI Weighing Machine 180kg",
    "price": 349.0,
@@ -59,7 +14,7 @@
    "discount_pct": 30,
    "is_lowest": true,
    "worth_score": 80.0,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798779024760
   },
   {
@@ -228,6 +183,66 @@
    "timestamp": 1798774926402
   },
   {
+   "title": "Canon Laser Toner Cartridge",
+   "price": 996.0,
+   "regular_price": 1812.0,
+   "deal_url": "https://www.amazon.in/dp/B00YBIM1F4?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Mfeykug9L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00YBIM1F4AJ6SIZC8YQDZX",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 85.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798780560627
+  },
+  {
+   "title": "BoroPlus Moisturising Cream 200ml",
+   "price": 117.0,
+   "regular_price": 159.0,
+   "deal_url": "https://www.amazon.in/dp/B0B8QG4K3G?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31P2+B+QZGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0B8QG4K3GA15APWRK6P7LBV",
+   "discount_pct": 26,
+   "is_lowest": true,
+   "worth_score": 81.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798780225675
+  },
+  {
+   "title": "Presto! Liquid Handwash 5L",
+   "price": 314.0,
+   "regular_price": 490.0,
+   "deal_url": "https://www.amazon.in/dp/B0GWRYNYV8?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/418mZFdzNmL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GWRYNYV8A15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798779970978
+  },
+  {
+   "title": "FX10 Car Perfume Gel Freshener 125g",
+   "price": 117.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0H514KP2T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41YQBOHQgRL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H514KP2TA2AL6IVND0I91F",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 83.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798779628501
+  },
+  {
    "title": "CG Electric Kettle 1.5L",
    "price": 383.0,
    "regular_price": 655.0,
@@ -286,21 +301,6 @@
    "worth_score": 80.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798774355123
-  },
-  {
-   "title": "Herbigiri Khadi Face Wash 210ml x2",
-   "price": 117.0,
-   "regular_price": 192.0,
-   "deal_url": "https://www.amazon.in/dp/B0H3FM8PZ4?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Izn0IWppL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H3FM8PZ4A15APWRK6P7LBV",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 81.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798774151166
   }
  ]
 }
