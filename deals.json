@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T16:44:25.272381Z",
+ "fetched_at": "2027-01-01T16:46:25.755583Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BOROSIL Coffee & Cup Set of 6 140ml",
+   "price": 400.0,
+   "regular_price": 661.0,
+   "deal_url": "https://www.amazon.in/dp/B0C89GJJ65?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41AE8bmUPML.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C89GJJ65AXOGFIT0PZZ7G",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 82.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798821623452
+  },
   {
    "title": "AQUA RED Talc Powder Set 2-Pack 100g",
    "price": 29.0,
@@ -14,7 +29,7 @@
    "discount_pct": 53,
    "is_lowest": true,
    "worth_score": 84.7,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798820590938
   },
   {
@@ -74,7 +89,7 @@
    "discount_pct": 51,
    "is_lowest": true,
    "worth_score": 86.4,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798818626739
   },
   {
