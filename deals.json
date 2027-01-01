@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-01T20:46:25.647236Z",
+ "fetched_at": "2027-01-01T20:48:26.096705Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "French Connection Women Watch",
-   "price": 1299.0,
-   "regular_price": 1946.0,
-   "deal_url": "https://www.amazon.in/dp/B0FWCTLTC9?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31asrwa+cZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FWCTLTC9A1JFLV2BUSJ5AK",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 82.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798835220362
-  },
-  {
-   "title": "Sparkmate PU Sponge Pad Set of 2",
-   "price": 20.0,
-   "regular_price": 28.0,
-   "deal_url": "https://www.amazon.in/dp/B0C77HKTSC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/412kjQGg9CL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C77HKTSCAJ6SIZC8YQDZX",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 77.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798834140338
-  },
   {
    "title": "Ratna's 5-in-1 Board Game Kids",
    "price": 279.0,
@@ -213,6 +183,21 @@
    "timestamp": 1798820590938
   },
   {
+   "title": "Sparkmate PU Sponge Pad Set of 2",
+   "price": 20.0,
+   "regular_price": 28.0,
+   "deal_url": "https://www.amazon.in/dp/B0C77HKTSC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/412kjQGg9CL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C77HKTSCAJ6SIZC8YQDZX",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 77.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798834140338
+  },
+  {
    "title": "Bombay Shaving Company Shaving Kit Men",
    "price": 399.0,
    "regular_price": 684.0,
@@ -301,6 +286,21 @@
    "worth_score": 76.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798816231711
+  },
+  {
+   "title": "Amazon Brand Myx Women's Dhoti Pants",
+   "price": 259.0,
+   "regular_price": 439.0,
+   "deal_url": "https://www.amazon.in/dp/B0C7ZF37S5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Sry8BvMNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C7ZF37S5A1WYWER0W24N8S",
+   "discount_pct": 41,
+   "is_lowest": false,
+   "worth_score": 80.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798815758819
   }
  ]
 }
