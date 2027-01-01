@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T02:04:25.973101Z",
+ "fetched_at": "2027-01-01T02:06:29.557901Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,36 @@
    "worth_score": 90.3,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798743512018
+  },
+  {
+   "title": "KORREL SEEDS Gardening Tool Set of 3-Piece",
+   "price": 85.0,
+   "regular_price": 168.0,
+   "deal_url": "https://www.amazon.in/dp/B0GXXRY27T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31E0hnlY6uL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GXXRY27TA2AL6IVND0I91F",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 87.1,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798743022112
+  },
+  {
+   "title": "Presto! Bamboo Kitchen Towels Pack of 2",
+   "price": 213.0,
+   "regular_price": 369.0,
+   "deal_url": "https://www.amazon.in/dp/B0HGGM9JBX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41guEaRQShL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HGGM9JBXA15APWRK6P7LBV",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 84.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798742976667
   }
  ]
 }
