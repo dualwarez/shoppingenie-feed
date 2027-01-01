@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T05:48:24.576197Z",
+ "fetched_at": "2027-01-01T05:50:50.185039Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Tribe Kombucha Drink 250ml 18 Pack",
-   "price": 764.0,
-   "regular_price": 1205.0,
-   "deal_url": "https://www.amazon.in/dp/B0GZ7V6KW4?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51ZJ-cm7Y+L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GZ7V6KW4A15APWRK6P7LBV",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 80.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798781660388
-  },
   {
    "title": "Puma Men Sneakers",
    "price": 1350.0,
@@ -183,21 +168,6 @@
    "timestamp": 1798778221997
   },
   {
-   "title": "SJ Organics Neem Oil 675ml Concentrate",
-   "price": 165.0,
-   "regular_price": 329.0,
-   "deal_url": "https://www.amazon.in/dp/B0F3TFFQKF?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/312ay4d51aL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F3TFFQKFA2AL6IVND0I91F",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798782064167
-  },
-  {
    "title": "Mario Masking Tape, 6mm, 24 Pack",
    "price": 167.0,
    "regular_price": 313.0,
@@ -301,6 +271,36 @@
    "worth_score": 82.1,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798774926402
+  },
+  {
+   "title": "CG Electric Kettle 1.5L",
+   "price": 383.0,
+   "regular_price": 655.0,
+   "deal_url": "https://www.amazon.in/dp/B0GSQH6CSB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31WhdslA2qL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GSQH6CSBAXOGFIT0PZZ7G",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 83.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798774501140
+  },
+  {
+   "title": "Prestige Castlite Cast Iron 20cm 0.8L",
+   "price": 955.0,
+   "regular_price": 1489.0,
+   "deal_url": "https://www.amazon.in/dp/B0G5Y7CBXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/410r4jJliGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G5Y7CBXYAXOGFIT0PZZ7G",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 82.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798774496802
   }
  ]
 }
