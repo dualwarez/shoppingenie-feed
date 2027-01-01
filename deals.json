@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T15:01:26.917091Z",
+ "fetched_at": "2027-01-01T15:02:25.768847Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -29,7 +29,7 @@
    "discount_pct": 56,
    "is_lowest": true,
    "worth_score": 88.6,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798813833593
   },
   {
@@ -301,6 +301,66 @@
    "worth_score": 80.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798803095767
+  },
+  {
+   "title": "S.J ORGANICS NPK 19-19-19 Fertilizer 1Kg",
+   "price": 85.0,
+   "regular_price": 169.0,
+   "deal_url": "https://www.amazon.in/dp/B0FH25KPZB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/419fKm8+txL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FH25KPZBA2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798802094508
+  },
+  {
+   "title": "Athom Living Cotton Bath Towel 75x150cm",
+   "price": 252.0,
+   "regular_price": 385.0,
+   "deal_url": "https://www.amazon.in/dp/B07PDMQR5Q?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/513qkhKtr9L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07PDMQR5QA2AL6IVND0I91F",
+   "discount_pct": 35,
+   "is_lowest": false,
+   "worth_score": 79.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798801276134
+  },
+  {
+   "title": "FunBizz Wooden Construction Vehicles Puzzle Kids",
+   "price": 62.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0H6PNKGCX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51FIDqaktWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H6PNKGCXA15APWRK6P7LBV",
+   "discount_pct": 69,
+   "is_lowest": true,
+   "worth_score": 82.1,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798801194513
+  },
+  {
+   "title": "Chaimaa Chamomile Tea, 15 Sachets",
+   "price": 380.0,
+   "regular_price": 649.0,
+   "deal_url": "https://www.amazon.in/dp/B0F62WBWMZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41P6MdGzr-L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F62WBWMZA15APWRK6P7LBV",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798801156309
   }
  ]
 }
