@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T18:48:25.589545Z",
+ "fetched_at": "2027-01-01T18:50:50.011913Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "SIGNORA WARE Stainless Steel Set Set Of 4",
-   "price": 486.0,
-   "regular_price": 705.0,
-   "deal_url": "https://www.amazon.in/dp/B07TJB4D61?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41DhMzkuCQL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07TJB4D61AXOGFIT0PZZ7G",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798828508869
-  },
   {
    "title": "Pspeaches Girls Cotton Kurta Set 2 Piece",
    "price": 694.0,
