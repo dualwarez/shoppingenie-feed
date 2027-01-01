@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T09:48:26.309541Z",
+ "fetched_at": "2027-01-01T09:50:55.493903Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798790444080
   },
   {
+   "title": "HomeTown Garcia Fabric Lounger",
+   "price": 43303.0,
+   "regular_price": 63378.0,
+   "deal_url": "https://www.amazon.in/dp/B082XH2TSJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Ra8v+FNIL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B082XH2TSJAXOGFIT0PZZ7G",
+   "discount_pct": 32,
+   "is_lowest": true,
+   "worth_score": 80.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798796098183
+  },
+  {
    "title": "Glen Electric Room Heater 1000W",
    "price": 999.0,
    "regular_price": 1599.0,
@@ -286,36 +301,6 @@
    "worth_score": 82.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798788279803
-  },
-  {
-   "title": "BonKaso Mop Refill Pads 2-Pack",
-   "price": 64.0,
-   "regular_price": 215.0,
-   "deal_url": "https://www.amazon.in/dp/B0DP51LLB7?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31HRZRUiATL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DP51LLB7AJ6SIZC8YQDZX",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798787290554
-  },
-  {
-   "title": "Lifelong Kids Slide Rocker Basketball Set",
-   "price": 1349.0,
-   "regular_price": 1994.0,
-   "deal_url": "https://www.amazon.in/dp/B0DSWC6D4K?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41iWM3D3FiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DSWC6D4KA15APWRK6P7LBV",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 81.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798786271803
   }
  ]
 }
