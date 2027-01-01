@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T05:12:49.873389Z",
+ "fetched_at": "2027-01-01T05:14:29.986782Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Presto! Liquid Handwash 5L",
+   "price": 314.0,
+   "regular_price": 490.0,
+   "deal_url": "https://www.amazon.in/dp/B0GWRYNYV8?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/418mZFdzNmL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GWRYNYV8A15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798779970978
+  },
   {
    "title": "FX10 Car Perfume Gel Freshener 125g",
    "price": 117.0,
@@ -181,21 +196,6 @@
    "worth_score": 83.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798775679759
-  },
-  {
-   "title": "Presto! Liquid Handwash 5L",
-   "price": 314.0,
-   "regular_price": 490.0,
-   "deal_url": "https://www.amazon.in/dp/B0GWRYNYV8?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/418mZFdzNmL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GWRYNYV8A15APWRK6P7LBV",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798779970978
   },
   {
    "title": "Cetaphil Baby Lotion & Set 50ml",
