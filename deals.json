@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T02:56:29.469556Z",
+ "fetched_at": "2027-01-01T02:58:46.369436Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 86.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798744022240
-  },
-  {
-   "title": "Dabur Kids Toothpaste 160g Pack",
-   "price": 129.0,
-   "regular_price": 242.0,
-   "deal_url": "https://www.amazon.in/dp/B0G1MZLKTZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/511ZpaL5nVL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G1MZLKTZA15APWRK6P7LBV",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 83.5,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798743787262
   }
  ]
 }
