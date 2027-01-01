@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T13:01:28.497833Z",
+ "fetched_at": "2027-01-01T13:02:25.395747Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Bembika Cloth Diaper Baby Set Set of 8",
-   "price": 255.0,
-   "regular_price": 1649.0,
-   "deal_url": "https://www.amazon.in/dp/B084ZQDFCP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41s8veEUQQS.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B084ZQDFCPA15APWRK6P7LBV",
-   "discount_pct": 85,
-   "is_lowest": true,
-   "worth_score": 76.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798808116593
-  },
   {
    "title": "PoPo Toys Electric Gun Pichkari",
    "price": 389.0,
@@ -301,6 +286,21 @@
    "worth_score": 80.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798798108031
+  },
+  {
+   "title": "Kesh King Shampoo 600ml",
+   "price": 224.0,
+   "regular_price": 299.0,
+   "deal_url": "https://www.myntra.com/17579092",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/SEPTEMBER/4/gGiWjch4_9fca2a08c1874299a1477f45063193bc.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "17579092",
+   "discount_pct": 25,
+   "is_lowest": true,
+   "worth_score": 76.5,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798797666732
   }
  ]
 }
