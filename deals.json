@@ -1,7 +1,67 @@
 {
- "fetched_at": "2027-01-01T07:34:25.594949Z",
+ "fetched_at": "2027-01-01T07:36:26.125384Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Amazon Brand Myx Women's Cotton Kurta",
+   "price": 379.0,
+   "regular_price": 728.0,
+   "deal_url": "https://www.amazon.in/dp/B0C1PBD572?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41MNM+k2PSL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C1PBD572A1WYWER0W24N8S",
+   "discount_pct": 48,
+   "is_lowest": false,
+   "worth_score": 82.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798788279803
+  },
+  {
+   "title": "BonKaso Mop Refill Pads 2-Pack",
+   "price": 64.0,
+   "regular_price": 215.0,
+   "deal_url": "https://www.amazon.in/dp/B0DP51LLB7?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31HRZRUiATL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DP51LLB7AJ6SIZC8YQDZX",
+   "discount_pct": 70,
+   "is_lowest": true,
+   "worth_score": 89.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798787290554
+  },
+  {
+   "title": "Lifelong Kids Slide Rocker Basketball Set",
+   "price": 1349.0,
+   "regular_price": 1994.0,
+   "deal_url": "https://www.amazon.in/dp/B0DSWC6D4K?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41iWM3D3FiL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DSWC6D4KA15APWRK6P7LBV",
+   "discount_pct": 32,
+   "is_lowest": true,
+   "worth_score": 81.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798786271803
+  },
+  {
+   "title": "ONLY Women's High Rise Jeans",
+   "price": 477.0,
+   "regular_price": 899.0,
+   "deal_url": "https://www.amazon.in/dp/B09DD5R7CJ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31IuJ6RO9pL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09DD5R7CJA1WYWER0W24N8S",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 83.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798786117350
+  },
   {
    "title": "Spykar Women Shirts",
    "price": 349.0,
@@ -14,7 +74,7 @@
    "discount_pct": 46,
    "is_lowest": true,
    "worth_score": 86.4,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798785523373
   },
   {
@@ -183,36 +243,6 @@
    "timestamp": 1798781116803
   },
   {
-   "title": "Lifelong Kids Slide Rocker Basketball Set",
-   "price": 1349.0,
-   "regular_price": 1994.0,
-   "deal_url": "https://www.amazon.in/dp/B0DSWC6D4K?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41iWM3D3FiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DSWC6D4KA15APWRK6P7LBV",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 81.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798786271803
-  },
-  {
-   "title": "ONLY Women's High Rise Jeans",
-   "price": 477.0,
-   "regular_price": 899.0,
-   "deal_url": "https://www.amazon.in/dp/B09DD5R7CJ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31IuJ6RO9pL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09DD5R7CJA1WYWER0W24N8S",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 83.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798786117350
-  },
-  {
    "title": "Bergner Non Stick Casserole 28cm 6L",
    "price": 1948.0,
    "regular_price": 3089.0,
@@ -271,36 +301,6 @@
    "worth_score": 81.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798779970978
-  },
-  {
-   "title": "FX10 Car Perfume Gel Freshener 125g",
-   "price": 117.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.amazon.in/dp/B0H514KP2T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YQBOHQgRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H514KP2TA2AL6IVND0I91F",
-   "discount_pct": 41,
-   "is_lowest": true,
-   "worth_score": 83.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798779628501
-  },
-  {
-   "title": "Pigeon BMI Weighing Machine 180kg",
-   "price": 349.0,
-   "regular_price": 499.0,
-   "deal_url": "https://www.amazon.in/dp/B0DHXYZQP8?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41JU+YO2VwL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DHXYZQP8A2GTG1HPYW8M2P",
-   "discount_pct": 30,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798779024760
   }
  ]
 }
