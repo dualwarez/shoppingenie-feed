@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T04:46:25.144161Z",
+ "fetched_at": "2027-01-01T04:48:41.464663Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,36 @@
    "timestamp": 1798774151166
   },
   {
+   "title": "ATTRO Water Bottle Set of 2-Pack of 1.5L",
+   "price": 188.0,
+   "regular_price": 315.0,
+   "deal_url": "https://www.amazon.in/dp/B0H7B5KWVC?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41amL0m9fkL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H7B5KWVCAXOGFIT0PZZ7G",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 83.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778457687
+  },
+  {
+   "title": "Presto! Mark Plastic Broom",
+   "price": 255.0,
+   "regular_price": 369.0,
+   "deal_url": "https://www.amazon.in/dp/B0CV46B5X8?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21Yyw8tbjVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CV46B5X8AJ6SIZC8YQDZX",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 78.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778221997
+  },
+  {
    "title": "Revlon Concealer Light Medium",
    "price": 328.0,
    "regular_price": 523.0,
@@ -271,36 +301,6 @@
    "worth_score": 86.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798770698050
-  },
-  {
-   "title": "Ancy Foods Gift Pack of 4 Items 100Grams",
-   "price": 489.0,
-   "regular_price": 1102.0,
-   "deal_url": "https://www.amazon.in/dp/B0HMWCQ2M5?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41xvy15C8UL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HMWCQ2M5A15APWRK6P7LBV",
-   "discount_pct": 56,
-   "is_lowest": true,
-   "worth_score": 88.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798769697756
-  },
-  {
-   "title": "Pureit Vertical Water Geyser 15L",
-   "price": 3979.0,
-   "regular_price": 6199.0,
-   "deal_url": "https://www.amazon.in/dp/B0HP9J5X4V?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31dfLjIz2pL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HP9J5X4VAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 78.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798769684143
   }
  ]
 }
