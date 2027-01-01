@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T13:08:24.354000Z",
+ "fetched_at": "2027-01-01T13:10:53.176713Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "French Connection Unisex Watch 39mm",
-   "price": 828.0,
-   "regular_price": 1087.0,
-   "deal_url": "https://www.amazon.in/dp/B0FTV6S8HS?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41pZH7wKYfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FTV6S8HSA1JFLV2BUSJ5AK",
-   "discount_pct": 24,
-   "is_lowest": true,
-   "worth_score": 80.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798808166692
-  },
   {
    "title": "Bembika Cloth Diaper Baby Set Set of 8",
    "price": 255.0,
@@ -29,7 +14,7 @@
    "discount_pct": 85,
    "is_lowest": true,
    "worth_score": 76.6,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798808116593
   },
   {
@@ -196,6 +181,21 @@
    "worth_score": 84.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798801156309
+  },
+  {
+   "title": "French Connection Unisex Watch 39mm",
+   "price": 828.0,
+   "regular_price": 1087.0,
+   "deal_url": "https://www.amazon.in/dp/B0FTV6S8HS?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41pZH7wKYfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FTV6S8HSA1JFLV2BUSJ5AK",
+   "discount_pct": 24,
+   "is_lowest": true,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798808166692
   },
   {
    "title": "Tokyo Talkies Women's Short Sleeve Dress",
