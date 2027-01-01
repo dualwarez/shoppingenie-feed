@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T01:56:26.016575Z",
+ "fetched_at": "2027-01-01T01:58:25.555016Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Amazon Basics Sanitary Women 80 Pack 2",
+   "price": 248.0,
+   "regular_price": 379.0,
+   "deal_url": "https://www.amazon.in/dp/B0G14VNZ28?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Ed1izPcpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G14VNZ28A15APWRK6P7LBV",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 81.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798767541992
+  },
   {
    "title": "Boldfit Rain Cover Backpack Adjustable",
    "price": 149.0,
@@ -286,36 +301,6 @@
    "worth_score": 87.1,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798743022112
-  },
-  {
-   "title": "Presto! Bamboo Kitchen Towels Pack of 2",
-   "price": 213.0,
-   "regular_price": 369.0,
-   "deal_url": "https://www.amazon.in/dp/B0HGGM9JBX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41guEaRQShL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HGGM9JBXA15APWRK6P7LBV",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 84.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798742976667
-  },
-  {
-   "title": "Resistance Power Band Light Exercise",
-   "price": 36.0,
-   "regular_price": 68.0,
-   "deal_url": "https://www.amazon.in/dp/B01JEBV6PS?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41xSYc1xmJL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B01JEBV6PSAXOGFIT0PZZ7G",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 88.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798742875856
   }
  ]
 }
