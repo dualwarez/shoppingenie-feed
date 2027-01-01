@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T15:11:03.684155Z",
+ "fetched_at": "2027-01-01T15:12:27.012814Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Amazon Brand Myx Women's Dhoti Pants",
+   "price": 259.0,
+   "regular_price": 439.0,
+   "deal_url": "https://www.amazon.in/dp/B0C7ZF37S5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Sry8BvMNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C7ZF37S5A1WYWER0W24N8S",
+   "discount_pct": 41,
+   "is_lowest": false,
+   "worth_score": 80.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798815758819
+  },
   {
    "title": "Spacewood Single Size Engineered Wood Bed",
    "price": 7357.0,
