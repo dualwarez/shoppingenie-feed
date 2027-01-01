@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T02:18:26.659986Z",
+ "fetched_at": "2027-01-01T02:20:56.667039Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,51 +301,6 @@
    "worth_score": 83.7,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798743625951
-  },
-  {
-   "title": "Sedell Paris Lip Liner 2g",
-   "price": 81.0,
-   "regular_price": 425.0,
-   "deal_url": "https://www.amazon.in/dp/B07QV2NV2H?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21S-GBkm9PL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07QV2NV2HA15APWRK6P7LBV",
-   "discount_pct": 81,
-   "is_lowest": true,
-   "worth_score": 95.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798743603478
-  },
-  {
-   "title": "Open Secret Dates Healthy Snacks 1kg",
-   "price": 145.0,
-   "regular_price": 374.0,
-   "deal_url": "https://www.amazon.in/dp/B0DV3Y1HMB?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41F8ebaxpdL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DV3Y1HMBARENK22K2PQRH",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 90.3,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798743512018
-  },
-  {
-   "title": "KORREL SEEDS Gardening Tool Set of 3-Piece",
-   "price": 85.0,
-   "regular_price": 168.0,
-   "deal_url": "https://www.amazon.in/dp/B0GXXRY27T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31E0hnlY6uL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GXXRY27TA2AL6IVND0I91F",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 87.1,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798743022112
   }
  ]
 }
