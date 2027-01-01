@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:16:39.780648Z",
+ "fetched_at": "2027-01-01T18:18:25.503505Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 80.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798812036905
-  },
-  {
-   "title": "MILTON Insulated Steel Casserole 750ml",
-   "price": 200.0,
-   "regular_price": 343.0,
-   "deal_url": "https://www.amazon.in/dp/B0DZ23H649?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31scpCpRRfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DZ23H649AXOGFIT0PZZ7G",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 84.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798811666042
   }
  ]
 }
