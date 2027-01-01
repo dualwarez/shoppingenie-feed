@@ -1,19 +1,64 @@
 {
- "fetched_at": "2027-01-01T16:22:26.228876Z",
+ "fetched_at": "2027-01-01T16:24:43.672553Z",
  "source": "shoppingenie.in",
  "deals": [
   {
+   "title": "Amazon Brand Symbol Women's Cotton T-Shirt",
+   "price": 279.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B083JMG5VT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31cPx4BkQiL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B083JMG5VTA1WYWER0W24N8S",
+   "discount_pct": 53,
+   "is_lowest": false,
+   "worth_score": 84.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798819844042
+  },
+  {
+   "title": "Marks & Spencer Men's Slim Trousers",
+   "price": 899.0,
+   "regular_price": 2242.0,
+   "deal_url": "https://www.amazon.in/dp/B09RSQJDZ2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31DkBFHBDVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09RSQJDZ2A1WYWER0W24N8S",
+   "discount_pct": 60,
+   "is_lowest": true,
+   "worth_score": 85.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798819183599
+  },
+  {
+   "title": "Rangriti Women Palazzo",
+   "price": 226.0,
+   "regular_price": 461.0,
+   "deal_url": "https://www.amazon.in/dp/B0F2FQ2FCM?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Gp83vn8sL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F2FQ2FCMA1WYWER0W24N8S",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 86.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798818626739
+  },
+  {
    "title": "The Indian Garage Co Men's Trousers",
-   "price": 489.0,
+   "price": 465.0,
    "regular_price": 857.0,
    "deal_url": "https://www.amazon.in/dp/B0DPQZR3F5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/31oe57Wtu6L.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0DPQZR3F5A1WYWER0W24N8S",
-   "discount_pct": 43,
+   "discount_pct": 46,
    "is_lowest": true,
-   "worth_score": 84.2,
+   "worth_score": 85.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798817229675
   },
@@ -183,21 +228,6 @@
    "timestamp": 1798810626302
   },
   {
-   "title": "Rangriti Women Palazzo",
-   "price": 226.0,
-   "regular_price": 461.0,
-   "deal_url": "https://www.amazon.in/dp/B0F2FQ2FCM?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Gp83vn8sL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F2FQ2FCMA1WYWER0W24N8S",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 86.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798818626739
-  },
-  {
    "title": "Gear Cross Training Duffel Bag",
    "price": 189.0,
    "regular_price": 339.0,
@@ -286,21 +316,6 @@
    "worth_score": 75.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798806145036
-  },
-  {
-   "title": "Amazon Brand Symbol Men Cotton Kurta",
-   "price": 379.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.amazon.in/dp/B09NP3NHVX?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Nr7McFwfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09NP3NHVXA1WYWER0W24N8S",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 83.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798805921964
   }
  ]
 }
