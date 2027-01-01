@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T12:48:26.918626Z",
+ "fetched_at": "2027-01-01T12:50:51.628100Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "PoPo Toys Electric Gun Pichkari",
+   "price": 389.0,
+   "regular_price": 566.0,
+   "deal_url": "https://www.amazon.in/dp/B0GGBRFVQ3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/411ZkbPDqPL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GGBRFVQ3A2GTG1HPYW8M2P",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798806866855
+  },
   {
    "title": "F Gear Backpack 26L",
    "price": 729.0,
@@ -181,21 +196,6 @@
    "worth_score": 84.3,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798800648065
-  },
-  {
-   "title": "PoPo Toys Electric Gun Pichkari",
-   "price": 389.0,
-   "regular_price": 566.0,
-   "deal_url": "https://www.amazon.in/dp/B0GGBRFVQ3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/411ZkbPDqPL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GGBRFVQ3A2GTG1HPYW8M2P",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798806866855
   },
   {
    "title": "Impakto Men Running Shoes",
