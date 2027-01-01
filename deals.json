@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T02:54:25.133678Z",
+ "fetched_at": "2027-01-01T02:56:29.469556Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Anchor Modular Polycarbonate Switch 1 Pack",
+   "price": 801.0,
+   "regular_price": 1646.0,
+   "deal_url": "https://www.amazon.in/dp/B07L6W9VMG?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31SuXumfmBL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07L6W9VMGAJ6SIZC8YQDZX",
+   "discount_pct": 51,
+   "is_lowest": false,
+   "worth_score": 86.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798770698050
+  },
   {
    "title": "Ancy Foods Gift Pack of 4 Items 100Grams",
    "price": 489.0,
