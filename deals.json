@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T11:34:25.291987Z",
+ "fetched_at": "2027-01-01T11:36:33.331415Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -181,6 +181,21 @@
    "worth_score": 76.0,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798795806790
+  },
+  {
+   "title": "The Attic Man's Kitchen Cabinet",
+   "price": 9819.0,
+   "regular_price": 17653.0,
+   "deal_url": "https://www.amazon.in/dp/B08WCN1FS8?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41yVBUZVIpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08WCN1FS8AXOGFIT0PZZ7G",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 80.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798803095767
   },
   {
    "title": "S.J ORGANICS NPK 19-19-19 Fertilizer 1Kg",
