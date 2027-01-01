@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-01T14:42:26.235699Z",
+ "fetched_at": "2027-01-01T14:44:25.643544Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Wiz Cleen Floor Refill 2-Pack 1L",
-   "price": 102.0,
-   "regular_price": 234.0,
-   "deal_url": "https://www.amazon.in/dp/B0DTPK531C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51my5z5NkhL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DTPK531CA15APWRK6P7LBV",
-   "discount_pct": 56,
-   "is_lowest": true,
-   "worth_score": 88.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798813833593
-  },
-  {
-   "title": "FOSSIL Analog Watch Men 44MM",
-   "price": 6646.0,
-   "regular_price": 15995.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmf3zh3y47zq3sq?pid=WATET6SFZAPGJPHR&lid=LSTWATET6SFZAPGJPHRXTMUF5&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/j2tbo280/watch/p/h/r/fs5280i-fossil-original-imaetxmxy3xpah2j.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "WATET6SFZAPGJPHRLSTWATET6SFZAPGJPHRXTMUF5",
-   "discount_pct": 58,
-   "is_lowest": true,
-   "worth_score": 89.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798812568828
-  },
-  {
-   "title": "Impakto Studio Mens Sneakers Casual",
-   "price": 424.0,
-   "regular_price": 845.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4RH6MFY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Cpnd2-sXL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4RH6MFYA1WYWER0W24N8S",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798812412366
-  },
   {
    "title": "DUCATI Men Full Sleeve Sweatshirt",
    "price": 693.0,
@@ -316,6 +271,36 @@
    "worth_score": 79.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798801276134
+  },
+  {
+   "title": "FunBizz Wooden Construction Vehicles Puzzle Kids",
+   "price": 62.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0H6PNKGCX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51FIDqaktWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H6PNKGCXA15APWRK6P7LBV",
+   "discount_pct": 69,
+   "is_lowest": true,
+   "worth_score": 82.1,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798801194513
+  },
+  {
+   "title": "Chaimaa Chamomile Tea, 15 Sachets",
+   "price": 380.0,
+   "regular_price": 649.0,
+   "deal_url": "https://www.amazon.in/dp/B0F62WBWMZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41P6MdGzr-L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F62WBWMZA15APWRK6P7LBV",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798801156309
   }
  ]
 }
