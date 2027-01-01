@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-01T09:26:26.440303Z",
+ "fetched_at": "2027-01-01T09:28:26.814829Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "CAHOOT Men's Casual Trousers",
-   "price": 339.0,
-   "regular_price": 600.0,
-   "deal_url": "https://www.amazon.in/dp/B0F9WMD1VH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BUuERCWAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F9WMD1VHA1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 77.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795177536
-  },
-  {
-   "title": "Marks & Spencer Women Trouser",
-   "price": 599.0,
-   "regular_price": 974.0,
-   "deal_url": "https://www.amazon.in/dp/B0BSGVRF6J?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31YN0pf2vbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BSGVRF6JA1WYWER0W24N8S",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 80.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795165364
-  },
-  {
-   "title": "Action Women's Platform Sandals",
-   "price": 265.0,
-   "regular_price": 441.0,
-   "deal_url": "https://www.amazon.in/dp/B0FCXX1SHC?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41OG3qYO-NL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FCXX1SHCA1WYWER0W24N8S",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 81.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795116297
-  },
   {
    "title": "CG Beluga Air Cooler 115L Home",
    "price": 6819.0,
@@ -301,6 +256,51 @@
    "worth_score": 81.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798786271803
+  },
+  {
+   "title": "ONLY Women's High Rise Jeans",
+   "price": 477.0,
+   "regular_price": 899.0,
+   "deal_url": "https://www.amazon.in/dp/B09DD5R7CJ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31IuJ6RO9pL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09DD5R7CJA1WYWER0W24N8S",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 83.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798786117350
+  },
+  {
+   "title": "Spykar Women Shirts",
+   "price": 349.0,
+   "regular_price": 652.0,
+   "deal_url": "https://www.amazon.in/dp/B0CX1678PR?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41McG5aTBeL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CX1678PRA1WYWER0W24N8S",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 86.4,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798785523373
+  },
+  {
+   "title": "WROGN Men's Anti-slip Sliders",
+   "price": 377.0,
+   "regular_price": 655.0,
+   "deal_url": "https://www.amazon.in/dp/B0GV4FDF3P?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/318CpoRwEcL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GV4FDF3PA1WYWER0W24N8S",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 85.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798785214623
   }
  ]
 }
