@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T02:46:32.369969Z",
+ "fetched_at": "2027-01-01T02:48:27.171659Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,51 +301,6 @@
    "worth_score": 86.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798744022240
-  },
-  {
-   "title": "Dabur Kids Toothpaste 160g Pack",
-   "price": 129.0,
-   "regular_price": 242.0,
-   "deal_url": "https://www.amazon.in/dp/B0G1MZLKTZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/511ZpaL5nVL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G1MZLKTZA15APWRK6P7LBV",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 83.5,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798743787262
-  },
-  {
-   "title": "Dabur Coconut Oil 550ml",
-   "price": 255.0,
-   "regular_price": 450.0,
-   "deal_url": "https://www.amazon.in/dp/B0DPB3CDTM?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41B-PSe-kiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DPB3CDTMARENK22K2PQRH",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 84.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798743639759
-  },
-  {
-   "title": "Dime Store Foldable TV Unit Mounted",
-   "price": 742.0,
-   "regular_price": 1099.0,
-   "deal_url": "https://www.amazon.in/dp/B0BRVSPLLR?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41PViifkT2L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BRVSPLLRAXOGFIT0PZZ7G",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 83.7,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798743625951
   }
  ]
 }
