@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T17:12:42.257895Z",
+ "fetched_at": "2027-01-01T17:14:43.257482Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,21 @@
    "worth_score": 89.0,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798810040841
+  },
+  {
+   "title": "boAt Storm Infinity Smartwatch 550mAh",
+   "price": 1199.0,
+   "regular_price": 1699.0,
+   "deal_url": "https://www.amazon.in/dp/B0DZ2QQ9G2?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41W84cTmjNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DZ2QQ9G2AJ6SIZC8YQDZX",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798809209951
   }
  ]
 }
