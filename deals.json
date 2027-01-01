@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T04:54:25.776833Z",
+ "fetched_at": "2027-01-01T04:56:24.908064Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,36 +183,6 @@
    "timestamp": 1798774357771
   },
   {
-   "title": "Open Secret Christmas Combo 260g Combo of 16",
-   "price": 299.0,
-   "regular_price": 640.0,
-   "deal_url": "https://www.amazon.in/dp/B09QM57STZ?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51CAsau3SfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09QM57STZARENK22K2PQRH",
-   "discount_pct": 53,
-   "is_lowest": true,
-   "worth_score": 88.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798778700167
-  },
-  {
-   "title": "Amazon Basics PC Speaker, 2-Pack 3W",
-   "price": 453.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.amazon.in/dp/B0C14TQFQM?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41jWRTkZgwL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C14TQFQMAJ6SIZC8YQDZX",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 77.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798778626445
-  },
-  {
    "title": "CELLO Stainless Steel Water Bottle 1000ml",
    "price": 201.0,
    "regular_price": 292.0,
@@ -301,6 +271,36 @@
    "worth_score": 88.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798771990808
+  },
+  {
+   "title": "Arduino Science Kit R3 STEM Education",
+   "price": 6820.0,
+   "regular_price": 14605.0,
+   "deal_url": "https://www.amazon.in/dp/B0FF9JPHPH?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41vXTK4P-YL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FF9JPHPHAJ6SIZC8YQDZX",
+   "discount_pct": 53,
+   "is_lowest": false,
+   "worth_score": 88.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798771806348
+  },
+  {
+   "title": "Anchor Modular Polycarbonate Switch 1 Pack",
+   "price": 801.0,
+   "regular_price": 1646.0,
+   "deal_url": "https://www.amazon.in/dp/B07L6W9VMG?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31SuXumfmBL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07L6W9VMGAJ6SIZC8YQDZX",
+   "discount_pct": 51,
+   "is_lowest": false,
+   "worth_score": 86.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798770698050
   }
  ]
 }
