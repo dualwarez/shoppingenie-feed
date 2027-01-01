@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T13:40:52.499325Z",
+ "fetched_at": "2027-01-01T13:42:39.271532Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798802094508
   },
   {
+   "title": "Amul Men’s Cotton Vest Pack of 5",
+   "price": 289.0,
+   "regular_price": 580.0,
+   "deal_url": "https://www.amazon.in/dp/B0CQTKC5N5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41i32-M9QEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CQTKC5N5A1WYWER0W24N8S",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 86.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798810626302
+  },
+  {
    "title": "Athom Living Cotton Bath Towel 75x150cm",
    "price": 252.0,
    "regular_price": 385.0,
@@ -286,21 +301,6 @@
    "worth_score": 82.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798800414894
-  },
-  {
-   "title": "Marks & Spencer Women's Lace Bra",
-   "price": 299.0,
-   "regular_price": 644.0,
-   "deal_url": "https://www.amazon.in/dp/B0D9VVFL92?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BbrtqhhYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D9VVFL92A1WYWER0W24N8S",
-   "discount_pct": 54,
-   "is_lowest": true,
-   "worth_score": 81.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798799456786
   }
  ]
 }
