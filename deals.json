@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T14:24:37.716860Z",
+ "fetched_at": "2027-01-01T14:26:43.612114Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 79.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798801276134
-  },
-  {
-   "title": "FunBizz Wooden Construction Vehicles Puzzle Kids",
-   "price": 62.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.amazon.in/dp/B0H6PNKGCX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51FIDqaktWL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H6PNKGCXA15APWRK6P7LBV",
-   "discount_pct": 69,
-   "is_lowest": true,
-   "worth_score": 82.1,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798801194513
   }
  ]
 }
