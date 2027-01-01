@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-01T16:26:42.720451Z",
+ "fetched_at": "2027-01-01T16:28:38.372253Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Bombay Shaving Company Shaving Kit Men",
-   "price": 399.0,
-   "regular_price": 684.0,
-   "deal_url": "https://www.amazon.in/dp/B0DF7D545C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41xz8dz1Z6L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DF7D545CA15APWRK6P7LBV",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 81.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798820191254
-  },
-  {
-   "title": "Amazon Brand Symbol Women's Cotton T-Shirt",
-   "price": 279.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B083JMG5VT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31cPx4BkQiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B083JMG5VTA1WYWER0W24N8S",
-   "discount_pct": 53,
-   "is_lowest": false,
-   "worth_score": 84.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798819844042
-  },
   {
    "title": "Marks & Spencer Men's Slim Trousers",
    "price": 899.0,
@@ -213,6 +183,21 @@
    "timestamp": 1798811609358
   },
   {
+   "title": "Amazon Brand Symbol Women's Cotton T-Shirt",
+   "price": 279.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B083JMG5VT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31cPx4BkQiL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B083JMG5VTA1WYWER0W24N8S",
+   "discount_pct": 53,
+   "is_lowest": false,
+   "worth_score": 84.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798819844042
+  },
+  {
    "title": "BOROSIL Kulhad Cup Set 200ml 6-Pack",
    "price": 405.0,
    "regular_price": 689.0,
@@ -301,6 +286,21 @@
    "worth_score": 76.6,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798808116593
+  },
+  {
+   "title": "PoPo Toys Electric Gun Pichkari",
+   "price": 389.0,
+   "regular_price": 566.0,
+   "deal_url": "https://www.amazon.in/dp/B0GGBRFVQ3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/411ZkbPDqPL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GGBRFVQ3A2GTG1HPYW8M2P",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 82.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798806866855
   }
  ]
 }
