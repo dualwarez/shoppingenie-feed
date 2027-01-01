@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T13:31:12.885450Z",
+ "fetched_at": "2027-01-01T13:32:43.930579Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Gear Cross Training Duffel Bag",
+   "price": 189.0,
+   "regular_price": 339.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm45d7c6acbfefd?pid=DFBHRBR2TZZPPMKS&lid=LSTDFBHRBR2TZZPPMKSKYYEKR&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/duffel-bag/z/r/s/23-5-cross-training-duffel-2-duf2crstng0403-gym-duffel-bag-23-5-original-imahrbr2wjhpwdqw.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "DFBHRBR2TZZPPMKSLSTDFBHRBR2TZZPPMKSKYYEKR",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798810040841
+  },
   {
    "title": "boAt Storm Infinity Smartwatch 550mAh",
    "price": 1199.0,
