@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T16:51:06.101578Z",
+ "fetched_at": "2027-01-01T16:52:40.174215Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "BOROSIL Coffee & Cup Set of 6 140ml",
-   "price": 400.0,
-   "regular_price": 661.0,
-   "deal_url": "https://www.amazon.in/dp/B0C89GJJ65?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41AE8bmUPML.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C89GJJ65AXOGFIT0PZZ7G",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 82.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798821623452
-  },
   {
    "title": "AQUA RED Talc Powder Set 2-Pack 100g",
    "price": 29.0,
@@ -29,7 +14,7 @@
    "discount_pct": 53,
    "is_lowest": true,
    "worth_score": 84.7,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798820590938
   },
   {
@@ -89,7 +74,7 @@
    "discount_pct": 51,
    "is_lowest": true,
    "worth_score": 86.4,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798818626739
   },
   {
@@ -301,6 +286,36 @@
    "worth_score": 76.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798809209951
+  },
+  {
+   "title": "French Connection Unisex Watch 39mm",
+   "price": 828.0,
+   "regular_price": 1087.0,
+   "deal_url": "https://www.amazon.in/dp/B0FTV6S8HS?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41pZH7wKYfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FTV6S8HSA1JFLV2BUSJ5AK",
+   "discount_pct": 24,
+   "is_lowest": true,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798808166692
+  },
+  {
+   "title": "Bembika Cloth Diaper Baby Set Set of 8",
+   "price": 255.0,
+   "regular_price": 1649.0,
+   "deal_url": "https://www.amazon.in/dp/B084ZQDFCP?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41s8veEUQQS.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B084ZQDFCPA15APWRK6P7LBV",
+   "discount_pct": 85,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798808116593
   }
  ]
 }
