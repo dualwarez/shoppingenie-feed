@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T06:24:25.864069Z",
+ "fetched_at": "2027-01-01T06:26:38.765438Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "NOVITA Spin Mop Set 1+1",
+   "price": 604.0,
+   "regular_price": 999.0,
+   "deal_url": "https://www.amazon.in/dp/B0H45JZ424?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/417C8ee6WfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H45JZ424AJ6SIZC8YQDZX",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 84.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798784659325
+  },
   {
    "title": "UNIfringe Women Pajama Top",
    "price": 268.0,
@@ -286,21 +301,6 @@
    "worth_score": 85.9,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798777523628
-  },
-  {
-   "title": "Khadi Honey Lemon Shampoo 400ml",
-   "price": 115.0,
-   "regular_price": 225.0,
-   "deal_url": "https://www.amazon.in/dp/B0F6WBD273?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/4170wsdkEAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F6WBD273A15APWRK6P7LBV",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 83.2,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798777051188
   }
  ]
 }
