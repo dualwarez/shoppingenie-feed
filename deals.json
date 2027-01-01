@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-01T19:31:26.036269Z",
+ "fetched_at": "2027-01-01T19:32:26.094161Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "L’Oréal Paris Serum 15ml",
+   "price": 187.0,
+   "regular_price": 225.0,
+   "deal_url": "https://www.amazon.in/dp/B0GCDQYR4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/317jJdFSjfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GCDQYR4PA15APWRK6P7LBV",
+   "discount_pct": 17,
+   "is_lowest": true,
+   "worth_score": 76.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798829740857
+  },
+  {
+   "title": "SIGNORA WARE Stainless Steel Set Set Of 4",
+   "price": 486.0,
+   "regular_price": 705.0,
+   "deal_url": "https://www.amazon.in/dp/B07TJB4D61?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41DhMzkuCQL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07TJB4D61AXOGFIT0PZZ7G",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 80.4,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798828508869
+  },
+  {
+   "title": "Pspeaches Girls Cotton Kurta Set 2 Piece",
+   "price": 694.0,
+   "regular_price": 3330.0,
+   "deal_url": "https://www.amazon.in/dp/B0H6SC7X5T?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/418ZrmiDtaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H6SC7X5TA1WYWER0W24N8S",
+   "discount_pct": 79,
+   "is_lowest": false,
+   "worth_score": 81.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798827248628
+  },
   {
    "title": "French Essence Deodorant 150ml 1 Pack",
    "price": 102.0,
@@ -256,51 +301,6 @@
    "worth_score": 88.6,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798813833593
-  },
-  {
-   "title": "FOSSIL Analog Watch Men 44MM",
-   "price": 6646.0,
-   "regular_price": 15995.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmf3zh3y47zq3sq?pid=WATET6SFZAPGJPHR&lid=LSTWATET6SFZAPGJPHRXTMUF5&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/j2tbo280/watch/p/h/r/fs5280i-fossil-original-imaetxmxy3xpah2j.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "WATET6SFZAPGJPHRLSTWATET6SFZAPGJPHRXTMUF5",
-   "discount_pct": 58,
-   "is_lowest": true,
-   "worth_score": 89.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798812568828
-  },
-  {
-   "title": "Impakto Studio Mens Sneakers Casual",
-   "price": 424.0,
-   "regular_price": 845.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4RH6MFY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Cpnd2-sXL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4RH6MFYA1WYWER0W24N8S",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798812412366
-  },
-  {
-   "title": "DUCATI Men Full Sleeve Sweatshirt",
-   "price": 693.0,
-   "regular_price": 945.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmaaf40ef67ae0c?pid=SWSHA6CHH5ZV7BGY&lid=LSTSWSHA6CHH5ZV7BGYDVAHY8&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/sweatshirt/d/n/o/m-dt-aw25-m-ss-006-03-b-ducati-original-imahfjd6znwq6w2m.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "SWSHA6CHH5ZV7BGYLSTSWSHA6CHH5ZV7BGYDVAHY8",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798812036905
   }
  ]
 }
