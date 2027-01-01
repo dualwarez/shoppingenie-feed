@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T03:16:26.079388Z",
+ "fetched_at": "2027-01-01T03:18:25.206881Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Wild Stone Perfume Men 50ml 2-Pack",
-   "price": 449.0,
-   "regular_price": 636.0,
-   "deal_url": "https://www.amazon.in/dp/B08WB1W73H?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41zcUAYIepL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B08WB1W73HA15APWRK6P7LBV",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 75.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798772971040
-  },
   {
    "title": "GNC Protein Powder Male 4Kg",
    "price": 1999.0,
@@ -361,6 +346,21 @@
    "worth_score": 86.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798744022240
+  },
+  {
+   "title": "Dabur Kids Toothpaste 160g Pack",
+   "price": 129.0,
+   "regular_price": 242.0,
+   "deal_url": "https://www.amazon.in/dp/B0G1MZLKTZ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/511ZpaL5nVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G1MZLKTZA15APWRK6P7LBV",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 83.5,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798743787262
   }
  ]
 }
