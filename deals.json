@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T09:28:26.814829Z",
+ "fetched_at": "2027-01-01T09:31:13.633842Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "CG Beluga Air Cooler 115L Home",
-   "price": 6819.0,
-   "regular_price": 10990.0,
-   "deal_url": "https://www.amazon.in/dp/B0GKH4HQBY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31FwyAMtx7L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GKH4HQBYAXOGFIT0PZZ7G",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798793612279
-  },
   {
    "title": "Philips LED Bulb B22 Pack of 1 16Watt",
    "price": 169.0,
@@ -301,6 +286,21 @@
    "worth_score": 85.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798785214623
+  },
+  {
+   "title": "Amazon Basics Dual Monitor Stand Adjustable",
+   "price": 1200.0,
+   "regular_price": 2099.0,
+   "deal_url": "https://www.amazon.in/dp/B076B3Q8JR?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41byBhguBvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B076B3Q8JRAJ6SIZC8YQDZX",
+   "discount_pct": 43,
+   "is_lowest": true,
+   "worth_score": 83.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798784763407
   }
  ]
 }
