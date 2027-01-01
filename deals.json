@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T07:24:25.915272Z",
+ "fetched_at": "2027-01-01T07:26:39.731722Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BonKaso Mop Refill Pads 2-Pack",
+   "price": 64.0,
+   "regular_price": 215.0,
+   "deal_url": "https://www.amazon.in/dp/B0DP51LLB7?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31HRZRUiATL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DP51LLB7AJ6SIZC8YQDZX",
+   "discount_pct": 70,
+   "is_lowest": true,
+   "worth_score": 89.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798787290554
+  },
   {
    "title": "Lifelong Kids Slide Rocker Basketball Set",
    "price": 1349.0,
@@ -44,7 +59,7 @@
    "discount_pct": 46,
    "is_lowest": true,
    "worth_score": 86.4,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798785523373
   },
   {
@@ -181,21 +196,6 @@
    "worth_score": 87.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798782064167
-  },
-  {
-   "title": "BonKaso Mop Refill Pads 2-Pack",
-   "price": 64.0,
-   "regular_price": 215.0,
-   "deal_url": "https://www.amazon.in/dp/B0DP51LLB7?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31HRZRUiATL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DP51LLB7AJ6SIZC8YQDZX",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798787290554
   },
   {
    "title": "Tribe Kombucha Drink 250ml 18 Pack",
