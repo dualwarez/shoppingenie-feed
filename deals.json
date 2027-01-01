@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-01T06:16:26.099173Z",
+ "fetched_at": "2027-01-01T06:18:27.288167Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "United Colors of Benetton Bottle 1470ml",
+   "price": 323.0,
+   "regular_price": 507.0,
+   "deal_url": "https://www.amazon.in/dp/B0H1MWX6ZD?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/3137Hf5OgdL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H1MWX6ZDAXOGFIT0PZZ7G",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798783146887
+  },
+  {
+   "title": "Janasya Women's Georgette A-line Dress",
+   "price": 326.0,
+   "regular_price": 534.0,
+   "deal_url": "https://www.amazon.in/dp/B0DYYVGX1S?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41RjB6qgoRL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DYYVGX1SA1WYWER0W24N8S",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798783005525
+  },
+  {
+   "title": "THE Indian Garage CO Men T-Shirt",
+   "price": 369.0,
+   "regular_price": 579.0,
+   "deal_url": "https://www.amazon.in/dp/B0F7LGSMBP?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31s6-siYReL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F7LGSMBPA1WYWER0W24N8S",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798782782483
+  },
   {
    "title": "Shoetopia Women’s Flat Sandals Slip-On",
    "price": 309.0,
@@ -44,7 +89,7 @@
    "discount_pct": 37,
    "is_lowest": true,
    "worth_score": 80.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798781660388
   },
   {
@@ -59,7 +104,7 @@
    "discount_pct": 33,
    "is_lowest": true,
    "worth_score": 81.5,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798781116803
   },
   {
@@ -256,51 +301,6 @@
    "worth_score": 85.7,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798777047989
-  },
-  {
-   "title": "S.J ORGANICS Epsom Salt Powder 1KG",
-   "price": 55.0,
-   "regular_price": 109.0,
-   "deal_url": "https://www.amazon.in/dp/B0DLGGQCHY?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31MXGIJDvnL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DLGGQCHYA2AL6IVND0I91F",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798776623328
-  },
-  {
-   "title": "Scotch-Brite Heavy Duty Sponge Pack Pack of 3",
-   "price": 129.0,
-   "regular_price": 193.0,
-   "deal_url": "https://www.amazon.in/dp/B00VSWPSPQ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51wCJPzbo3L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B00VSWPSPQAJ6SIZC8YQDZX",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 81.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798776328263
-  },
-  {
-   "title": "Steelbird Full Face Helmet M",
-   "price": 2090.0,
-   "regular_price": 3450.0,
-   "deal_url": "https://www.amazon.in/dp/B07MWCDZRX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41AoCNGTFlL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07MWCDZRXA2AL6IVND0I91F",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 83.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798775679759
   }
  ]
 }
