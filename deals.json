@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T20:06:24.707300Z",
+ "fetched_at": "2027-01-01T20:08:35.419081Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 76.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798814495805
-  },
-  {
-   "title": "Wiz Cleen Floor Refill 2-Pack 1L",
-   "price": 102.0,
-   "regular_price": 234.0,
-   "deal_url": "https://www.amazon.in/dp/B0DTPK531C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51my5z5NkhL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DTPK531CA15APWRK6P7LBV",
-   "discount_pct": 56,
-   "is_lowest": true,
-   "worth_score": 88.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798813833593
   }
  ]
 }
