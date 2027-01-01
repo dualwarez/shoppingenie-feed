@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T19:26:25.956445Z",
+ "fetched_at": "2027-01-01T19:28:24.766826Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,21 @@
    "worth_score": 88.6,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798813833593
+  },
+  {
+   "title": "FOSSIL Analog Watch Men 44MM",
+   "price": 6646.0,
+   "regular_price": 15995.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmf3zh3y47zq3sq?pid=WATET6SFZAPGJPHR&lid=LSTWATET6SFZAPGJPHRXTMUF5&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/j2tbo280/watch/p/h/r/fs5280i-fossil-original-imaetxmxy3xpah2j.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "WATET6SFZAPGJPHRLSTWATET6SFZAPGJPHRXTMUF5",
+   "discount_pct": 58,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798812568828
   }
  ]
 }
