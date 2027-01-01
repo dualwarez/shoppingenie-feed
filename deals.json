@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T06:14:29.872964Z",
+ "fetched_at": "2027-01-01T06:16:26.099173Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Shoetopia Women’s Flat Sandals Slip-On",
+   "price": 309.0,
+   "regular_price": 472.0,
+   "deal_url": "https://www.amazon.in/dp/B0G1XZBHFQ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31a6DEAXlEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G1XZBHFQA1WYWER0W24N8S",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 81.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798782428851
+  },
   {
    "title": "SJ Organics Neem Oil 675ml Concentrate",
    "price": 165.0,
@@ -286,51 +301,6 @@
    "worth_score": 83.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798775679759
-  },
-  {
-   "title": "Cetaphil Baby Lotion & Set 50ml",
-   "price": 145.0,
-   "regular_price": 525.0,
-   "deal_url": "https://www.amazon.in/dp/B0HD6WSL3Z?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41sjzbdi4wL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HD6WSL3ZA15APWRK6P7LBV",
-   "discount_pct": 72,
-   "is_lowest": true,
-   "worth_score": 82.1,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798774926402
-  },
-  {
-   "title": "CG Electric Kettle 1.5L",
-   "price": 383.0,
-   "regular_price": 655.0,
-   "deal_url": "https://www.amazon.in/dp/B0GSQH6CSB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31WhdslA2qL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GSQH6CSBAXOGFIT0PZZ7G",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 83.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798774501140
-  },
-  {
-   "title": "Prestige Castlite Cast Iron 20cm 0.8L",
-   "price": 955.0,
-   "regular_price": 1489.0,
-   "deal_url": "https://www.amazon.in/dp/B0G5Y7CBXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/410r4jJliGL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0G5Y7CBXYAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 82.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798774496802
   }
  ]
 }
