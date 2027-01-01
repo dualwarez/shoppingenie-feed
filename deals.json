@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T14:34:24.948725Z",
+ "fetched_at": "2027-01-01T14:36:28.279909Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798806866855
   },
   {
+   "title": "Wiz Cleen Floor Refill 2-Pack 1L",
+   "price": 102.0,
+   "regular_price": 234.0,
+   "deal_url": "https://www.amazon.in/dp/B0DTPK531C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51my5z5NkhL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DTPK531CA15APWRK6P7LBV",
+   "discount_pct": 56,
+   "is_lowest": true,
+   "worth_score": 88.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798813833593
+  },
+  {
    "title": "F Gear Backpack 26L",
    "price": 729.0,
    "regular_price": 991.0,
@@ -286,21 +301,6 @@
    "worth_score": 87.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798802094508
-  },
-  {
-   "title": "Athom Living Cotton Bath Towel 75x150cm",
-   "price": 252.0,
-   "regular_price": 385.0,
-   "deal_url": "https://www.amazon.in/dp/B07PDMQR5Q?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/513qkhKtr9L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07PDMQR5QA2AL6IVND0I91F",
-   "discount_pct": 35,
-   "is_lowest": false,
-   "worth_score": 79.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798801276134
   }
  ]
 }
