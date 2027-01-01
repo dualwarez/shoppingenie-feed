@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-01T02:14:26.297319Z",
+ "fetched_at": "2027-01-01T02:16:25.767552Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "SJ Organics Cocopeat Block 5Kg Pack",
+   "price": 200.0,
+   "regular_price": 399.0,
+   "deal_url": "https://www.amazon.in/dp/B0CPXV9Q77?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41b6hd0eaTL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CPXV9Q77A2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798768775807
+  },
+  {
+   "title": "MEGAGA USA Eyeshadow Palette Pack of 3",
+   "price": 231.0,
+   "regular_price": 1169.0,
+   "deal_url": "https://www.amazon.in/dp/B0DBDXSJQJ?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31N1REniGjL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DBDXSJQJA15APWRK6P7LBV",
+   "discount_pct": 80,
+   "is_lowest": true,
+   "worth_score": 95.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798768652833
+  },
+  {
+   "title": "Havells LED Ceiling Fan 1200mm 30W",
+   "price": 2490.0,
+   "regular_price": 3730.0,
+   "deal_url": "https://www.amazon.in/dp/B0F6BTDHFL?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31UBxKidmjL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F6BTDHFLAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 81.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798768480620
+  },
   {
    "title": "Amazon Basics Sanitary Women 80 Pack 2",
    "price": 248.0,
@@ -256,51 +301,6 @@
    "worth_score": 83.7,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798743625951
-  },
-  {
-   "title": "Sedell Paris Lip Liner 2g",
-   "price": 81.0,
-   "regular_price": 425.0,
-   "deal_url": "https://www.amazon.in/dp/B07QV2NV2H?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21S-GBkm9PL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07QV2NV2HA15APWRK6P7LBV",
-   "discount_pct": 81,
-   "is_lowest": true,
-   "worth_score": 95.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798743603478
-  },
-  {
-   "title": "Open Secret Dates Healthy Snacks 1kg",
-   "price": 145.0,
-   "regular_price": 374.0,
-   "deal_url": "https://www.amazon.in/dp/B0DV3Y1HMB?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41F8ebaxpdL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DV3Y1HMBARENK22K2PQRH",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 90.3,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798743512018
-  },
-  {
-   "title": "KORREL SEEDS Gardening Tool Set of 3-Piece",
-   "price": 85.0,
-   "regular_price": 168.0,
-   "deal_url": "https://www.amazon.in/dp/B0GXXRY27T?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31E0hnlY6uL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GXXRY27TA2AL6IVND0I91F",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 87.1,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798743022112
   }
  ]
 }
