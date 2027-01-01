@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-01T12:34:23.886872Z",
+ "fetched_at": "2027-01-01T12:36:25.136493Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "F Gear Backpack 26L",
-   "price": 729.0,
-   "regular_price": 991.0,
-   "deal_url": "https://www.amazon.in/dp/B0GVNW2KTM?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41dW35OSmfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GVNW2KTMAXOGFIT0PZZ7G",
-   "discount_pct": 26,
-   "is_lowest": true,
-   "worth_score": 75.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798806145036
-  },
-  {
-   "title": "Amazon Brand Symbol Men Cotton Kurta",
-   "price": 379.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.amazon.in/dp/B09NP3NHVX?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Nr7McFwfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09NP3NHVXA1WYWER0W24N8S",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 83.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798805921964
-  },
   {
    "title": "Tosaa Baby Spoon Set of 6-Piece 16G",
    "price": 107.0,
@@ -301,6 +271,36 @@
    "worth_score": 82.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798797569941
+  },
+  {
+   "title": "YTM Adhesive Waterproof Repair Tape 10CM",
+   "price": 123.0,
+   "regular_price": 249.0,
+   "deal_url": "https://www.amazon.in/dp/B0GZ591PCH?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/412rw42JUuL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GZ591PCHAJ6SIZC8YQDZX",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 87.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798797567429
+  },
+  {
+   "title": "Globus Women Tunic S",
+   "price": 278.0,
+   "regular_price": 581.0,
+   "deal_url": "https://www.amazon.in/dp/B0DRYMYF17?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41a-MLDir8L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DRYMYF17A1WYWER0W24N8S",
+   "discount_pct": 52,
+   "is_lowest": true,
+   "worth_score": 84.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798797438881
   }
  ]
 }
