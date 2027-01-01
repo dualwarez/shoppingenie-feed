@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T12:18:24.652335Z",
+ "fetched_at": "2027-01-01T12:20:50.467860Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Tosaa Baby Spoon Set of 6-Piece 16G",
-   "price": 107.0,
-   "regular_price": 163.0,
-   "deal_url": "https://www.amazon.in/dp/B0FT3RZ42C?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/313USsHKUML.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FT3RZ42CAXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 81.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798805368544
-  },
   {
    "title": "NOBERO Men's Lightweight Sunscreen Jacket",
    "price": 779.0,
@@ -301,6 +286,21 @@
    "worth_score": 84.0,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798797438881
+  },
+  {
+   "title": "Milton Steel Thermoware Bottle 520ml",
+   "price": 195.0,
+   "regular_price": 296.0,
+   "deal_url": "https://www.amazon.in/dp/B0F6CLLJQZ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21lWX0TOipL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F6CLLJQZAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798797207335
   }
  ]
 }
