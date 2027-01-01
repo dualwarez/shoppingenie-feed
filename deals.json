@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T04:36:26.763994Z",
+ "fetched_at": "2027-01-01T04:38:43.565058Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Steelbird Full Face Helmet M",
-   "price": 2090.0,
-   "regular_price": 3450.0,
-   "deal_url": "https://www.amazon.in/dp/B07MWCDZRX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41AoCNGTFlL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07MWCDZRXA2AL6IVND0I91F",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 83.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798775679759
-  },
   {
    "title": "Cetaphil Baby Lotion & Set 50ml",
    "price": 145.0,
@@ -29,7 +14,7 @@
    "discount_pct": 72,
    "is_lowest": true,
    "worth_score": 82.1,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798774926402
   },
   {
@@ -44,7 +29,7 @@
    "discount_pct": 42,
    "is_lowest": true,
    "worth_score": 83.0,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798774501140
   },
   {
@@ -183,19 +168,19 @@
    "timestamp": 1798771806348
   },
   {
-   "title": "Mario Masking Tape, 6mm, 24 Pack",
-   "price": 167.0,
-   "regular_price": 313.0,
-   "deal_url": "https://www.amazon.in/dp/B0GWQKFFCD?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41RyJmAuSwL.jpg",
+   "title": "Anchor Modular Polycarbonate Switch 1 Pack",
+   "price": 801.0,
+   "regular_price": 1646.0,
+   "deal_url": "https://www.amazon.in/dp/B07L6W9VMG?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31SuXumfmBL.jpg",
    "category": "General",
    "store": "Amazon",
-   "source_id": "B0GWQKFFCDAJ6SIZC8YQDZX",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 85.9,
+   "source_id": "B07L6W9VMGAJ6SIZC8YQDZX",
+   "discount_pct": 51,
+   "is_lowest": false,
+   "worth_score": 86.9,
    "deal_status": "ACTIVE",
-   "timestamp": 1798777523628
+   "timestamp": 1798770698050
   },
   {
    "title": "Khadi Honey Lemon Shampoo 400ml",
@@ -258,19 +243,19 @@
    "timestamp": 1798776328263
   },
   {
-   "title": "Anchor Modular Polycarbonate Switch 1 Pack",
-   "price": 801.0,
-   "regular_price": 1646.0,
-   "deal_url": "https://www.amazon.in/dp/B07L6W9VMG?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31SuXumfmBL.jpg",
+   "title": "Steelbird Full Face Helmet M",
+   "price": 2090.0,
+   "regular_price": 3450.0,
+   "deal_url": "https://www.amazon.in/dp/B07MWCDZRX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41AoCNGTFlL.jpg",
    "category": "General",
    "store": "Amazon",
-   "source_id": "B07L6W9VMGAJ6SIZC8YQDZX",
-   "discount_pct": 51,
-   "is_lowest": false,
-   "worth_score": 86.9,
+   "source_id": "B07MWCDZRXA2AL6IVND0I91F",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 83.4,
    "deal_status": "ACTIVE",
-   "timestamp": 1798770698050
+   "timestamp": 1798775679759
   },
   {
    "title": "Ancy Foods Gift Pack of 4 Items 100Grams",
@@ -301,6 +286,21 @@
    "worth_score": 78.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798769684143
+  },
+  {
+   "title": "SJ Organics Cocopeat Block 5Kg Pack",
+   "price": 200.0,
+   "regular_price": 399.0,
+   "deal_url": "https://www.amazon.in/dp/B0CPXV9Q77?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41b6hd0eaTL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CPXV9Q77A2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798768775807
   }
  ]
 }
