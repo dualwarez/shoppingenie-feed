@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T05:34:25.646436Z",
+ "fetched_at": "2027-01-01T05:36:26.760497Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Puma Men Sneakers",
+   "price": 1350.0,
+   "regular_price": 2008.0,
+   "deal_url": "https://www.amazon.in/dp/B0B8DSLDV1?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/316EBfQh8dL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0B8DSLDV1A1WYWER0W24N8S",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 81.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798781116803
+  },
+  {
+   "title": "Bergner Non Stick Casserole 28cm 6L",
+   "price": 1948.0,
+   "regular_price": 3089.0,
+   "deal_url": "https://www.amazon.in/dp/B09Y5XT3C7?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41LFJ+gWGsL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09Y5XT3C7AXOGFIT0PZZ7G",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 83.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798781107150
+  },
   {
    "title": "Canon Laser Toner Cartridge",
    "price": 996.0,
@@ -271,36 +301,6 @@
    "worth_score": 82.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798774496802
-  },
-  {
-   "title": "CELLO Puro Steel-X Hummer 900 Bottle",
-   "price": 251.0,
-   "regular_price": 386.0,
-   "deal_url": "https://www.amazon.in/dp/B0C9HY9R59?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31pQJ02dMUL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C9HY9R59AXOGFIT0PZZ7G",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798774357771
-  },
-  {
-   "title": "CELLO Stainless Steel Water Bottle 1000ml",
-   "price": 201.0,
-   "regular_price": 292.0,
-   "deal_url": "https://www.amazon.in/dp/B0FR8XDYNX?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21-Vk7-doYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FR8XDYNXAXOGFIT0PZZ7G",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798774355123
   }
  ]
 }
