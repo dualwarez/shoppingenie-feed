@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-01T05:02:27.553212Z",
+ "fetched_at": "2027-01-01T05:04:28.150120Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Open Secret Christmas Combo 260g Combo of 16",
-   "price": 299.0,
-   "regular_price": 640.0,
-   "deal_url": "https://www.amazon.in/dp/B09QM57STZ?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51CAsau3SfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09QM57STZARENK22K2PQRH",
-   "discount_pct": 53,
-   "is_lowest": true,
-   "worth_score": 88.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798778700167
-  },
-  {
-   "title": "Amazon Basics PC Speaker, 2-Pack 3W",
-   "price": 453.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.amazon.in/dp/B0C14TQFQM?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41jWRTkZgwL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C14TQFQMAJ6SIZC8YQDZX",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 77.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798778626445
-  },
   {
    "title": "ATTRO Water Bottle Set of 2-Pack of 1.5L",
    "price": 188.0,
@@ -74,7 +44,7 @@
    "discount_pct": 47,
    "is_lowest": true,
    "worth_score": 85.9,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798777523628
   },
   {
@@ -89,7 +59,7 @@
    "discount_pct": 49,
    "is_lowest": true,
    "worth_score": 83.2,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798777051188
   },
   {
@@ -104,7 +74,7 @@
    "discount_pct": 44,
    "is_lowest": true,
    "worth_score": 85.7,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798777047989
   },
   {
@@ -183,21 +153,6 @@
    "timestamp": 1798774501140
   },
   {
-   "title": "Pigeon BMI Weighing Machine 180kg",
-   "price": 349.0,
-   "regular_price": 499.0,
-   "deal_url": "https://www.amazon.in/dp/B0DHXYZQP8?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41JU+YO2VwL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DHXYZQP8A2GTG1HPYW8M2P",
-   "discount_pct": 30,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798779024760
-  },
-  {
    "title": "Prestige Castlite Cast Iron 20cm 0.8L",
    "price": 955.0,
    "regular_price": 1489.0,
@@ -226,6 +181,36 @@
    "worth_score": 82.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798774357771
+  },
+  {
+   "title": "Open Secret Christmas Combo 260g Combo of 16",
+   "price": 299.0,
+   "regular_price": 640.0,
+   "deal_url": "https://www.amazon.in/dp/B09QM57STZ?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51CAsau3SfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09QM57STZARENK22K2PQRH",
+   "discount_pct": 53,
+   "is_lowest": true,
+   "worth_score": 88.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778700167
+  },
+  {
+   "title": "Amazon Basics PC Speaker, 2-Pack 3W",
+   "price": 453.0,
+   "regular_price": 699.0,
+   "deal_url": "https://www.amazon.in/dp/B0C14TQFQM?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41jWRTkZgwL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C14TQFQMAJ6SIZC8YQDZX",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 77.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778626445
   },
   {
    "title": "CELLO Stainless Steel Water Bottle 1000ml",
@@ -301,6 +286,21 @@
    "worth_score": 87.8,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798772062041
+  },
+  {
+   "title": "Sonata Analog Watch Women",
+   "price": 329.0,
+   "regular_price": 676.0,
+   "deal_url": "https://www.amazon.in/dp/B00F4SHC1I?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41YgnEWCDWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00F4SHC1IA1JFLV2BUSJ5AK",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 88.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798771990808
   }
  ]
 }
