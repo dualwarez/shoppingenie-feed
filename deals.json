@@ -1,19 +1,19 @@
 {
- "fetched_at": "2027-01-01T15:40:53.191207Z",
+ "fetched_at": "2027-01-01T15:42:32.882034Z",
  "source": "shoppingenie.in",
  "deals": [
   {
    "title": "The Indian Garage Co Men's Trousers",
-   "price": 489.0,
+   "price": 465.0,
    "regular_price": 857.0,
    "deal_url": "https://www.amazon.in/dp/B0DPQZR3F5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/31oe57Wtu6L.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0DPQZR3F5A1WYWER0W24N8S",
-   "discount_pct": 43,
+   "discount_pct": 46,
    "is_lowest": true,
-   "worth_score": 84.2,
+   "worth_score": 85.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798817229675
   },
