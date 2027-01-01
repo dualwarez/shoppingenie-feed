@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-01T14:44:25.643544Z",
+ "fetched_at": "2027-01-01T14:46:26.911965Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Wiz Cleen Floor Refill 2-Pack 1L",
+   "price": 102.0,
+   "regular_price": 234.0,
+   "deal_url": "https://www.amazon.in/dp/B0DTPK531C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51my5z5NkhL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DTPK531CA15APWRK6P7LBV",
+   "discount_pct": 56,
+   "is_lowest": true,
+   "worth_score": 88.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798813833593
+  },
+  {
+   "title": "FOSSIL Analog Watch Men 44MM",
+   "price": 6646.0,
+   "regular_price": 15995.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmf3zh3y47zq3sq?pid=WATET6SFZAPGJPHR&lid=LSTWATET6SFZAPGJPHRXTMUF5&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/j2tbo280/watch/p/h/r/fs5280i-fossil-original-imaetxmxy3xpah2j.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "WATET6SFZAPGJPHRLSTWATET6SFZAPGJPHRXTMUF5",
+   "discount_pct": 58,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798812568828
+  },
+  {
+   "title": "Impakto Studio Mens Sneakers Casual",
+   "price": 424.0,
+   "regular_price": 845.0,
+   "deal_url": "https://www.amazon.in/dp/B0F4RH6MFY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Cpnd2-sXL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F4RH6MFYA1WYWER0W24N8S",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 87.6,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798812412366
+  },
   {
    "title": "DUCATI Men Full Sleeve Sweatshirt",
    "price": 693.0,
@@ -301,6 +346,51 @@
    "worth_score": 84.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798801156309
+  },
+  {
+   "title": "Tokyo Talkies Women's Short Sleeve Dress",
+   "price": 194.0,
+   "regular_price": 429.0,
+   "deal_url": "https://www.amazon.in/dp/B0F4FGPS1G?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41-Ao9ZbkAL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F4FGPS1GA1WYWER0W24N8S",
+   "discount_pct": 55,
+   "is_lowest": true,
+   "worth_score": 88.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798800659775
+  },
+  {
+   "title": "Puma Unisex Sneakers",
+   "price": 1362.0,
+   "regular_price": 2458.0,
+   "deal_url": "https://www.amazon.in/dp/B0CV39HY3S?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21V0JMMZRoL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CV39HY3SA1WYWER0W24N8S",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 84.3,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798800648065
+  },
+  {
+   "title": "Impakto Men Running Shoes",
+   "price": 462.0,
+   "regular_price": 884.0,
+   "deal_url": "https://www.amazon.in/dp/B0DHL9V226?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31YHnm2w9NL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DHL9V226A1WYWER0W24N8S",
+   "discount_pct": 48,
+   "is_lowest": true,
+   "worth_score": 86.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798800636746
   }
  ]
 }
