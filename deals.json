@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-01T03:34:24.318473Z",
+ "fetched_at": "2027-01-01T03:36:26.549508Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Herbigiri Khadi Face Wash 210ml x2",
+   "price": 117.0,
+   "regular_price": 192.0,
+   "deal_url": "https://www.amazon.in/dp/B0H3FM8PZ4?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Izn0IWppL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H3FM8PZ4A15APWRK6P7LBV",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798774151166
+  },
   {
    "title": "Revlon Concealer Light Medium",
    "price": 328.0,
@@ -286,21 +301,6 @@
    "worth_score": 76.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798746606712
-  },
-  {
-   "title": "Doms Pencil Box Pack of 50",
-   "price": 120.0,
-   "regular_price": 285.0,
-   "deal_url": "https://www.amazon.in/dp/B07D685SXH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41pA0B9xrXL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07D685SXHA1WYWER0W24N8S",
-   "discount_pct": 58,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798746236397
   }
  ]
 }
