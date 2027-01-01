@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:52:37.876704Z",
+ "fetched_at": "2027-01-01T18:54:26.338965Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 89.0,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798812568828
-  },
-  {
-   "title": "Impakto Studio Mens Sneakers Casual",
-   "price": 424.0,
-   "regular_price": 845.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4RH6MFY?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Cpnd2-sXL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4RH6MFYA1WYWER0W24N8S",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798812412366
   }
  ]
 }
