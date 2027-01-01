@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T10:26:42.642522Z",
+ "fetched_at": "2027-01-01T10:28:26.008487Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -44,7 +44,7 @@
    "discount_pct": 25,
    "is_lowest": true,
    "worth_score": 76.5,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798797666732
   },
   {
@@ -301,21 +301,6 @@
    "worth_score": 82.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798790549120
-  },
-  {
-   "title": "Reebok Women's Skinny Fit Tights",
-   "price": 470.0,
-   "regular_price": 689.0,
-   "deal_url": "https://www.amazon.in/dp/B09RHF974S?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31zQ1UYU+xL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09RHF974SA1WYWER0W24N8S",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 79.3,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798790444080
   }
  ]
 }
