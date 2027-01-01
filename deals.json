@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T20:20:52.320425Z",
+ "fetched_at": "2027-01-01T20:22:25.788857Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Sparkmate PU Sponge Pad Set of 2",
-   "price": 20.0,
-   "regular_price": 28.0,
-   "deal_url": "https://www.amazon.in/dp/B0C77HKTSC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/412kjQGg9CL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C77HKTSCAJ6SIZC8YQDZX",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 77.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798834140338
-  },
   {
    "title": "Ratna's 5-in-1 Board Game Kids",
    "price": 279.0,
@@ -301,6 +286,21 @@
    "worth_score": 80.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798815758819
+  },
+  {
+   "title": "Spacewood Single Size Engineered Wood Bed",
+   "price": 7357.0,
+   "regular_price": 10091.0,
+   "deal_url": "https://www.amazon.in/dp/B015INISOS?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51Mbndjlu1L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B015INISOSAXOGFIT0PZZ7G",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798814495805
   }
  ]
 }
