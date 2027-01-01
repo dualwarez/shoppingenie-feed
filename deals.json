@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T06:56:26.532859Z",
+ "fetched_at": "2027-01-01T06:58:26.369852Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lifelong Kids Slide Rocker Basketball Set",
+   "price": 1349.0,
+   "regular_price": 1994.0,
+   "deal_url": "https://www.amazon.in/dp/B0DSWC6D4K?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41iWM3D3FiL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DSWC6D4KA15APWRK6P7LBV",
+   "discount_pct": 32,
+   "is_lowest": true,
+   "worth_score": 81.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798786271803
+  },
+  {
+   "title": "ONLY Women's High Rise Jeans",
+   "price": 477.0,
+   "regular_price": 899.0,
+   "deal_url": "https://www.amazon.in/dp/B09DD5R7CJ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31IuJ6RO9pL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09DD5R7CJA1WYWER0W24N8S",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 83.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798786117350
+  },
   {
    "title": "Spykar Women Shirts",
    "price": 349.0,
@@ -301,6 +331,51 @@
    "worth_score": 77.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798778626445
+  },
+  {
+   "title": "ATTRO Water Bottle Set of 2-Pack of 1.5L",
+   "price": 188.0,
+   "regular_price": 315.0,
+   "deal_url": "https://www.amazon.in/dp/B0H7B5KWVC?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41amL0m9fkL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H7B5KWVCAXOGFIT0PZZ7G",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 83.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778457687
+  },
+  {
+   "title": "Presto! Mark Plastic Broom",
+   "price": 255.0,
+   "regular_price": 369.0,
+   "deal_url": "https://www.amazon.in/dp/B0CV46B5X8?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21Yyw8tbjVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CV46B5X8AJ6SIZC8YQDZX",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 78.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778221997
+  },
+  {
+   "title": "Mario Masking Tape, 6mm, 24 Pack",
+   "price": 167.0,
+   "regular_price": 313.0,
+   "deal_url": "https://www.amazon.in/dp/B0GWQKFFCD?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41RyJmAuSwL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GWQKFFCDAJ6SIZC8YQDZX",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 85.9,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798777523628
   }
  ]
 }
