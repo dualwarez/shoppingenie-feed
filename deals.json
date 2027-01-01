@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-01T07:50:52.739377Z",
+ "fetched_at": "2027-01-01T07:52:26.301274Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "DIY Crafts Digital Clamp Meter, 4 Pack",
-   "price": 975.0,
-   "regular_price": 1751.0,
-   "deal_url": "https://www.amazon.in/dp/B0992P35KR?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41tVT9JrkzS.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0992P35KRAJ6SIZC8YQDZX",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 85.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798789483675
-  },
-  {
-   "title": "S.J ORGANICS Epsom Salt Powder 2KG",
-   "price": 85.0,
-   "regular_price": 249.0,
-   "deal_url": "https://www.amazon.in/dp/B0DLGJQHJ2?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31MXGIJDvnL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DLGJQHJ2A2AL6IVND0I91F",
-   "discount_pct": 66,
-   "is_lowest": true,
-   "worth_score": 87.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798789297854
-  },
-  {
-   "title": "Shoetopia Girls Heeled Sandal",
-   "price": 193.0,
-   "regular_price": 441.0,
-   "deal_url": "https://www.amazon.in/dp/B0CQK43QP7?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31VDQPCpvEL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CQK43QP7A1WYWER0W24N8S",
-   "discount_pct": 56,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798789215840
-  },
   {
    "title": "Amazon Brand Myx Women's Cotton Kurta",
    "price": 379.0,
@@ -301,6 +256,51 @@
    "worth_score": 83.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798781107150
+  },
+  {
+   "title": "Canon Laser Toner Cartridge",
+   "price": 996.0,
+   "regular_price": 1812.0,
+   "deal_url": "https://www.amazon.in/dp/B00YBIM1F4?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Mfeykug9L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B00YBIM1F4AJ6SIZC8YQDZX",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 85.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798780560627
+  },
+  {
+   "title": "BoroPlus Moisturising Cream 200ml",
+   "price": 117.0,
+   "regular_price": 159.0,
+   "deal_url": "https://www.amazon.in/dp/B0B8QG4K3G?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31P2+B+QZGL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0B8QG4K3GA15APWRK6P7LBV",
+   "discount_pct": 26,
+   "is_lowest": true,
+   "worth_score": 81.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798780225675
+  },
+  {
+   "title": "Presto! Liquid Handwash 5L",
+   "price": 314.0,
+   "regular_price": 490.0,
+   "deal_url": "https://www.amazon.in/dp/B0GWRYNYV8?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/418mZFdzNmL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GWRYNYV8A15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 81.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798779970978
   }
  ]
 }
