@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T12:42:25.557389Z",
+ "fetched_at": "2027-01-01T12:44:25.474602Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,81 @@
    "worth_score": 82.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798797569941
+  },
+  {
+   "title": "YTM Adhesive Waterproof Repair Tape 10CM",
+   "price": 123.0,
+   "regular_price": 249.0,
+   "deal_url": "https://www.amazon.in/dp/B0GZ591PCH?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/412rw42JUuL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GZ591PCHAJ6SIZC8YQDZX",
+   "discount_pct": 51,
+   "is_lowest": true,
+   "worth_score": 87.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798797567429
+  },
+  {
+   "title": "Globus Women Tunic S",
+   "price": 278.0,
+   "regular_price": 581.0,
+   "deal_url": "https://www.amazon.in/dp/B0DRYMYF17?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41a-MLDir8L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DRYMYF17A1WYWER0W24N8S",
+   "discount_pct": 52,
+   "is_lowest": true,
+   "worth_score": 84.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798797438881
+  },
+  {
+   "title": "Milton Steel Thermoware Bottle 520ml",
+   "price": 195.0,
+   "regular_price": 296.0,
+   "deal_url": "https://www.amazon.in/dp/B0F6CLLJQZ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21lWX0TOipL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F6CLLJQZAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798797207335
+  },
+  {
+   "title": "Streax Hair Colour Shampoo 160ml",
+   "price": 225.0,
+   "regular_price": 349.0,
+   "deal_url": "https://www.amazon.in/dp/B0H33KZKK4?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51eXJ6rBwYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H33KZKK4A15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 83.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798796783867
+  },
+  {
+   "title": "HomeTown Garcia Fabric Lounger",
+   "price": 43303.0,
+   "regular_price": 63378.0,
+   "deal_url": "https://www.amazon.in/dp/B082XH2TSJ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Ra8v+FNIL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B082XH2TSJAXOGFIT0PZZ7G",
+   "discount_pct": 32,
+   "is_lowest": true,
+   "worth_score": 80.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798796098183
   }
  ]
 }
