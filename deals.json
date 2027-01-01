@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T10:04:27.589325Z",
+ "fetched_at": "2027-01-01T10:06:24.473114Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,21 +183,6 @@
    "timestamp": 1798790677204
   },
   {
-   "title": "Milton Steel Thermoware Bottle 520ml",
-   "price": 195.0,
-   "regular_price": 296.0,
-   "deal_url": "https://www.amazon.in/dp/B0F6CLLJQZ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21lWX0TOipL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F6CLLJQZAXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 80.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798797207335
-  },
-  {
    "title": "Sattva Football Bean Bag Cover XXXL",
    "price": 517.0,
    "regular_price": 692.0,
@@ -301,6 +286,36 @@
    "worth_score": 87.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798789297854
+  },
+  {
+   "title": "Shoetopia Girls Heeled Sandal",
+   "price": 193.0,
+   "regular_price": 441.0,
+   "deal_url": "https://www.amazon.in/dp/B0CQK43QP7?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31VDQPCpvEL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CQK43QP7A1WYWER0W24N8S",
+   "discount_pct": 56,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798789215840
+  },
+  {
+   "title": "Amazon Brand Myx Women's Cotton Kurta",
+   "price": 379.0,
+   "regular_price": 728.0,
+   "deal_url": "https://www.amazon.in/dp/B0C1PBD572?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41MNM+k2PSL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C1PBD572A1WYWER0W24N8S",
+   "discount_pct": 48,
+   "is_lowest": false,
+   "worth_score": 82.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798788279803
   }
  ]
 }
