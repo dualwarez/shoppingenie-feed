@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T11:40:50.923723Z",
+ "fetched_at": "2027-01-01T11:42:28.381462Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "The Attic Man's Kitchen Cabinet",
+   "price": 9819.0,
+   "regular_price": 17653.0,
+   "deal_url": "https://www.amazon.in/dp/B08WCN1FS8?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41yVBUZVIpL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08WCN1FS8AXOGFIT0PZZ7G",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 80.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798803095767
+  },
+  {
+   "title": "S.J ORGANICS NPK 19-19-19 Fertilizer 1Kg",
+   "price": 85.0,
+   "regular_price": 169.0,
+   "deal_url": "https://www.amazon.in/dp/B0FH25KPZB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/419fKm8+txL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FH25KPZBA2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798802094508
+  },
   {
    "title": "Athom Living Cotton Bath Towel 75x150cm",
    "price": 252.0,
@@ -74,7 +104,7 @@
    "discount_pct": 45,
    "is_lowest": true,
    "worth_score": 84.3,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798800648065
   },
   {
@@ -89,7 +119,7 @@
    "discount_pct": 48,
    "is_lowest": true,
    "worth_score": 86.9,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798800636746
   },
   {
@@ -271,36 +301,6 @@
    "worth_score": 80.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798796098183
-  },
-  {
-   "title": "VILLAIN Men Eau De Parfum 50ml",
-   "price": 149.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.myntra.com/39445876",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/FEBRUARY/16/t3bH6erI_af25adbf73a842928c0e858c029b5860.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "39445876",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798795806790
-  },
-  {
-   "title": "CAHOOT Men's Casual Trousers",
-   "price": 339.0,
-   "regular_price": 600.0,
-   "deal_url": "https://www.amazon.in/dp/B0F9WMD1VH?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BUuERCWAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F9WMD1VHA1WYWER0W24N8S",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 77.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798795177536
   }
  ]
 }
