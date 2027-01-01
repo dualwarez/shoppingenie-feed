@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T09:58:27.644954Z",
+ "fetched_at": "2027-01-01T10:01:27.176473Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Milton Steel Thermoware Bottle 520ml",
+   "price": 195.0,
+   "regular_price": 296.0,
+   "deal_url": "https://www.amazon.in/dp/B0F6CLLJQZ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21lWX0TOipL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F6CLLJQZAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798797207335
+  },
+  {
+   "title": "Streax Hair Colour Shampoo 160ml",
+   "price": 225.0,
+   "regular_price": 349.0,
+   "deal_url": "https://www.amazon.in/dp/B0H33KZKK4?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51eXJ6rBwYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H33KZKK4A15APWRK6P7LBV",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 83.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798796783867
+  },
   {
    "title": "HomeTown Garcia Fabric Lounger",
    "price": 43303.0,
