@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T13:36:26.791413Z",
+ "fetched_at": "2027-01-01T13:38:24.635555Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Gear Cross Training Duffel Bag",
+   "price": 189.0,
+   "regular_price": 339.0,
+   "deal_url": "https://www.flipkart.com/shoppingenie/p/itm45d7c6acbfefd?pid=DFBHRBR2TZZPPMKS&lid=LSTDFBHRBR2TZZPPMKSKYYEKR&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
+   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/duffel-bag/z/r/s/23-5-cross-training-duffel-2-duf2crstng0403-gym-duffel-bag-23-5-original-imahrbr2wjhpwdqw.jpeg",
+   "category": "General",
+   "store": "Flipkart",
+   "source_id": "DFBHRBR2TZZPPMKSLSTDFBHRBR2TZZPPMKSKYYEKR",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 89.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798810040841
+  },
+  {
+   "title": "boAt Storm Infinity Smartwatch 550mAh",
+   "price": 1199.0,
+   "regular_price": 1699.0,
+   "deal_url": "https://www.amazon.in/dp/B0DZ2QQ9G2?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41W84cTmjNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DZ2QQ9G2AJ6SIZC8YQDZX",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798809209951
+  },
   {
    "title": "French Connection Unisex Watch 39mm",
    "price": 828.0,
@@ -271,36 +301,6 @@
    "worth_score": 81.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798799456786
-  },
-  {
-   "title": "Pintex Casual Trousers Men",
-   "price": 282.0,
-   "regular_price": 443.0,
-   "deal_url": "https://www.amazon.in/dp/B0GYJJV2N2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Ofm2ZLweL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GYJJV2N2A1WYWER0W24N8S",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 81.0,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798799158020
-  },
-  {
-   "title": "SJ Organics Vermicompost and Pack 2KG",
-   "price": 100.0,
-   "regular_price": 199.0,
-   "deal_url": "https://www.amazon.in/dp/B0CZ6V73X7?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41eN6g1n15L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CZ6V73X7A2AL6IVND0I91F",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 86.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798798519467
   }
  ]
 }
