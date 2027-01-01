@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T06:46:26.605700Z",
+ "fetched_at": "2027-01-01T06:48:25.395542Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "WROGN Men's Anti-slip Sliders",
-   "price": 377.0,
-   "regular_price": 655.0,
-   "deal_url": "https://www.amazon.in/dp/B0GV4FDF3P?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/318CpoRwEcL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GV4FDF3PA1WYWER0W24N8S",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 85.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798785214623
-  },
   {
    "title": "Amazon Basics Dual Monitor Stand Adjustable",
    "price": 1200.0,
@@ -301,6 +286,21 @@
    "worth_score": 83.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798778457687
+  },
+  {
+   "title": "Presto! Mark Plastic Broom",
+   "price": 255.0,
+   "regular_price": 369.0,
+   "deal_url": "https://www.amazon.in/dp/B0CV46B5X8?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/21Yyw8tbjVL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CV46B5X8AJ6SIZC8YQDZX",
+   "discount_pct": 31,
+   "is_lowest": true,
+   "worth_score": 78.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798778221997
   }
  ]
 }
