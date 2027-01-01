@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-01T07:14:26.891946Z",
+ "fetched_at": "2027-01-01T07:16:26.833363Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "BonKaso Mop Refill Pads 2-Pack",
-   "price": 64.0,
-   "regular_price": 215.0,
-   "deal_url": "https://www.amazon.in/dp/B0DP51LLB7?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31HRZRUiATL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DP51LLB7AJ6SIZC8YQDZX",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798787290554
-  },
   {
    "title": "Lifelong Kids Slide Rocker Basketball Set",
    "price": 1349.0,
@@ -59,7 +44,7 @@
    "discount_pct": 46,
    "is_lowest": true,
    "worth_score": 86.4,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798785523373
   },
   {
@@ -301,6 +286,21 @@
    "worth_score": 83.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798779628501
+  },
+  {
+   "title": "Pigeon BMI Weighing Machine 180kg",
+   "price": 349.0,
+   "regular_price": 499.0,
+   "deal_url": "https://www.amazon.in/dp/B0DHXYZQP8?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41JU+YO2VwL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DHXYZQP8A2GTG1HPYW8M2P",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 80.0,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798779024760
   }
  ]
 }
