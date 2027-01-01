@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T06:52:27.457686Z",
+ "fetched_at": "2027-01-01T06:54:29.700599Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 77.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798778626445
-  },
-  {
-   "title": "ATTRO Water Bottle Set of 2-Pack of 1.5L",
-   "price": 188.0,
-   "regular_price": 315.0,
-   "deal_url": "https://www.amazon.in/dp/B0H7B5KWVC?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41amL0m9fkL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H7B5KWVCAXOGFIT0PZZ7G",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 83.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798778457687
-  },
-  {
-   "title": "Presto! Mark Plastic Broom",
-   "price": 255.0,
-   "regular_price": 369.0,
-   "deal_url": "https://www.amazon.in/dp/B0CV46B5X8?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/21Yyw8tbjVL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CV46B5X8AJ6SIZC8YQDZX",
-   "discount_pct": 31,
-   "is_lowest": true,
-   "worth_score": 78.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798778221997
   }
  ]
 }
