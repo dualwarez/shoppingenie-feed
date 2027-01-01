@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:28:25.483907Z",
+ "fetched_at": "2027-01-01T18:31:14.289641Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 87.6,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798812412366
-  },
-  {
-   "title": "DUCATI Men Full Sleeve Sweatshirt",
-   "price": 693.0,
-   "regular_price": 945.0,
-   "deal_url": "https://www.flipkart.com/shoppingenie/p/itmaaf40ef67ae0c?pid=SWSHA6CHH5ZV7BGY&lid=LSTSWSHA6CHH5ZV7BGYDVAHY8&marketplace=flipkart&affid=roobaicom&affExtParam1=TLRBI_64824&affExtParam2=EP726176766B757368",
-   "image_url": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/sweatshirt/d/n/o/m-dt-aw25-m-ss-006-03-b-ducati-original-imahfjd6znwq6w2m.jpeg",
-   "category": "General",
-   "store": "Flipkart",
-   "source_id": "SWSHA6CHH5ZV7BGYLSTSWSHA6CHH5ZV7BGYDVAHY8",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798812036905
   }
  ]
 }
