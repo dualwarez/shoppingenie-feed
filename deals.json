@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T13:06:24.859602Z",
+ "fetched_at": "2027-01-01T13:08:24.354000Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 86.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798798519467
-  },
-  {
-   "title": "Himalaya Skin Care Combo 3pcs 100ml",
-   "price": 272.0,
-   "regular_price": 403.0,
-   "deal_url": "https://www.myntra.com/30827600",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2024/SEPTEMBER/2/f7ez1Lzt_e00014060e664391b0a16feb11d32e6b.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "30827600",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 80.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798798108031
   }
  ]
 }
