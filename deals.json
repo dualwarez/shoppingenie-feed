@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T09:56:44.467083Z",
+ "fetched_at": "2027-01-01T09:58:27.644954Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 82.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798788279803
-  },
-  {
-   "title": "BonKaso Mop Refill Pads 2-Pack",
-   "price": 64.0,
-   "regular_price": 215.0,
-   "deal_url": "https://www.amazon.in/dp/B0DP51LLB7?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31HRZRUiATL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DP51LLB7AJ6SIZC8YQDZX",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 89.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798787290554
   }
  ]
 }
