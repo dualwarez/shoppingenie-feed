@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-01T09:04:27.309752Z",
+ "fetched_at": "2027-01-01T09:06:43.349346Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "CG Beluga Air Cooler 115L Home",
+   "price": 6819.0,
+   "regular_price": 10990.0,
+   "deal_url": "https://www.amazon.in/dp/B0GKH4HQBY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31FwyAMtx7L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GKH4HQBYAXOGFIT0PZZ7G",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798793612279
+  },
+  {
+   "title": "Philips LED Bulb B22 Pack of 1 16Watt",
+   "price": 169.0,
+   "regular_price": 285.0,
+   "deal_url": "https://www.amazon.in/dp/B07PMQ84M1?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41d5sqvNbTL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07PMQ84M1A2AL6IVND0I91F",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 79.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798793229165
+  },
   {
    "title": "Little's Baby Diapers XL 52 Pack 17kg",
    "price": 509.0,
