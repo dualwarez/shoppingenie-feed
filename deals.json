@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T16:32:26.314484Z",
+ "fetched_at": "2027-01-02T16:34:23.988521Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Fastrack Men Perfume Travel Pack of 3 20ml",
+   "price": 283.0,
+   "regular_price": 945.0,
+   "deal_url": "https://www.amazon.in/dp/B0BYK8TQFM?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41oIjL5pVRL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BYK8TQFMA15APWRK6P7LBV",
+   "discount_pct": 70,
+   "is_lowest": false,
+   "worth_score": 77.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798906078170
+  },
   {
    "title": "BENAVJI Prayer Mat 24x24 Pack of 2 24Inches",
    "price": 145.0,
@@ -181,21 +196,6 @@
    "worth_score": 75.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798897559967
-  },
-  {
-   "title": "Fastrack Men Perfume Travel Pack of 3 20ml",
-   "price": 283.0,
-   "regular_price": 945.0,
-   "deal_url": "https://www.amazon.in/dp/B0BYK8TQFM?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41oIjL5pVRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BYK8TQFMA15APWRK6P7LBV",
-   "discount_pct": 70,
-   "is_lowest": false,
-   "worth_score": 77.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798906078170
   },
   {
    "title": "Wipro LED Strip Light, 5m, Pack of 1",
