@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T05:31:12.987360Z",
+ "fetched_at": "2027-01-02T05:32:24.868105Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Sennheiser Wireless Over-Ear Headphones",
+   "price": 11615.0,
+   "regular_price": 29990.0,
+   "deal_url": "https://www.amazon.in/dp/B07ZPQQCVX?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41KSvrBJGVS.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07ZPQQCVXAJ6SIZC8YQDZX",
+   "discount_pct": 61,
+   "is_lowest": true,
+   "worth_score": 83.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798866892079
+  },
   {
    "title": "ATTRO Shaker Bottle 500ml 1-Pack",
    "price": 100.0,
@@ -286,21 +301,6 @@
    "worth_score": 76.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798825016194
-  },
-  {
-   "title": "Puma Men Cricket Shoes",
-   "price": 1088.0,
-   "regular_price": 1682.0,
-   "deal_url": "https://www.amazon.in/dp/B0BVMB67NX?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31mypgi1RpL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BVMB67NXA1WYWER0W24N8S",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798823349167
   }
  ]
 }
