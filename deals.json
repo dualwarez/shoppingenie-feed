@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T12:46:24.502770Z",
+ "fetched_at": "2027-01-02T12:48:27.467280Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Puma Men's Bamboo Briefs",
+   "price": 247.0,
+   "regular_price": 466.0,
+   "deal_url": "https://www.amazon.in/dp/B0DTVYQC1M?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Hr2L4LZqL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DTVYQC1MA1WYWER0W24N8S",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 86.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798893611013
+  },
   {
    "title": "Panasonic 20W LED Bulkhead Light Outdoor",
    "price": 1200.0,
@@ -229,16 +244,16 @@
   },
   {
    "title": "HAVELLS Room Heater 1800W",
-   "price": 1199.0,
+   "price": 1019.0,
    "regular_price": 1884.0,
    "deal_url": "https://www.amazon.in/dp/B0FMXCD9WG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41CuCu1CjNL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0FMXCD9WGAXOGFIT0PZZ7G",
-   "discount_pct": 36,
+   "discount_pct": 46,
    "is_lowest": true,
-   "worth_score": 77.1,
+   "worth_score": 83.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798882870435
   },
@@ -301,36 +316,6 @@
    "worth_score": 80.6,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798881025420
-  },
-  {
-   "title": "Crompton Quartz Heater 800W",
-   "price": 849.0,
-   "regular_price": 2800.0,
-   "deal_url": "https://www.amazon.in/dp/B0HQ6TL4WQ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YN1nHzKFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HQ6TL4WQAXOGFIT0PZZ7G",
-   "discount_pct": 70,
-   "is_lowest": false,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798880829309
-  },
-  {
-   "title": "Mast & Harbour Men Sliders",
-   "price": 342.0,
-   "regular_price": 468.0,
-   "deal_url": "https://www.myntra.com/28464796",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/28464796/2024/3/23/da0c1c2c-bed7-4242-b4b1-c67b59e0ac2e1711194640937MastHarbourtexturedsliderswhiteblack1.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "28464796",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 77.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798880487464
   }
  ]
 }
