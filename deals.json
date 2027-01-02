@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T07:39:09.986683Z",
+ "fetched_at": "2027-01-02T07:40:54.272309Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,111 +301,6 @@
    "worth_score": 76.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798863184501
-  },
-  {
-   "title": "Dhwani Kitchen Wiper with Duster Cloth",
-   "price": 73.0,
-   "regular_price": 125.0,
-   "deal_url": "https://www.amazon.in/dp/B09VZ9WLRY?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31xj8rUGbvL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09VZ9WLRYAJ6SIZC8YQDZX",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 83.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798859840439
-  },
-  {
-   "title": "Western Digital My Passport 2TB HDD",
-   "price": 8385.0,
-   "regular_price": 12899.0,
-   "deal_url": "https://www.amazon.in/dp/B07VTW2LQ5?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41xGDL7X00L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07VTW2LQ5AJ6SIZC8YQDZX",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 82.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798858184024
-  },
-  {
-   "title": "Stewit Toothbrush Container Pack of 4",
-   "price": 79.0,
-   "regular_price": 119.0,
-   "deal_url": "https://www.amazon.in/dp/B0DWL8BR48?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41F8PguOLKL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DWL8BR48AXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 78.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798857406056
-  },
-  {
-   "title": "Pigeon Trimmer Men Cordless Rechargeable",
-   "price": 1006.0,
-   "regular_price": 1548.0,
-   "deal_url": "https://www.amazon.in/dp/B0DHD4V5G3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/413cBf9yibL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DHD4V5G3A2GTG1HPYW8M2P",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798854066443
-  },
-  {
-   "title": "Dylect Briza Flow Foldable Fan 2000mAh",
-   "price": 420.0,
-   "regular_price": 846.0,
-   "deal_url": "https://www.amazon.in/dp/B0DB1TS5HW?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Aw-n6n30L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DB1TS5HWA2AL6IVND0I91F",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 79.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798849855083
-  },
-  {
-   "title": "French Connection Women Watch",
-   "price": 1299.0,
-   "regular_price": 1946.0,
-   "deal_url": "https://www.amazon.in/dp/B0FWCTLTC9?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31asrwa+cZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FWCTLTC9A1JFLV2BUSJ5AK",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 82.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798835220362
-  },
-  {
-   "title": "Sparkmate PU Sponge Pad Set of 2",
-   "price": 20.0,
-   "regular_price": 28.0,
-   "deal_url": "https://www.amazon.in/dp/B0C77HKTSC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/412kjQGg9CL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C77HKTSCAJ6SIZC8YQDZX",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 77.9,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798834140338
   }
  ]
 }
