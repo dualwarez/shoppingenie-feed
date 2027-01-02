@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T06:26:26.366080Z",
+ "fetched_at": "2027-01-02T06:28:25.143613Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Kobo Sports Bra Women Medium Pack of 1",
+   "price": 299.0,
+   "regular_price": 806.0,
+   "deal_url": "https://www.amazon.in/dp/B0C8Z39ZG4?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41wHTe-Y0XL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C8Z39ZG4AXOGFIT0PZZ7G",
+   "discount_pct": 63,
+   "is_lowest": true,
+   "worth_score": 82.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798870802156
+  },
+  {
+   "title": "Head Womens Round Neck T-Shirt",
+   "price": 98.0,
+   "regular_price": 228.0,
+   "deal_url": "https://www.amazon.in/dp/B01MAUFO37?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41K2zVnaIbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B01MAUFO37AXOGFIT0PZZ7G",
+   "discount_pct": 57,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798870444017
+  },
   {
    "title": "True Elements Rolled Oats 1kg Pack",
    "price": 167.0,
@@ -271,36 +301,6 @@
    "worth_score": 77.9,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798834140338
-  },
-  {
-   "title": "Ratna's 5-in-1 Board Game Kids",
-   "price": 279.0,
-   "regular_price": 449.0,
-   "deal_url": "https://www.amazon.in/dp/B01JAAHL1Q?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/413eB-MMe2L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B01JAAHL1QA2GTG1HPYW8M2P",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 78.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798831640555
-  },
-  {
-   "title": "L’Oréal Paris Serum 15ml",
-   "price": 187.0,
-   "regular_price": 225.0,
-   "deal_url": "https://www.amazon.in/dp/B0GCDQYR4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/317jJdFSjfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GCDQYR4PA15APWRK6P7LBV",
-   "discount_pct": 17,
-   "is_lowest": true,
-   "worth_score": 76.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798829740857
   }
  ]
 }
