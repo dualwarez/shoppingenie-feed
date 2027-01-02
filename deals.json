@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T17:24:28.281610Z",
+ "fetched_at": "2027-01-02T17:26:37.421665Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Levi's Men's 511 Slim Jeans",
+   "price": 1019.0,
+   "regular_price": 1440.0,
+   "deal_url": "https://www.amazon.in/dp/B0FKH2V6H2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31cNWOz4W5L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FKH2V6H2A1WYWER0W24N8S",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 79.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798910325110
+  },
   {
    "title": "Trendy Ethnic Sandals Men",
    "price": 490.0,
@@ -286,21 +301,6 @@
    "worth_score": 78.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798898412041
-  },
-  {
-   "title": "CIMONI Unisex Graphic Backpack",
-   "price": 399.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.myntra.com/32418236",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/JANUARY/21/zJbAk0a6_62c4d46bb808416ca9f8eacbcc97ba5f.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "32418236",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 83.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798897987071
   }
  ]
 }
