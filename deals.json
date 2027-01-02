@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T16:24:42.811694Z",
+ "fetched_at": "2027-01-02T16:26:26.967722Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Fastrack Men Perfume Travel Pack of 3 20ml",
+   "price": 283.0,
+   "regular_price": 945.0,
+   "deal_url": "https://www.amazon.in/dp/B0BYK8TQFM?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41oIjL5pVRL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BYK8TQFMA15APWRK6P7LBV",
+   "discount_pct": 70,
+   "is_lowest": false,
+   "worth_score": 77.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798906078170
+  },
   {
    "title": "BENAVJI Prayer Mat 24x24 Pack of 2 24Inches",
    "price": 145.0,
