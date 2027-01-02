@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T14:38:27.346691Z",
+ "fetched_at": "2027-01-02T14:41:00.370169Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,6 +301,111 @@
    "worth_score": 81.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798890412458
+  },
+  {
+   "title": "Oleev Olive Oil 1L Bottle",
+   "price": 595.0,
+   "regular_price": 980.0,
+   "deal_url": "https://www.amazon.in/dp/B07JMJ787J?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/318KddHf4cL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07JMJ787JA15APWRK6P7LBV",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 82.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798888758433
+  },
+  {
+   "title": "BlissClub Women Nylon Sports Bra",
+   "price": 1169.0,
+   "regular_price": 1599.0,
+   "deal_url": "https://www.amazon.in/dp/B0GMHDZHSL?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41KAN27kunL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GMHDZHSLA1WYWER0W24N8S",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 77.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798887720963
+  },
+  {
+   "title": "Lifelong Rubber Football Men Women Size-5",
+   "price": 286.0,
+   "regular_price": 380.0,
+   "deal_url": "https://www.amazon.in/dp/B0FN4GL6NW?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WIB2kC5sL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FN4GL6NWAXOGFIT0PZZ7G",
+   "discount_pct": 25,
+   "is_lowest": true,
+   "worth_score": 77.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798886884591
+  },
+  {
+   "title": "Boroplus Body Lotion 600ML",
+   "price": 195.0,
+   "regular_price": 426.0,
+   "deal_url": "https://www.amazon.in/dp/B0DL647X66?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41DPn2cKbRL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DL647X66A15APWRK6P7LBV",
+   "discount_pct": 54,
+   "is_lowest": true,
+   "worth_score": 86.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798885171150
+  },
+  {
+   "title": "Kalprishi Meat Masala Powder 100g",
+   "price": 46.0,
+   "regular_price": 69.0,
+   "deal_url": "https://www.amazon.in/dp/B0F5GVSS3F?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51jH5-mqGBL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F5GVSS3FARENK22K2PQRH",
+   "discount_pct": 33,
+   "is_lowest": false,
+   "worth_score": 79.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798885117837
+  },
+  {
+   "title": "Ugaoo Fiddle Leaf Fig Plant Medium",
+   "price": 359.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B0B74R3V6Y?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WPujMQUYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0B74R3V6YA2AL6IVND0I91F",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 82.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798884323730
+  },
+  {
+   "title": "Nivia Wrist Support 1 Pair",
+   "price": 111.0,
+   "regular_price": 189.0,
+   "deal_url": "https://www.amazon.in/dp/B016B7MU8K?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31T1iZCVvNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B016B7MU8KAXOGFIT0PZZ7G",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 78.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798883879148
   }
  ]
 }
