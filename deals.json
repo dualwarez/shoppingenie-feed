@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-02T17:04:27.641697Z",
+ "fetched_at": "2027-01-02T17:06:26.029512Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Women’s Geometric Woven Shawl",
-   "price": 240.0,
-   "regular_price": 799.0,
-   "deal_url": "https://www.ajio.com/matchitt-women-geometric-woven-shawl/p/443905006_cream",
-   "image_url": "https://assets.ajio.com/medias/sys_master/root1/20260907/DGSk/6a9e6bc750a2cb136f4c13b9/-78Wx98H-443905006-cream-MODEL.jpg",
-   "category": "General",
-   "store": "ajio",
-   "source_id": "443905006_cream",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 80.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798909187192
-  },
-  {
-   "title": "Mario Double Sided Foam 24mm Pack of 6",
-   "price": 189.0,
-   "regular_price": 401.0,
-   "deal_url": "https://www.amazon.in/dp/B0H7WMLMPR?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Os6a7C0QL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H7WMLMPRAJ6SIZC8YQDZX",
-   "discount_pct": 53,
-   "is_lowest": true,
-   "worth_score": 84.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798909086189
-  },
-  {
-   "title": "playR Kids Pickleball Paddle 1 Pack",
-   "price": 2771.0,
-   "regular_price": 5348.0,
-   "deal_url": "https://www.amazon.in/dp/B0GN9QLYHG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31UGQ8H1wnL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GN9QLYHGAXOGFIT0PZZ7G",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 88.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798908841749
-  },
   {
    "title": "Lifelong Table Fan Rechargeable 5W",
    "price": 806.0,
@@ -301,6 +256,51 @@
    "worth_score": 75.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798897559967
+  },
+  {
+   "title": "Wipro LED Strip Light, 5m, Pack of 1",
+   "price": 471.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B09FF33TNX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41BCYajmxeL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09FF33TNXA2AL6IVND0I91F",
+   "discount_pct": 21,
+   "is_lowest": true,
+   "worth_score": 72.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798896917902
+  },
+  {
+   "title": "Fashion Ground Women Sandals",
+   "price": 63.0,
+   "regular_price": 330.0,
+   "deal_url": "https://www.myntra.com/45545272",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/AUGUST/23/ba3d73472d6e40acb02364db2121830e.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "45545272",
+   "discount_pct": 81,
+   "is_lowest": true,
+   "worth_score": 88.7,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798896442218
+  },
+  {
+   "title": "Fashion Ground Women Sandals",
+   "price": 70.0,
+   "regular_price": 317.0,
+   "deal_url": "https://www.myntra.com/45545762",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/AUGUST/23/83c06c5324e042f39999a302e2706fce.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "45545762",
+   "discount_pct": 78,
+   "is_lowest": true,
+   "worth_score": 88.7,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798896436335
   }
  ]
 }
