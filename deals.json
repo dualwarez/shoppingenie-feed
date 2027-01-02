@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T13:58:24.221706Z",
+ "fetched_at": "2027-01-02T14:01:24.297845Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 79.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798885117837
-  },
-  {
-   "title": "Ugaoo Fiddle Leaf Fig Plant Medium",
-   "price": 359.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B0B74R3V6Y?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41WPujMQUYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0B74R3V6YA2AL6IVND0I91F",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 82.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798884323730
   }
  ]
 }
