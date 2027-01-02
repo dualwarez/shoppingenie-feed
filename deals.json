@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T07:08:25.442137Z",
+ "fetched_at": "2027-01-02T07:10:50.320094Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Kobo Weight Lifting Gloves",
+   "price": 110.0,
+   "regular_price": 183.0,
+   "deal_url": "https://www.amazon.in/dp/B09Y8QZD21?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Qhq6GUA0L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09Y8QZD21AXOGFIT0PZZ7G",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 85.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798872850555
+  },
+  {
+   "title": "Larah Borosil Opalware Dinner Set 13pcs",
+   "price": 992.0,
+   "regular_price": 1739.0,
+   "deal_url": "https://www.amazon.in/dp/B0C7MJBWXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41AqRwbHcWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C7MJBWXYAXOGFIT0PZZ7G",
+   "discount_pct": 43,
+   "is_lowest": false,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798872541528
+  },
   {
    "title": "Lotus Herbals Sunscreen Face 50g",
    "price": 36.0,
@@ -183,36 +213,6 @@
    "timestamp": 1798866269833
   },
   {
-   "title": "Kobo Weight Lifting Gloves",
-   "price": 110.0,
-   "regular_price": 183.0,
-   "deal_url": "https://www.amazon.in/dp/B09Y8QZD21?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Qhq6GUA0L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09Y8QZD21AXOGFIT0PZZ7G",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 85.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798872850555
-  },
-  {
-   "title": "Larah Borosil Opalware Dinner Set 13pcs",
-   "price": 992.0,
-   "regular_price": 1739.0,
-   "deal_url": "https://www.amazon.in/dp/B0C7MJBWXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41AqRwbHcWL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C7MJBWXYAXOGFIT0PZZ7G",
-   "discount_pct": 43,
-   "is_lowest": false,
-   "worth_score": 80.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798872541528
-  },
-  {
    "title": "SG Meteor Unisex Lifestyle Shoes",
    "price": 1295.0,
    "regular_price": 2159.0,
@@ -301,6 +301,36 @@
    "worth_score": 78.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798857406056
+  },
+  {
+   "title": "Pigeon Trimmer Men Cordless Rechargeable",
+   "price": 1006.0,
+   "regular_price": 1548.0,
+   "deal_url": "https://www.amazon.in/dp/B0DHD4V5G3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/413cBf9yibL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DHD4V5G3A2GTG1HPYW8M2P",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 76.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798854066443
+  },
+  {
+   "title": "Dylect Briza Flow Foldable Fan 2000mAh",
+   "price": 420.0,
+   "regular_price": 846.0,
+   "deal_url": "https://www.amazon.in/dp/B0DB1TS5HW?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Aw-n6n30L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DB1TS5HWA2AL6IVND0I91F",
+   "discount_pct": 50,
+   "is_lowest": true,
+   "worth_score": 79.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798849855083
   }
  ]
 }
