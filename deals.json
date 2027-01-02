@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T17:10:52.046217Z",
+ "fetched_at": "2027-01-02T17:12:26.616917Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,36 @@
    "timestamp": 1798901332122
   },
   {
+   "title": "Trendy Ethnic Sandals Men",
+   "price": 490.0,
+   "regular_price": 747.0,
+   "deal_url": "https://www.amazon.in/dp/B0FRNDY79V?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31zJSRzJHrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FRNDY79VA1WYWER0W24N8S",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798909900849
+  },
+  {
+   "title": "Sonata Men's Quartz Round Dial Watch",
+   "price": 1188.0,
+   "regular_price": 1697.0,
+   "deal_url": "https://www.myntra.com/36298035",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/SEPTEMBER/1/M2yJOVOk_b9069e439f4d4872890c03bde9977c6f.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "36298035",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 79.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798909589108
+  },
+  {
    "title": "Zouk Weekender Duffle Bag",
    "price": 1341.0,
    "regular_price": 1899.0,
@@ -271,36 +301,6 @@
    "worth_score": 83.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798897987071
-  },
-  {
-   "title": "CIMONI Unisex Leather Backpack",
-   "price": 299.0,
-   "regular_price": 499.0,
-   "deal_url": "https://www.myntra.com/32418243",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/JANUARY/21/ymzW3vzQ_62addbc8a8054e81b65d1aba3d3809a5.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "32418243",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 84.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798897985575
-  },
-  {
-   "title": "BESTOR Wireless RGB Gaming Mouse 700mAh",
-   "price": 2585.0,
-   "regular_price": 3232.0,
-   "deal_url": "https://www.amazon.in/dp/B0FMDR6CKQ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31sBQxVRNuL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FMDR6CKQAJ6SIZC8YQDZX",
-   "discount_pct": 20,
-   "is_lowest": true,
-   "worth_score": 75.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798897559967
   }
  ]
 }
