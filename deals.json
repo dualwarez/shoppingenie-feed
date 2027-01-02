@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T07:48:25.386901Z",
+ "fetched_at": "2027-01-02T07:50:52.747296Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "adidas Unisex Watch",
+   "price": 3082.0,
+   "regular_price": 6398.0,
+   "deal_url": "https://www.amazon.in/dp/B0BZWSB63M?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Qyc7CnSuL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0BZWSB63MA1JFLV2BUSJ5AK",
+   "discount_pct": 52,
+   "is_lowest": true,
+   "worth_score": 87.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798875478759
+  },
+  {
+   "title": "Smart Picks Word Perfect Mini",
+   "price": 105.0,
+   "regular_price": 259.0,
+   "deal_url": "https://www.amazon.in/dp/B08G53WSF9?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41MVC--EhlL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08G53WSF9A2GTG1HPYW8M2P",
+   "discount_pct": 59,
+   "is_lowest": true,
+   "worth_score": 90.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798875350973
+  },
   {
    "title": "Mijia Air Purifier Filter",
    "price": 2343.0,
