@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T13:36:25.798845Z",
+ "fetched_at": "2027-01-02T13:38:24.494363Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Fashion Ground Women Sandals",
+   "price": 63.0,
+   "regular_price": 330.0,
+   "deal_url": "https://www.myntra.com/45545272",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/AUGUST/23/ba3d73472d6e40acb02364db2121830e.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "45545272",
+   "discount_pct": 81,
+   "is_lowest": true,
+   "worth_score": 88.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798896442218
+  },
+  {
+   "title": "Fashion Ground Women Sandals",
+   "price": 70.0,
+   "regular_price": 317.0,
+   "deal_url": "https://www.myntra.com/45545762",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/AUGUST/23/83c06c5324e042f39999a302e2706fce.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "45545762",
+   "discount_pct": 78,
+   "is_lowest": true,
+   "worth_score": 88.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798896436335
+  },
   {
    "title": "Amazon Brand Symbol Women Thermal Top",
    "price": 449.0,
