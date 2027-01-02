@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T04:48:27.384388Z",
+ "fetched_at": "2027-01-02T04:50:51.122027Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "FEDUS Reverse Gear Safety Horn Universal",
+   "price": 379.0,
+   "regular_price": 977.0,
+   "deal_url": "https://www.amazon.in/dp/B09ND2VSZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31jemtCAGIL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09ND2VSZ4A2AL6IVND0I91F",
+   "discount_pct": 61,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863340859
+  },
+  {
+   "title": "Sano Olive Oil 5L",
+   "price": 1499.0,
+   "regular_price": 2049.0,
+   "deal_url": "https://www.amazon.in/dp/B0CKBFKQ4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31NS9vfDUYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CKBFKQ4PA15APWRK6P7LBV",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863184501
+  },
   {
    "title": "Dhwani Kitchen Wiper with Duster Cloth",
    "price": 73.0,
@@ -181,36 +211,6 @@
    "worth_score": 80.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798826590195
-  },
-  {
-   "title": "FEDUS Reverse Gear Safety Horn Universal",
-   "price": 379.0,
-   "regular_price": 977.0,
-   "deal_url": "https://www.amazon.in/dp/B09ND2VSZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31jemtCAGIL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09ND2VSZ4A2AL6IVND0I91F",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 85.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798863340859
-  },
-  {
-   "title": "Sano Olive Oil 5L",
-   "price": 1499.0,
-   "regular_price": 2049.0,
-   "deal_url": "https://www.amazon.in/dp/B0CKBFKQ4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31NS9vfDUYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CKBFKQ4PA15APWRK6P7LBV",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 76.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798863184501
   },
   {
    "title": "Nivia Pulse Junior Backpack 10L",
