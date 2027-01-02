@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T15:24:25.735507Z",
+ "fetched_at": "2027-01-02T15:26:25.830403Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Lavie Sport Backpack 35L",
-   "price": 999.0,
-   "regular_price": 1399.0,
-   "deal_url": "https://www.amazon.in/dp/B0DXVTVZ76?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31HaWIKwNYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DXVTVZ76AXOGFIT0PZZ7G",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 77.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798902746265
-  },
   {
    "title": "XYXX Men Boxer",
    "price": 199.0,
@@ -316,51 +301,6 @@
    "worth_score": 87.5,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798892825104
-  },
-  {
-   "title": "VAS COLLECTIONS Double Bedsheet Set, 3 Pcs",
-   "price": 219.0,
-   "regular_price": 2549.0,
-   "deal_url": "https://www.amazon.in/dp/B0HFJNQPP7?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51fGjdeTYcL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HFJNQPP7A2AL6IVND0I91F",
-   "discount_pct": 91,
-   "is_lowest": true,
-   "worth_score": 95.9,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798892117195
-  },
-  {
-   "title": "Amazon Brand Symbol Women's Full Bra",
-   "price": 359.0,
-   "regular_price": 629.0,
-   "deal_url": "https://www.amazon.in/dp/B09WDQ8RZ1?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/417NlADHzZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09WDQ8RZ1A1WYWER0W24N8S",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 79.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798891334204
-  },
-  {
-   "title": "Nina Ricci Eau Toilette Women 80ml",
-   "price": 3914.0,
-   "regular_price": 4869.0,
-   "deal_url": "https://www.amazon.in/dp/B0B1MTS9RX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31iamILPlrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0B1MTS9RXA15APWRK6P7LBV",
-   "discount_pct": 20,
-   "is_lowest": true,
-   "worth_score": 75.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798891281812
   }
  ]
 }
