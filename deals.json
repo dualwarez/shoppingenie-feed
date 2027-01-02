@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T02:16:27.866045Z",
+ "fetched_at": "2027-01-02T02:18:26.368738Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Pigeon Trimmer Men Cordless Rechargeable",
+   "price": 1006.0,
+   "regular_price": 1548.0,
+   "deal_url": "https://www.amazon.in/dp/B0DHD4V5G3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/413cBf9yibL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DHD4V5G3A2GTG1HPYW8M2P",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 76.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798854066443
+  },
   {
    "title": "Dylect Briza Flow Foldable Fan 2000mAh",
    "price": 420.0,
@@ -286,21 +301,6 @@
    "worth_score": 86.4,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798818626739
-  },
-  {
-   "title": "The Indian Garage Co Men's Trousers",
-   "price": 465.0,
-   "regular_price": 857.0,
-   "deal_url": "https://www.amazon.in/dp/B0DPQZR3F5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31oe57Wtu6L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DPQZR3F5A1WYWER0W24N8S",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 85.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798817229675
   }
  ]
 }
