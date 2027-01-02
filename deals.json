@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T02:06:26.361549Z",
+ "fetched_at": "2027-01-02T02:08:26.489760Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,81 +301,6 @@
    "worth_score": 86.4,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798818626739
-  },
-  {
-   "title": "The Indian Garage Co Men's Trousers",
-   "price": 465.0,
-   "regular_price": 857.0,
-   "deal_url": "https://www.amazon.in/dp/B0DPQZR3F5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31oe57Wtu6L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DPQZR3F5A1WYWER0W24N8S",
-   "discount_pct": 46,
-   "is_lowest": true,
-   "worth_score": 85.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798817229675
-  },
-  {
-   "title": "L'Oréal Paris Shampoo Refill 500ml",
-   "price": 275.0,
-   "regular_price": 359.0,
-   "deal_url": "https://www.amazon.in/dp/B0FV8LB7JS?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41+ejLQ4qbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FV8LB7JSA15APWRK6P7LBV",
-   "discount_pct": 23,
-   "is_lowest": true,
-   "worth_score": 76.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798816231711
-  },
-  {
-   "title": "Amazon Brand Myx Women's Dhoti Pants",
-   "price": 259.0,
-   "regular_price": 439.0,
-   "deal_url": "https://www.amazon.in/dp/B0C7ZF37S5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Sry8BvMNL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C7ZF37S5A1WYWER0W24N8S",
-   "discount_pct": 41,
-   "is_lowest": false,
-   "worth_score": 80.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798815758819
-  },
-  {
-   "title": "Spacewood Single Size Engineered Wood Bed",
-   "price": 7357.0,
-   "regular_price": 10091.0,
-   "deal_url": "https://www.amazon.in/dp/B015INISOS?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51Mbndjlu1L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B015INISOSAXOGFIT0PZZ7G",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 76.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798814495805
-  },
-  {
-   "title": "Wiz Cleen Floor Refill 2-Pack 1L",
-   "price": 102.0,
-   "regular_price": 234.0,
-   "deal_url": "https://www.amazon.in/dp/B0DTPK531C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51my5z5NkhL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DTPK531CA15APWRK6P7LBV",
-   "discount_pct": 56,
-   "is_lowest": true,
-   "worth_score": 88.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798813833593
   }
  ]
 }
