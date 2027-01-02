@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-02T03:08:27.434394Z",
+ "fetched_at": "2027-01-02T03:10:52.323598Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Western Digital My Passport 2TB HDD",
+   "price": 8385.0,
+   "regular_price": 12899.0,
+   "deal_url": "https://www.amazon.in/dp/B07VTW2LQ5?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xGDL7X00L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07VTW2LQ5AJ6SIZC8YQDZX",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 82.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798858184024
+  },
+  {
+   "title": "Stewit Toothbrush Container Pack of 4",
+   "price": 79.0,
+   "regular_price": 119.0,
+   "deal_url": "https://www.amazon.in/dp/B0DWL8BR48?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41F8PguOLKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DWL8BR48AXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 78.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798857406056
+  },
+  {
+   "title": "Pigeon Trimmer Men Cordless Rechargeable",
+   "price": 1006.0,
+   "regular_price": 1548.0,
+   "deal_url": "https://www.amazon.in/dp/B0DHD4V5G3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/413cBf9yibL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DHD4V5G3A2GTG1HPYW8M2P",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 76.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798854066443
+  },
   {
    "title": "Dylect Briza Flow Foldable Fan 2000mAh",
    "price": 420.0,
@@ -183,21 +228,6 @@
    "timestamp": 1798823349167
   },
   {
-   "title": "Pigeon Trimmer Men Cordless Rechargeable",
-   "price": 1006.0,
-   "regular_price": 1548.0,
-   "deal_url": "https://www.amazon.in/dp/B0DHD4V5G3?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/413cBf9yibL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DHD4V5G3A2GTG1HPYW8M2P",
-   "discount_pct": 35,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798854066443
-  },
-  {
    "title": "HIGH Star Men's Jeans Regular Fit",
    "price": 299.0,
    "regular_price": 582.0,
@@ -271,36 +301,6 @@
    "worth_score": 84.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798819844042
-  },
-  {
-   "title": "Marks & Spencer Men's Slim Trousers",
-   "price": 899.0,
-   "regular_price": 2242.0,
-   "deal_url": "https://www.amazon.in/dp/B09RSQJDZ2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31DkBFHBDVL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09RSQJDZ2A1WYWER0W24N8S",
-   "discount_pct": 60,
-   "is_lowest": true,
-   "worth_score": 85.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798819183599
-  },
-  {
-   "title": "Rangriti Women Palazzo",
-   "price": 226.0,
-   "regular_price": 461.0,
-   "deal_url": "https://www.amazon.in/dp/B0F2FQ2FCM?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Gp83vn8sL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F2FQ2FCMA1WYWER0W24N8S",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 86.4,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798818626739
   }
  ]
 }
