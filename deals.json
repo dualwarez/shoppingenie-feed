@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T00:54:25.959656Z",
+ "fetched_at": "2027-01-02T00:56:25.801343Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 85.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798817229675
-  },
-  {
-   "title": "L'Oréal Paris Shampoo Refill 500ml",
-   "price": 275.0,
-   "regular_price": 359.0,
-   "deal_url": "https://www.amazon.in/dp/B0FV8LB7JS?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41+ejLQ4qbL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FV8LB7JSA15APWRK6P7LBV",
-   "discount_pct": 23,
-   "is_lowest": true,
-   "worth_score": 76.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798816231711
   }
  ]
 }
