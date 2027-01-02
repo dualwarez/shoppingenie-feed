@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T09:24:24.998605Z",
+ "fetched_at": "2027-01-02T09:26:25.007637Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "SOJANYA Men's Cotton Kurta Pyjama Set",
-   "price": 1028.0,
-   "regular_price": 1759.0,
-   "deal_url": "https://www.amazon.in/dp/B0C94VDMM6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41iMUiAUrBL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C94VDMM6A1WYWER0W24N8S",
-   "discount_pct": 42,
-   "is_lowest": false,
-   "worth_score": 80.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798881025420
-  },
-  {
-   "title": "Crompton Quartz Heater 800W",
-   "price": 849.0,
-   "regular_price": 2800.0,
-   "deal_url": "https://www.amazon.in/dp/B0HQ6TL4WQ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YN1nHzKFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HQ6TL4WQAXOGFIT0PZZ7G",
-   "discount_pct": 70,
-   "is_lowest": false,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798880829309
-  },
   {
    "title": "Mast & Harbour Men Sliders",
    "price": 342.0,
@@ -183,36 +153,6 @@
    "timestamp": 1798876477702
   },
   {
-   "title": "Pigeon Hair Dryer Women 1600W",
-   "price": 1029.0,
-   "regular_price": 1979.0,
-   "deal_url": "https://www.amazon.in/dp/B0DHD18STF?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Y9RZ09CtL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DHD18STFA2GTG1HPYW8M2P",
-   "discount_pct": 48,
-   "is_lowest": true,
-   "worth_score": 87.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798881496517
-  },
-  {
-   "title": "Tokyo Talkies Women Tops",
-   "price": 167.0,
-   "regular_price": 269.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4FPW4L6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41r+VcQOE2L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4FPW4L6A1WYWER0W24N8S",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 81.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798881199545
-  },
-  {
    "title": "ToyBharat Fire Bus Toy for Kids",
    "price": 204.0,
    "regular_price": 419.0,
@@ -301,6 +241,66 @@
    "worth_score": 86.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798874426067
+  },
+  {
+   "title": "BoroPlus Gel 100ml",
+   "price": 105.0,
+   "regular_price": 221.0,
+   "deal_url": "https://www.amazon.in/dp/B0DJLMKSJY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31hzRxSdgiL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DJLMKSJYA15APWRK6P7LBV",
+   "discount_pct": 52,
+   "is_lowest": true,
+   "worth_score": 87.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798874412642
+  },
+  {
+   "title": "Kobo Weight Lifting Gloves",
+   "price": 110.0,
+   "regular_price": 183.0,
+   "deal_url": "https://www.amazon.in/dp/B09Y8QZD21?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Qhq6GUA0L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09Y8QZD21AXOGFIT0PZZ7G",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 85.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798872850555
+  },
+  {
+   "title": "Larah Borosil Opalware Dinner Set 13pcs",
+   "price": 992.0,
+   "regular_price": 1739.0,
+   "deal_url": "https://www.amazon.in/dp/B0C7MJBWXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41AqRwbHcWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C7MJBWXYAXOGFIT0PZZ7G",
+   "discount_pct": 43,
+   "is_lowest": false,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798872541528
+  },
+  {
+   "title": "Lotus Herbals Sunscreen Face 50g",
+   "price": 36.0,
+   "regular_price": 141.0,
+   "deal_url": "https://www.myntra.com/533234",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/MAY/19/BlIMbwup_7805bae961f9479980bcb355acaf3d5d.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "533234",
+   "discount_pct": 74,
+   "is_lowest": true,
+   "worth_score": 93.6,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798871871804
   }
  ]
 }
