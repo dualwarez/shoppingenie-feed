@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T11:01:29.002914Z",
+ "fetched_at": "2027-01-02T11:02:24.919881Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lifelong Rubber Football Men Women Size-5",
+   "price": 286.0,
+   "regular_price": 380.0,
+   "deal_url": "https://www.amazon.in/dp/B0FN4GL6NW?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WIB2kC5sL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FN4GL6NWAXOGFIT0PZZ7G",
+   "discount_pct": 25,
+   "is_lowest": true,
+   "worth_score": 77.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798886884591
+  },
   {
    "title": "Boroplus Body Lotion 600ML",
    "price": 195.0,
@@ -286,21 +301,6 @@
    "worth_score": 80.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798879679894
-  },
-  {
-   "title": "F Gear Backpack 26L",
-   "price": 636.0,
-   "regular_price": 932.0,
-   "deal_url": "https://www.amazon.in/dp/B0GVNT5XVN?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41f2S3aZnJL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GVNT5XVNAXOGFIT0PZZ7G",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 80.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879209531
   }
  ]
 }
