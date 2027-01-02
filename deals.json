@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T15:40:51.988117Z",
+ "fetched_at": "2027-01-02T15:42:42.940290Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BENAVJI Prayer Mat 24x24 Pack of 2 24Inches",
+   "price": 145.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0H41DK4HQ?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51uGIAZ1AfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H41DK4HQA2AL6IVND0I91F",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 77.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798903639647
+  },
   {
    "title": "Lavie Sport Backpack 35L",
    "price": 999.0,
@@ -286,21 +301,6 @@
    "worth_score": 77.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798893769548
-  },
-  {
-   "title": "Puma Men's Bamboo Briefs",
-   "price": 247.0,
-   "regular_price": 466.0,
-   "deal_url": "https://www.amazon.in/dp/B0DTVYQC1M?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Hr2L4LZqL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DTVYQC1MA1WYWER0W24N8S",
-   "discount_pct": 47,
-   "is_lowest": true,
-   "worth_score": 86.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798893611013
   }
  ]
 }
