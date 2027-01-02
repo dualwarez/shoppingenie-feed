@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T02:52:29.657685Z",
+ "fetched_at": "2027-01-02T02:54:28.220398Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Stewit Toothbrush Container Pack of 4",
+   "price": 79.0,
+   "regular_price": 119.0,
+   "deal_url": "https://www.amazon.in/dp/B0DWL8BR48?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41F8PguOLKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DWL8BR48AXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 78.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798857406056
+  },
   {
    "title": "Pigeon Trimmer Men Cordless Rechargeable",
    "price": 1006.0,
@@ -286,21 +301,6 @@
    "worth_score": 85.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798819183599
-  },
-  {
-   "title": "Rangriti Women Palazzo",
-   "price": 226.0,
-   "regular_price": 461.0,
-   "deal_url": "https://www.amazon.in/dp/B0F2FQ2FCM?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Gp83vn8sL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F2FQ2FCMA1WYWER0W24N8S",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 86.4,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798818626739
   }
  ]
 }
