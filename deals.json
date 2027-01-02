@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T10:02:26.845245Z",
+ "fetched_at": "2027-01-02T10:04:25.158260Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Nivia Wrist Support 1 Pair",
+   "price": 111.0,
+   "regular_price": 189.0,
+   "deal_url": "https://www.amazon.in/dp/B016B7MU8K?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31T1iZCVvNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B016B7MU8KAXOGFIT0PZZ7G",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 78.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798883879148
+  },
   {
    "title": "OYO BABY Waterproof Baby Small 2-Pack",
    "price": 120.0,
@@ -286,21 +301,6 @@
    "worth_score": 82.7,
    "deal_status": "ACTIVE",
    "timestamp": 1798876477702
-  },
-  {
-   "title": "ToyBharat Fire Bus Toy for Kids",
-   "price": 204.0,
-   "regular_price": 419.0,
-   "deal_url": "https://www.amazon.in/dp/B0FXRTS6XP?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41-WRcrixdL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FXRTS6XPA2GTG1HPYW8M2P",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 87.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798876406150
   }
  ]
 }
