@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T12:56:25.610739Z",
+ "fetched_at": "2027-01-02T12:58:24.462278Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,51 +301,6 @@
    "worth_score": 87.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798881496517
-  },
-  {
-   "title": "Tokyo Talkies Women Tops",
-   "price": 167.0,
-   "regular_price": 269.0,
-   "deal_url": "https://www.amazon.in/dp/B0F4FPW4L6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41r+VcQOE2L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F4FPW4L6A1WYWER0W24N8S",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 81.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798881199545
-  },
-  {
-   "title": "SOJANYA Men's Cotton Kurta Pyjama Set",
-   "price": 1028.0,
-   "regular_price": 1759.0,
-   "deal_url": "https://www.amazon.in/dp/B0C94VDMM6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41iMUiAUrBL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C94VDMM6A1WYWER0W24N8S",
-   "discount_pct": 42,
-   "is_lowest": false,
-   "worth_score": 80.6,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798881025420
-  },
-  {
-   "title": "Crompton Quartz Heater 800W",
-   "price": 849.0,
-   "regular_price": 2800.0,
-   "deal_url": "https://www.amazon.in/dp/B0HQ6TL4WQ?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41YN1nHzKFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HQ6TL4WQAXOGFIT0PZZ7G",
-   "discount_pct": 70,
-   "is_lowest": false,
-   "worth_score": 82.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798880829309
   }
  ]
 }
