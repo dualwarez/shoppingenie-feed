@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T17:12:26.616917Z",
+ "fetched_at": "2027-01-02T17:14:26.015161Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Trendy Ethnic Sandals Men",
+   "price": 490.0,
+   "regular_price": 747.0,
+   "deal_url": "https://www.amazon.in/dp/B0FRNDY79V?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31zJSRzJHrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FRNDY79VA1WYWER0W24N8S",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 81.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798909900849
+  },
+  {
+   "title": "Sonata Men's Quartz Round Dial Watch",
+   "price": 1188.0,
+   "regular_price": 1697.0,
+   "deal_url": "https://www.myntra.com/36298035",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/SEPTEMBER/1/M2yJOVOk_b9069e439f4d4872890c03bde9977c6f.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "36298035",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 79.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798909589108
+  },
   {
    "title": "Women’s Geometric Woven Shawl",
    "price": 240.0,
@@ -181,36 +211,6 @@
    "worth_score": 79.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798901332122
-  },
-  {
-   "title": "Trendy Ethnic Sandals Men",
-   "price": 490.0,
-   "regular_price": 747.0,
-   "deal_url": "https://www.amazon.in/dp/B0FRNDY79V?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31zJSRzJHrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FRNDY79VA1WYWER0W24N8S",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 81.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798909900849
-  },
-  {
-   "title": "Sonata Men's Quartz Round Dial Watch",
-   "price": 1188.0,
-   "regular_price": 1697.0,
-   "deal_url": "https://www.myntra.com/36298035",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/SEPTEMBER/1/M2yJOVOk_b9069e439f4d4872890c03bde9977c6f.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "36298035",
-   "discount_pct": 30,
-   "is_lowest": true,
-   "worth_score": 79.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798909589108
   },
   {
    "title": "Zouk Weekender Duffle Bag",
