@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T07:56:40.072526Z",
+ "fetched_at": "2027-01-02T07:58:25.816157Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "BOROSIL Flora Opalware 11\", 6-Pack 11inch",
-   "price": 614.0,
-   "regular_price": 989.0,
-   "deal_url": "https://www.amazon.in/dp/B083Y3M3CF?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31+XjR+txyL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B083Y3M3CFAXOGFIT0PZZ7G",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 75.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798876004141
-  },
   {
    "title": "adidas Unisex Watch",
    "price": 3082.0,
@@ -316,6 +301,81 @@
    "worth_score": 84.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798865929559
+  },
+  {
+   "title": "FEDUS Reverse Gear Safety Horn Universal",
+   "price": 379.0,
+   "regular_price": 977.0,
+   "deal_url": "https://www.amazon.in/dp/B09ND2VSZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31jemtCAGIL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09ND2VSZ4A2AL6IVND0I91F",
+   "discount_pct": 61,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863340859
+  },
+  {
+   "title": "Sano Olive Oil 5L",
+   "price": 1499.0,
+   "regular_price": 2049.0,
+   "deal_url": "https://www.amazon.in/dp/B0CKBFKQ4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31NS9vfDUYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CKBFKQ4PA15APWRK6P7LBV",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863184501
+  },
+  {
+   "title": "Dhwani Kitchen Wiper with Duster Cloth",
+   "price": 73.0,
+   "regular_price": 125.0,
+   "deal_url": "https://www.amazon.in/dp/B09VZ9WLRY?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31xj8rUGbvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09VZ9WLRYAJ6SIZC8YQDZX",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798859840439
+  },
+  {
+   "title": "Western Digital My Passport 2TB HDD",
+   "price": 8385.0,
+   "regular_price": 12899.0,
+   "deal_url": "https://www.amazon.in/dp/B07VTW2LQ5?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xGDL7X00L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07VTW2LQ5AJ6SIZC8YQDZX",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 82.6,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798858184024
+  },
+  {
+   "title": "Stewit Toothbrush Container Pack of 4",
+   "price": 79.0,
+   "regular_price": 119.0,
+   "deal_url": "https://www.amazon.in/dp/B0DWL8BR48?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41F8PguOLKL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DWL8BR48AXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 78.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798857406056
   }
  ]
 }
