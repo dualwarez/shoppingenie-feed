@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T14:31:13.712444Z",
+ "fetched_at": "2027-01-02T14:32:24.142777Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -316,36 +316,6 @@
    "worth_score": 82.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798888758433
-  },
-  {
-   "title": "BlissClub Women Nylon Sports Bra",
-   "price": 1169.0,
-   "regular_price": 1599.0,
-   "deal_url": "https://www.amazon.in/dp/B0GMHDZHSL?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41KAN27kunL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GMHDZHSLA1WYWER0W24N8S",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 77.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798887720963
-  },
-  {
-   "title": "Lifelong Rubber Football Men Women Size-5",
-   "price": 286.0,
-   "regular_price": 380.0,
-   "deal_url": "https://www.amazon.in/dp/B0FN4GL6NW?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41WIB2kC5sL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FN4GL6NWAXOGFIT0PZZ7G",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 77.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798886884591
   }
  ]
 }
