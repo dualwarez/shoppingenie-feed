@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T08:44:44.290547Z",
+ "fetched_at": "2027-01-02T08:46:27.184596Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -209,7 +209,7 @@
    "discount_pct": 63,
    "is_lowest": true,
    "worth_score": 82.8,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798870802156
   },
   {
@@ -301,6 +301,96 @@
    "worth_score": 80.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798869557812
+  },
+  {
+   "title": "ToyBharat Space Ship Car Kids Toy",
+   "price": 158.0,
+   "regular_price": 373.0,
+   "deal_url": "https://www.amazon.in/dp/B0FXRWW877?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41EBnyRyk7L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FXRWW877A2GTG1HPYW8M2P",
+   "discount_pct": 58,
+   "is_lowest": false,
+   "worth_score": 88.8,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798867822064
+  },
+  {
+   "title": "Sennheiser Wireless Over-Ear Headphones",
+   "price": 11615.0,
+   "regular_price": 29990.0,
+   "deal_url": "https://www.amazon.in/dp/B07ZPQQCVX?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41KSvrBJGVS.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07ZPQQCVXAJ6SIZC8YQDZX",
+   "discount_pct": 61,
+   "is_lowest": true,
+   "worth_score": 83.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798866892079
+  },
+  {
+   "title": "ATTRO Shaker Bottle 500ml 1-Pack",
+   "price": 100.0,
+   "regular_price": 179.0,
+   "deal_url": "https://www.amazon.in/dp/B0FDGWXBCB?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31hpDirVOvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FDGWXBCBAXOGFIT0PZZ7G",
+   "discount_pct": 44,
+   "is_lowest": true,
+   "worth_score": 78.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798866269833
+  },
+  {
+   "title": "SG Meteor Unisex Lifestyle Shoes",
+   "price": 1295.0,
+   "regular_price": 2159.0,
+   "deal_url": "https://www.amazon.in/dp/B0G1M8F85N?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31Ra2tBOJuL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0G1M8F85NAXOGFIT0PZZ7G",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 84.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798865929559
+  },
+  {
+   "title": "FEDUS Reverse Gear Safety Horn Universal",
+   "price": 379.0,
+   "regular_price": 977.0,
+   "deal_url": "https://www.amazon.in/dp/B09ND2VSZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31jemtCAGIL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09ND2VSZ4A2AL6IVND0I91F",
+   "discount_pct": 61,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863340859
+  },
+  {
+   "title": "Sano Olive Oil 5L",
+   "price": 1499.0,
+   "regular_price": 2049.0,
+   "deal_url": "https://www.amazon.in/dp/B0CKBFKQ4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31NS9vfDUYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CKBFKQ4PA15APWRK6P7LBV",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863184501
   }
  ]
 }
