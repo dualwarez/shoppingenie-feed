@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T03:28:27.355980Z",
+ "fetched_at": "2027-01-02T03:31:12.994975Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -183,6 +183,21 @@
    "timestamp": 1798826315907
   },
   {
+   "title": "Dhwani Kitchen Wiper with Duster Cloth",
+   "price": 73.0,
+   "regular_price": 125.0,
+   "deal_url": "https://www.amazon.in/dp/B09VZ9WLRY?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31xj8rUGbvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09VZ9WLRYAJ6SIZC8YQDZX",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798859840439
+  },
+  {
    "title": "Signoraware Spice Shaker 140ml",
    "price": 72.0,
    "regular_price": 129.0,
@@ -286,21 +301,6 @@
    "worth_score": 81.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798820191254
-  },
-  {
-   "title": "Amazon Brand Symbol Women's Cotton T-Shirt",
-   "price": 279.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B083JMG5VT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31cPx4BkQiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B083JMG5VTA1WYWER0W24N8S",
-   "discount_pct": 53,
-   "is_lowest": false,
-   "worth_score": 84.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798819844042
   }
  ]
 }
