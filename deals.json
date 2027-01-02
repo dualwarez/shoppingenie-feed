@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T06:44:24.848508Z",
+ "fetched_at": "2027-01-02T06:46:26.073854Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lotus Herbals Sunscreen Face 50g",
+   "price": 36.0,
+   "regular_price": 141.0,
+   "deal_url": "https://www.myntra.com/533234",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/MAY/19/BlIMbwup_7805bae961f9479980bcb355acaf3d5d.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "533234",
+   "discount_pct": 74,
+   "is_lowest": true,
+   "worth_score": 93.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798871871804
+  },
+  {
+   "title": "Lotus Herbals Sunscreen SPF 50 30g",
+   "price": 32.0,
+   "regular_price": 168.0,
+   "deal_url": "https://www.myntra.com/11777684",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/NOVEMBER/26/QyngkfZo_d8f9d9243dd247c09f89436856e50a7a.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "11777684",
+   "discount_pct": 81,
+   "is_lowest": true,
+   "worth_score": 95.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798871869362
+  },
   {
    "title": "Kobo Sports Bra Women Medium Pack of 1",
    "price": 299.0,
