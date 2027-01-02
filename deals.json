@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T16:40:53.022581Z",
+ "fetched_at": "2027-01-02T16:42:27.522996Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 80.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798895403912
-  },
-  {
-   "title": "KHILORI Women's Rayon Short Kurti",
-   "price": 145.0,
-   "regular_price": 221.0,
-   "deal_url": "https://www.amazon.in/dp/B0H48WJ9ZZ?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41dwW5pnexL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0H48WJ9ZZA1WYWER0W24N8S",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 75.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798894974985
   }
  ]
 }
