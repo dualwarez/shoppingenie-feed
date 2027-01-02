@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T11:24:25.432011Z",
+ "fetched_at": "2027-01-02T11:26:43.207715Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Oleev Olive Oil 1L Bottle",
-   "price": 595.0,
-   "regular_price": 980.0,
-   "deal_url": "https://www.amazon.in/dp/B07JMJ787J?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/318KddHf4cL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07JMJ787JA15APWRK6P7LBV",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 82.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798888758433
-  },
   {
    "title": "BlissClub Women Nylon Sports Bra",
    "price": 1169.0,
