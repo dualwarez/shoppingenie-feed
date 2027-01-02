@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-02T16:58:25.770984Z",
+ "fetched_at": "2027-01-02T17:01:26.233644Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "playR Kids Pickleball Paddle 1 Pack",
+   "price": 2771.0,
+   "regular_price": 5348.0,
+   "deal_url": "https://www.amazon.in/dp/B0GN9QLYHG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31UGQ8H1wnL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GN9QLYHGAXOGFIT0PZZ7G",
+   "discount_pct": 48,
+   "is_lowest": true,
+   "worth_score": 88.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798908841749
+  },
+  {
+   "title": "Lifelong Table Fan Rechargeable 5W",
+   "price": 806.0,
+   "regular_price": 1199.0,
+   "deal_url": "https://www.amazon.in/dp/B0GT57R2GL?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41OtLPPPArL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GT57R2GLAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 75.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798908428807
+  },
+  {
+   "title": "Biotique Night Mask 50g",
+   "price": 145.0,
+   "regular_price": 247.0,
+   "deal_url": "https://www.amazon.in/dp/B08JR4TSZH?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41k5z2OMsfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B08JR4TSZHA15APWRK6P7LBV",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 84.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798907988246
+  },
   {
    "title": "SignoraWare Dinner Set 21pcs",
    "price": 757.0,
@@ -119,7 +164,7 @@
    "discount_pct": 29,
    "is_lowest": true,
    "worth_score": 78.3,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798901272876
   },
   {
