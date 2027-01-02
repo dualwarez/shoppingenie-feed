@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T00:42:25.076159Z",
+ "fetched_at": "2027-01-02T00:44:27.730886Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Dylect Briza Flow Foldable Fan 2000mAh",
-   "price": 420.0,
-   "regular_price": 846.0,
-   "deal_url": "https://www.amazon.in/dp/B0DB1TS5HW?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Aw-n6n30L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DB1TS5HWA2AL6IVND0I91F",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 79.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798849855083
-  },
   {
    "title": "French Connection Women Watch",
    "price": 1299.0,
@@ -301,6 +286,21 @@
    "worth_score": 85.2,
    "deal_status": "ACTIVE",
    "timestamp": 1798817229675
+  },
+  {
+   "title": "L'Oréal Paris Shampoo Refill 500ml",
+   "price": 275.0,
+   "regular_price": 359.0,
+   "deal_url": "https://www.amazon.in/dp/B0FV8LB7JS?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41+ejLQ4qbL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FV8LB7JSA15APWRK6P7LBV",
+   "discount_pct": 23,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798816231711
   }
  ]
 }
