@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T07:26:38.973026Z",
+ "fetched_at": "2027-01-02T07:28:33.975434Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "BoroPlus Moisturising Cream 100ml",
-   "price": 183.0,
-   "regular_price": 330.0,
-   "deal_url": "https://www.amazon.in/dp/B0DJLMQ1C6?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31qbob1cFrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DJLMQ1C6A15APWRK6P7LBV",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 86.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798874426067
-  },
-  {
-   "title": "BoroPlus Gel 100ml",
-   "price": 105.0,
-   "regular_price": 221.0,
-   "deal_url": "https://www.amazon.in/dp/B0DJLMKSJY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31hzRxSdgiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DJLMKSJYA15APWRK6P7LBV",
-   "discount_pct": 52,
-   "is_lowest": true,
-   "worth_score": 87.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798874412642
-  },
   {
    "title": "Kobo Weight Lifting Gloves",
    "price": 110.0,
