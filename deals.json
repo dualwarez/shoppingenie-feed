@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T13:52:24.701438Z",
+ "fetched_at": "2027-01-02T13:54:24.856476Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BESTOR Wireless RGB Gaming Mouse 700mAh",
+   "price": 2585.0,
+   "regular_price": 3232.0,
+   "deal_url": "https://www.amazon.in/dp/B0FMDR6CKQ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31sBQxVRNuL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FMDR6CKQAJ6SIZC8YQDZX",
+   "discount_pct": 20,
+   "is_lowest": true,
+   "worth_score": 75.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798897559967
+  },
   {
    "title": "Wipro LED Strip Light, 5m, Pack of 1",
    "price": 450.0,
@@ -29,7 +44,7 @@
    "discount_pct": 81,
    "is_lowest": true,
    "worth_score": 88.7,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798896442218
   },
   {
@@ -44,7 +59,7 @@
    "discount_pct": 78,
    "is_lowest": true,
    "worth_score": 88.7,
-   "deal_status": "ACTIVE",
+   "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798896436335
   },
   {
