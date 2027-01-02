@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T05:28:26.525511Z",
+ "fetched_at": "2027-01-02T05:31:12.987360Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Sennheiser Wireless Over-Ear Headphones",
-   "price": 11615.0,
-   "regular_price": 29990.0,
-   "deal_url": "https://www.amazon.in/dp/B07ZPQQCVX?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41KSvrBJGVS.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07ZPQQCVXAJ6SIZC8YQDZX",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 83.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798866892079
-  },
   {
    "title": "ATTRO Shaker Bottle 500ml 1-Pack",
    "price": 100.0,
