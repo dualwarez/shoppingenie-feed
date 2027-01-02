@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T06:16:25.941792Z",
+ "fetched_at": "2027-01-02T06:18:26.293644Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "True Elements Rolled Oats 1kg Pack",
+   "price": 167.0,
+   "regular_price": 239.0,
+   "deal_url": "https://www.amazon.in/dp/B01LN5RJD6?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41U+SBZBJDL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B01LN5RJD6ARENK22K2PQRH",
+   "discount_pct": 30,
+   "is_lowest": true,
+   "worth_score": 75.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798870385343
+  },
   {
    "title": "Cutting EDGE Airtight Container Set of 2 585ML",
    "price": 179.0,
@@ -361,6 +376,21 @@
    "worth_score": 85.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798825378813
+  },
+  {
+   "title": "PETBABAS Adjustable Pet Leash for Dogs",
+   "price": 177.0,
+   "regular_price": 245.0,
+   "deal_url": "https://www.amazon.in/dp/B0D8YC4ZSB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41j8A1c52aL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D8YC4ZSBA2AL6IVND0I91F",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 76.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798825016194
   }
  ]
 }
