@@ -1,7 +1,52 @@
 {
- "fetched_at": "2027-01-02T06:08:26.175980Z",
+ "fetched_at": "2027-01-02T06:10:50.338489Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Kobo Resistance Band 41Inch",
+   "price": 635.0,
+   "regular_price": 888.0,
+   "deal_url": "https://www.amazon.in/dp/B0833CLC8H?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Bj2EKLGNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0833CLC8HAXOGFIT0PZZ7G",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 84.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798869633078
+  },
+  {
+   "title": "Pspeaches Baby Boys Kurta Pyjama",
+   "price": 352.0,
+   "regular_price": 659.0,
+   "deal_url": "https://www.amazon.in/dp/B0GPQH97T7?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31+9cgn0wxL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GPQH97T7A1WYWER0W24N8S",
+   "discount_pct": 47,
+   "is_lowest": true,
+   "worth_score": 84.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798869608055
+  },
+  {
+   "title": "Cuppo Crystal Teakwood Tea Set Set of 6",
+   "price": 174.0,
+   "regular_price": 263.0,
+   "deal_url": "https://www.amazon.in/dp/B0FF2GJT86?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31kq2v4L62L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FF2GJT86AXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798869557812
+  },
   {
    "title": "ToyBharat Space Ship Car Kids Toy",
    "price": 158.0,
@@ -256,51 +301,6 @@
    "worth_score": 81.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798827248628
-  },
-  {
-   "title": "French Essence Deodorant 150ml 1 Pack",
-   "price": 102.0,
-   "regular_price": 170.0,
-   "deal_url": "https://www.amazon.in/dp/B0C55B7C4S?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wnq2bYolL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C55B7C4SA15APWRK6P7LBV",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 80.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798826590195
-  },
-  {
-   "title": "Nivia Pulse Junior Backpack 10L",
-   "price": 171.0,
-   "regular_price": 279.0,
-   "deal_url": "https://www.amazon.in/dp/B0FD7626F6?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31b--zDef5L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FD7626F6AXOGFIT0PZZ7G",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 83.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798826315907
-  },
-  {
-   "title": "Signoraware Spice Shaker 140ml",
-   "price": 72.0,
-   "regular_price": 129.0,
-   "deal_url": "https://www.amazon.in/dp/B0D15GKBP5?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41dh6CnDg+L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D15GKBP5AXOGFIT0PZZ7G",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 85.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798825378813
   }
  ]
 }
