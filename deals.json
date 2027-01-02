@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T13:38:24.494363Z",
+ "fetched_at": "2027-01-02T13:40:51.482910Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 78.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798883879148
-  },
-  {
-   "title": "OYO BABY Waterproof Baby Small 2-Pack",
-   "price": 120.0,
-   "regular_price": 218.0,
-   "deal_url": "https://www.amazon.in/dp/B0821KJ2LW?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41sEH2t1gfL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0821KJ2LWA15APWRK6P7LBV",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 83.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798883396022
-  },
-  {
-   "title": "Skechers Mumbai Indians Men Jersey",
-   "price": 440.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.amazon.in/dp/B0GR9VRL6W?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41IC9LnCFQL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GR9VRL6WA1WYWER0W24N8S",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 82.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798883370531
   }
  ]
 }
