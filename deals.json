@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T09:56:25.981901Z",
+ "fetched_at": "2027-01-02T09:58:46.013334Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "HAVELLS Room Heater 1800W",
+   "price": 1199.0,
+   "regular_price": 1884.0,
+   "deal_url": "https://www.amazon.in/dp/B0FMXCD9WG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41CuCu1CjNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FMXCD9WGAXOGFIT0PZZ7G",
+   "discount_pct": 36,
+   "is_lowest": true,
+   "worth_score": 77.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798882870435
+  },
+  {
+   "title": "Scotch-Brite Cotton Mop with Handle",
+   "price": 305.0,
+   "regular_price": 485.0,
+   "deal_url": "https://www.amazon.in/dp/B07WTWDHPN?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31u32Qu6kqL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07WTWDHPNAJ6SIZC8YQDZX",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 82.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798882436099
+  },
   {
    "title": "Pigeon Hair Dryer Women 1600W",
    "price": 1029.0,
@@ -183,36 +213,6 @@
    "timestamp": 1798879147601
   },
   {
-   "title": "HAVELLS Room Heater 1800W",
-   "price": 1199.0,
-   "regular_price": 1884.0,
-   "deal_url": "https://www.amazon.in/dp/B0FMXCD9WG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41CuCu1CjNL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FMXCD9WGAXOGFIT0PZZ7G",
-   "discount_pct": 36,
-   "is_lowest": true,
-   "worth_score": 77.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798882870435
-  },
-  {
-   "title": "Scotch-Brite Cotton Mop with Handle",
-   "price": 305.0,
-   "regular_price": 485.0,
-   "deal_url": "https://www.amazon.in/dp/B07WTWDHPN?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31u32Qu6kqL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B07WTWDHPNAJ6SIZC8YQDZX",
-   "discount_pct": 37,
-   "is_lowest": true,
-   "worth_score": 82.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798882436099
-  },
-  {
    "title": "Pepe Jeans Men's Cotton Vest 4-Pack",
    "price": 449.0,
    "regular_price": 739.0,
@@ -301,6 +301,21 @@
    "worth_score": 90.0,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798875350973
+  },
+  {
+   "title": "Mijia Air Purifier Filter",
+   "price": 2343.0,
+   "regular_price": 3533.0,
+   "deal_url": "https://www.amazon.in/dp/B0HCYWYNPY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41RH4zdAOgL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HCYWYNPYAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 78.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798874810154
   }
  ]
 }
