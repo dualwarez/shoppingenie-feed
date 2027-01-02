@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T12:14:25.306905Z",
+ "fetched_at": "2027-01-02T12:16:26.218492Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Amazon Brand Symbol Women's Full Bra",
-   "price": 359.0,
-   "regular_price": 629.0,
-   "deal_url": "https://www.amazon.in/dp/B09WDQ8RZ1?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/417NlADHzZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09WDQ8RZ1A1WYWER0W24N8S",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 79.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798891334204
-  },
-  {
-   "title": "Nina Ricci Eau Toilette Women 80ml",
-   "price": 3914.0,
-   "regular_price": 4869.0,
-   "deal_url": "https://www.amazon.in/dp/B0B1MTS9RX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31iamILPlrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0B1MTS9RXA15APWRK6P7LBV",
-   "discount_pct": 20,
-   "is_lowest": true,
-   "worth_score": 75.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798891281812
-  },
   {
    "title": "True Elements Rolled Oats 2kg Pack",
    "price": 321.0,
@@ -301,6 +271,51 @@
    "worth_score": 77.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798880487464
+  },
+  {
+   "title": "Pilgrim Mini Liquid Lipstick 4-Pack 4ml",
+   "price": 245.0,
+   "regular_price": 484.0,
+   "deal_url": "https://www.amazon.in/dp/B0DPMVP7B1?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31PbIojR5fL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DPMVP7B1A15APWRK6P7LBV",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 75.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798880076481
+  },
+  {
+   "title": "Maped Desk Accessories Set, 2pc",
+   "price": 106.0,
+   "regular_price": 172.0,
+   "deal_url": "https://www.amazon.in/dp/B0DDQ8TNH8?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41azekU8oaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DDQ8TNH8A1WYWER0W24N8S",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 83.1,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798879900351
+  },
+  {
+   "title": "MILTON Stainless Steel Water Bottle 780ml",
+   "price": 250.0,
+   "regular_price": 379.0,
+   "deal_url": "https://www.amazon.in/dp/B0D8JG7JHC?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41sl-iKWngL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0D8JG7JHCAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 80.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798879889534
   }
  ]
 }
