@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T13:14:24.622935Z",
+ "fetched_at": "2027-01-02T13:16:39.155714Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -14,7 +14,7 @@
    "discount_pct": 75,
    "is_lowest": true,
    "worth_score": 87.5,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798892825104
   },
   {
@@ -229,16 +229,16 @@
   },
   {
    "title": "HAVELLS Room Heater 1800W",
-   "price": 1019.0,
+   "price": 1199.0,
    "regular_price": 1884.0,
    "deal_url": "https://www.amazon.in/dp/B0FMXCD9WG?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41CuCu1CjNL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0FMXCD9WGAXOGFIT0PZZ7G",
-   "discount_pct": 46,
+   "discount_pct": 36,
    "is_lowest": true,
-   "worth_score": 83.1,
+   "worth_score": 77.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798882870435
   },
@@ -316,6 +316,51 @@
    "worth_score": 82.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798880829309
+  },
+  {
+   "title": "Mast & Harbour Men Sliders",
+   "price": 342.0,
+   "regular_price": 468.0,
+   "deal_url": "https://www.myntra.com/28464796",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/28464796/2024/3/23/da0c1c2c-bed7-4242-b4b1-c67b59e0ac2e1711194640937MastHarbourtexturedsliderswhiteblack1.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "28464796",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 77.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798880487464
+  },
+  {
+   "title": "Pilgrim Mini Liquid Lipstick 4-Pack 4ml",
+   "price": 245.0,
+   "regular_price": 484.0,
+   "deal_url": "https://www.amazon.in/dp/B0DPMVP7B1?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31PbIojR5fL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DPMVP7B1A15APWRK6P7LBV",
+   "discount_pct": 49,
+   "is_lowest": true,
+   "worth_score": 75.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798880076481
+  },
+  {
+   "title": "Maped Desk Accessories Set, 2pc",
+   "price": 106.0,
+   "regular_price": 172.0,
+   "deal_url": "https://www.amazon.in/dp/B0DDQ8TNH8?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41azekU8oaL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DDQ8TNH8A1WYWER0W24N8S",
+   "discount_pct": 38,
+   "is_lowest": true,
+   "worth_score": 83.1,
+   "deal_status": "DEAL_OVER",
+   "timestamp": 1798879900351
   }
  ]
 }
