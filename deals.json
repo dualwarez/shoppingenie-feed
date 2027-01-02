@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T04:34:26.514485Z",
+ "fetched_at": "2027-01-02T04:36:26.972918Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "FEDUS Reverse Gear Safety Horn Universal",
+   "price": 379.0,
+   "regular_price": 977.0,
+   "deal_url": "https://www.amazon.in/dp/B09ND2VSZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31jemtCAGIL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09ND2VSZ4A2AL6IVND0I91F",
+   "discount_pct": 61,
+   "is_lowest": true,
+   "worth_score": 85.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863340859
+  },
+  {
+   "title": "Sano Olive Oil 5L",
+   "price": 1499.0,
+   "regular_price": 2049.0,
+   "deal_url": "https://www.amazon.in/dp/B0CKBFKQ4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31NS9vfDUYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CKBFKQ4PA15APWRK6P7LBV",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 76.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798863184501
+  },
   {
    "title": "Dhwani Kitchen Wiper with Duster Cloth",
    "price": 73.0,
@@ -183,36 +213,6 @@
    "timestamp": 1798826590195
   },
   {
-   "title": "FEDUS Reverse Gear Safety Horn Universal",
-   "price": 379.0,
-   "regular_price": 977.0,
-   "deal_url": "https://www.amazon.in/dp/B09ND2VSZ4?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31jemtCAGIL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09ND2VSZ4A2AL6IVND0I91F",
-   "discount_pct": 61,
-   "is_lowest": true,
-   "worth_score": 85.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798863340859
-  },
-  {
-   "title": "Sano Olive Oil 5L",
-   "price": 1499.0,
-   "regular_price": 2049.0,
-   "deal_url": "https://www.amazon.in/dp/B0CKBFKQ4P?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31NS9vfDUYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CKBFKQ4PA15APWRK6P7LBV",
-   "discount_pct": 27,
-   "is_lowest": true,
-   "worth_score": 76.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798863184501
-  },
-  {
    "title": "Nivia Pulse Junior Backpack 10L",
    "price": 171.0,
    "regular_price": 279.0,
@@ -301,6 +301,36 @@
    "worth_score": 82.7,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798821623452
+  },
+  {
+   "title": "AQUA RED Talc Powder Set 2-Pack 100g",
+   "price": 29.0,
+   "regular_price": 62.0,
+   "deal_url": "https://www.myntra.com/41117439",
+   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2026/APRIL/3/ConbBWV9_90448132331347728a5234c0f54a7c2e.jpg",
+   "category": "General",
+   "store": "Myntra",
+   "source_id": "41117439",
+   "discount_pct": 53,
+   "is_lowest": true,
+   "worth_score": 84.7,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798820590938
+  },
+  {
+   "title": "Bombay Shaving Company Shaving Kit Men",
+   "price": 399.0,
+   "regular_price": 684.0,
+   "deal_url": "https://www.amazon.in/dp/B0DF7D545C?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xz8dz1Z6L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DF7D545CA15APWRK6P7LBV",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 81.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798820191254
   }
  ]
 }
