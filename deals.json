@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T16:46:27.202983Z",
+ "fetched_at": "2027-01-02T16:48:27.218496Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -244,16 +244,16 @@
   },
   {
    "title": "Wipro LED Strip Light, 5m, Pack of 1",
-   "price": 450.0,
+   "price": 471.0,
    "regular_price": 599.0,
    "deal_url": "https://www.amazon.in/dp/B09FF33TNX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/41BCYajmxeL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B09FF33TNXA2AL6IVND0I91F",
-   "discount_pct": 25,
+   "discount_pct": 21,
    "is_lowest": true,
-   "worth_score": 75.2,
+   "worth_score": 72.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798896917902
   },
