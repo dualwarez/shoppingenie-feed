@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T16:50:54.445423Z",
+ "fetched_at": "2027-01-02T16:52:26.414841Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lifelong Table Fan Rechargeable 5W",
+   "price": 806.0,
+   "regular_price": 1199.0,
+   "deal_url": "https://www.amazon.in/dp/B0GT57R2GL?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41OtLPPPArL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GT57R2GLAXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 75.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798908428807
+  },
   {
    "title": "Biotique Night Mask 50g",
    "price": 145.0,
