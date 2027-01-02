@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T06:54:29.740882Z",
+ "fetched_at": "2027-01-02T06:56:25.599126Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Kobo Weight Lifting Gloves",
+   "price": 110.0,
+   "regular_price": 183.0,
+   "deal_url": "https://www.amazon.in/dp/B09Y8QZD21?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Qhq6GUA0L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09Y8QZD21AXOGFIT0PZZ7G",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 85.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798872850555
+  },
+  {
+   "title": "Larah Borosil Opalware Dinner Set 13pcs",
+   "price": 992.0,
+   "regular_price": 1739.0,
+   "deal_url": "https://www.amazon.in/dp/B0C7MJBWXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41AqRwbHcWL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0C7MJBWXYAXOGFIT0PZZ7G",
+   "discount_pct": 43,
+   "is_lowest": false,
+   "worth_score": 80.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798872541528
+  },
   {
    "title": "Lotus Herbals Sunscreen Face 50g",
    "price": 36.0,
