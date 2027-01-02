@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T12:12:25.496737Z",
+ "fetched_at": "2027-01-02T12:14:25.306905Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,36 +301,6 @@
    "worth_score": 77.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798880487464
-  },
-  {
-   "title": "Pilgrim Mini Liquid Lipstick 4-Pack 4ml",
-   "price": 245.0,
-   "regular_price": 484.0,
-   "deal_url": "https://www.amazon.in/dp/B0DPMVP7B1?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31PbIojR5fL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DPMVP7B1A15APWRK6P7LBV",
-   "discount_pct": 49,
-   "is_lowest": true,
-   "worth_score": 75.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798880076481
-  },
-  {
-   "title": "Maped Desk Accessories Set, 2pc",
-   "price": 106.0,
-   "regular_price": 172.0,
-   "deal_url": "https://www.amazon.in/dp/B0DDQ8TNH8?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41azekU8oaL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DDQ8TNH8A1WYWER0W24N8S",
-   "discount_pct": 38,
-   "is_lowest": true,
-   "worth_score": 83.1,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798879900351
   }
  ]
 }
