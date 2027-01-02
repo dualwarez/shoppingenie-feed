@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-02T14:06:24.708995Z",
+ "fetched_at": "2027-01-02T14:08:26.716982Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Orient Electric Room Heater 2000W",
-   "price": 999.0,
-   "regular_price": 1499.0,
-   "deal_url": "https://www.amazon.in/dp/B083973WX4?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41024ttcJAL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B083973WX4AXOGFIT0PZZ7G",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 78.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798898412041
-  },
-  {
-   "title": "CIMONI Unisex Graphic Backpack",
-   "price": 399.0,
-   "regular_price": 699.0,
-   "deal_url": "https://www.myntra.com/32418236",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/JANUARY/21/zJbAk0a6_62c4d46bb808416ca9f8eacbcc97ba5f.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "32418236",
-   "discount_pct": 43,
-   "is_lowest": true,
-   "worth_score": 83.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798897987071
-  },
-  {
-   "title": "CIMONI Unisex Leather Backpack",
-   "price": 299.0,
-   "regular_price": 499.0,
-   "deal_url": "https://www.myntra.com/32418243",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/JANUARY/21/ymzW3vzQ_62addbc8a8054e81b65d1aba3d3809a5.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "32418243",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 84.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798897985575
-  },
   {
    "title": "BESTOR Wireless RGB Gaming Mouse 700mAh",
    "price": 2585.0,
@@ -316,6 +271,51 @@
    "worth_score": 77.0,
    "deal_status": "ACTIVE",
    "timestamp": 1798886884591
+  },
+  {
+   "title": "Boroplus Body Lotion 600ML",
+   "price": 195.0,
+   "regular_price": 426.0,
+   "deal_url": "https://www.amazon.in/dp/B0DL647X66?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41DPn2cKbRL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DL647X66A15APWRK6P7LBV",
+   "discount_pct": 54,
+   "is_lowest": true,
+   "worth_score": 86.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798885171150
+  },
+  {
+   "title": "Kalprishi Meat Masala Powder 100g",
+   "price": 46.0,
+   "regular_price": 69.0,
+   "deal_url": "https://www.amazon.in/dp/B0F5GVSS3F?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51jH5-mqGBL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F5GVSS3FARENK22K2PQRH",
+   "discount_pct": 33,
+   "is_lowest": false,
+   "worth_score": 79.7,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798885117837
+  },
+  {
+   "title": "Ugaoo Fiddle Leaf Fig Plant Medium",
+   "price": 359.0,
+   "regular_price": 599.0,
+   "deal_url": "https://www.amazon.in/dp/B0B74R3V6Y?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WPujMQUYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0B74R3V6YA2AL6IVND0I91F",
+   "discount_pct": 40,
+   "is_lowest": true,
+   "worth_score": 82.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798884323730
   }
  ]
 }
