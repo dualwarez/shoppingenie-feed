@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T10:38:26.445052Z",
+ "fetched_at": "2027-01-02T10:40:52.680500Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Boroplus Body Lotion 600ML",
-   "price": 195.0,
-   "regular_price": 426.0,
-   "deal_url": "https://www.amazon.in/dp/B0DL647X66?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41DPn2cKbRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DL647X66A15APWRK6P7LBV",
-   "discount_pct": 54,
-   "is_lowest": true,
-   "worth_score": 86.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798885171150
-  },
-  {
-   "title": "Kalprishi Meat Masala Powder 100g",
-   "price": 46.0,
-   "regular_price": 69.0,
-   "deal_url": "https://www.amazon.in/dp/B0F5GVSS3F?smid=ARENK22K2PQRH&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/51jH5-mqGBL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F5GVSS3FARENK22K2PQRH",
-   "discount_pct": 33,
-   "is_lowest": false,
-   "worth_score": 79.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798885117837
-  },
   {
    "title": "Ugaoo Fiddle Leaf Fig Plant Medium",
    "price": 359.0,
@@ -301,6 +271,36 @@
    "worth_score": 80.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798879209531
+  },
+  {
+   "title": "Pepe Jeans Men Boxer Shorts",
+   "price": 341.0,
+   "regular_price": 467.0,
+   "deal_url": "https://www.amazon.in/dp/B0GVSZ36WB?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31U6ENBn+bL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GVSZ36WBA1WYWER0W24N8S",
+   "discount_pct": 27,
+   "is_lowest": false,
+   "worth_score": 75.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798879147601
+  },
+  {
+   "title": "Pepe Jeans Men's Cotton Vest 4-Pack",
+   "price": 449.0,
+   "regular_price": 739.0,
+   "deal_url": "https://www.amazon.in/dp/B0CKQVWPC4?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/4181ZI+rGjL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CKQVWPC4A1WYWER0W24N8S",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 80.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798878544123
   }
  ]
 }
