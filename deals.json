@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T15:34:36.064874Z",
+ "fetched_at": "2027-01-02T15:36:24.451548Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BENAVJI Prayer Mat 24x24 Pack of 2 24Inches",
+   "price": 145.0,
+   "regular_price": 199.0,
+   "deal_url": "https://www.amazon.in/dp/B0H41DK4HQ?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51uGIAZ1AfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0H41DK4HQA2AL6IVND0I91F",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 77.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798903639647
+  },
+  {
+   "title": "Lavie Sport Backpack 35L",
+   "price": 999.0,
+   "regular_price": 1399.0,
+   "deal_url": "https://www.amazon.in/dp/B0DXVTVZ76?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31HaWIKwNYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DXVTVZ76AXOGFIT0PZZ7G",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 77.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798902746265
+  },
   {
    "title": "XYXX Men Boxer",
    "price": 199.0,
@@ -286,21 +316,6 @@
    "worth_score": 86.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798893611013
-  },
-  {
-   "title": "Panasonic 20W LED Bulkhead Light Outdoor",
-   "price": 1200.0,
-   "regular_price": 4789.0,
-   "deal_url": "https://www.amazon.in/dp/B0F3XGWKHK?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41QPGUQgKxL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F3XGWKHKA2AL6IVND0I91F",
-   "discount_pct": 75,
-   "is_lowest": true,
-   "worth_score": 87.5,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798892825104
   }
  ]
 }
