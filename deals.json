@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T07:14:25.066598Z",
+ "fetched_at": "2027-01-02T07:16:25.029004Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Kobo Weight Lifting Gloves",
-   "price": 110.0,
-   "regular_price": 183.0,
-   "deal_url": "https://www.amazon.in/dp/B09Y8QZD21?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41Qhq6GUA0L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09Y8QZD21AXOGFIT0PZZ7G",
-   "discount_pct": 40,
-   "is_lowest": true,
-   "worth_score": 85.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798872850555
-  },
-  {
-   "title": "Larah Borosil Opalware Dinner Set 13pcs",
-   "price": 992.0,
-   "regular_price": 1739.0,
-   "deal_url": "https://www.amazon.in/dp/B0C7MJBWXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41AqRwbHcWL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C7MJBWXYAXOGFIT0PZZ7G",
-   "discount_pct": 43,
-   "is_lowest": false,
-   "worth_score": 80.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798872541528
-  },
   {
    "title": "Lotus Herbals Sunscreen Face 50g",
    "price": 36.0,
@@ -331,36 +301,6 @@
    "worth_score": 79.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798849855083
-  },
-  {
-   "title": "French Connection Women Watch",
-   "price": 1299.0,
-   "regular_price": 1946.0,
-   "deal_url": "https://www.amazon.in/dp/B0FWCTLTC9?smid=A1JFLV2BUSJ5AK&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31asrwa+cZL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FWCTLTC9A1JFLV2BUSJ5AK",
-   "discount_pct": 33,
-   "is_lowest": true,
-   "worth_score": 82.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798835220362
-  },
-  {
-   "title": "Sparkmate PU Sponge Pad Set of 2",
-   "price": 20.0,
-   "regular_price": 28.0,
-   "deal_url": "https://www.amazon.in/dp/B0C77HKTSC?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/412kjQGg9CL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C77HKTSCAJ6SIZC8YQDZX",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 77.9,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798834140338
   }
  ]
 }
