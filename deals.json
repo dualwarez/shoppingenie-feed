@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T05:50:52.586882Z",
+ "fetched_at": "2027-01-02T05:52:26.518622Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "ToyBharat Space Ship Car Kids Toy",
+   "price": 158.0,
+   "regular_price": 373.0,
+   "deal_url": "https://www.amazon.in/dp/B0FXRWW877?smid=A2GTG1HPYW8M2P&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41EBnyRyk7L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FXRWW877A2GTG1HPYW8M2P",
+   "discount_pct": 58,
+   "is_lowest": false,
+   "worth_score": 88.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798867822064
+  },
   {
    "title": "Sennheiser Wireless Over-Ear Headphones",
    "price": 11615.0,
@@ -286,21 +301,6 @@
    "worth_score": 85.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798825378813
-  },
-  {
-   "title": "PETBABAS Adjustable Pet Leash for Dogs",
-   "price": 177.0,
-   "regular_price": 245.0,
-   "deal_url": "https://www.amazon.in/dp/B0D8YC4ZSB?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41j8A1c52aL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D8YC4ZSBA2AL6IVND0I91F",
-   "discount_pct": 28,
-   "is_lowest": true,
-   "worth_score": 76.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798825016194
   }
  ]
 }
