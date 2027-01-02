@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T15:01:28.568208Z",
+ "fetched_at": "2027-01-02T15:02:27.294167Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Zouk Weekender Duffle Bag",
-   "price": 1341.0,
-   "regular_price": 1899.0,
-   "deal_url": "https://www.amazon.in/dp/B0DZ855WW2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41auE7UVpuL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DZ855WW2AXOGFIT0PZZ7G",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 78.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798901272876
-  },
-  {
-   "title": "Women Chevron Woven Shawl",
-   "price": 240.0,
-   "regular_price": 799.0,
-   "deal_url": "https://www.ajio.com/matchitt-women-chevron-woven-shawl/p/443905005_pink",
-   "image_url": "https://assets.ajio.com/medias/sys_master/root1/20260812/OnNy/6a7c15545d467f347ac2b774/-78Wx98H-443905005-pink-MODEL.jpg",
-   "category": "General",
-   "store": "ajio",
-   "source_id": "443905005_pink",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 81.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798900752081
-  },
   {
    "title": "Tata Classic Instant Coffee 200g Pouch",
    "price": 260.0,
@@ -211,6 +181,21 @@
    "worth_score": 82.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798894909662
+  },
+  {
+   "title": "Women Chevron Woven Shawl",
+   "price": 240.0,
+   "regular_price": 799.0,
+   "deal_url": "https://www.ajio.com/matchitt-women-chevron-woven-shawl/p/443905005_pink",
+   "image_url": "https://assets.ajio.com/medias/sys_master/root1/20260812/OnNy/6a7c15545d467f347ac2b774/-78Wx98H-443905005-pink-MODEL.jpg",
+   "category": "General",
+   "store": "ajio",
+   "source_id": "443905005_pink",
+   "discount_pct": 70,
+   "is_lowest": true,
+   "worth_score": 81.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798900752081
   },
   {
    "title": "Amazon Brand Myx Women's Palazzo Plus",
