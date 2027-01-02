@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T09:52:26.121552Z",
+ "fetched_at": "2027-01-02T09:54:24.676800Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Reebok Unisex Classic Shoes",
+   "price": 1200.0,
+   "regular_price": 1600.0,
+   "deal_url": "https://www.amazon.in/dp/B0F2FRSMGT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31AaRq+gNqL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0F2FRSMGTA1WYWER0W24N8S",
+   "discount_pct": 25,
+   "is_lowest": true,
+   "worth_score": 76.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798882945228
+  },
   {
    "title": "HAVELLS Room Heater 1800W",
    "price": 1199.0,
@@ -181,21 +196,6 @@
    "worth_score": 80.4,
    "deal_status": "ACTIVE",
    "timestamp": 1798879679894
-  },
-  {
-   "title": "Reebok Unisex Classic Shoes",
-   "price": 1200.0,
-   "regular_price": 1600.0,
-   "deal_url": "https://www.amazon.in/dp/B0F2FRSMGT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31AaRq+gNqL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F2FRSMGTA1WYWER0W24N8S",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 76.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798882945228
   },
   {
    "title": "F Gear Backpack 26L",
