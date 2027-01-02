@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T11:12:25.114517Z",
+ "fetched_at": "2027-01-02T11:14:25.601486Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,21 +301,6 @@
    "worth_score": 80.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798879875681
-  },
-  {
-   "title": "Essence gel nail polish, 8ml",
-   "price": 100.0,
-   "regular_price": 180.0,
-   "deal_url": "https://www.amazon.in/dp/B09R7ZB9F7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wQ3TnDYjL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09R7ZB9F7A15APWRK6P7LBV",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879679894
   }
  ]
 }
