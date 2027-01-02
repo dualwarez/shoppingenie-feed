@@ -1,37 +1,7 @@
 {
- "fetched_at": "2027-01-02T14:08:26.716982Z",
+ "fetched_at": "2027-01-02T14:10:52.172200Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "BESTOR Wireless RGB Gaming Mouse 700mAh",
-   "price": 2585.0,
-   "regular_price": 3232.0,
-   "deal_url": "https://www.amazon.in/dp/B0FMDR6CKQ?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31sBQxVRNuL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0FMDR6CKQAJ6SIZC8YQDZX",
-   "discount_pct": 20,
-   "is_lowest": true,
-   "worth_score": 75.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798897559967
-  },
-  {
-   "title": "Wipro LED Strip Light, 5m, Pack of 1",
-   "price": 450.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B09FF33TNX?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41BCYajmxeL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09FF33TNXA2AL6IVND0I91F",
-   "discount_pct": 25,
-   "is_lowest": true,
-   "worth_score": 75.2,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798896917902
-  },
   {
    "title": "Fashion Ground Women Sandals",
    "price": 63.0,
@@ -44,7 +14,7 @@
    "discount_pct": 81,
    "is_lowest": true,
    "worth_score": 88.7,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798896442218
   },
   {
@@ -59,7 +29,7 @@
    "discount_pct": 78,
    "is_lowest": true,
    "worth_score": 88.7,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798896436335
   },
   {
@@ -316,6 +286,51 @@
    "worth_score": 82.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798884323730
+  },
+  {
+   "title": "Nivia Wrist Support 1 Pair",
+   "price": 111.0,
+   "regular_price": 189.0,
+   "deal_url": "https://www.amazon.in/dp/B016B7MU8K?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31T1iZCVvNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B016B7MU8KAXOGFIT0PZZ7G",
+   "discount_pct": 41,
+   "is_lowest": true,
+   "worth_score": 78.4,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798883879148
+  },
+  {
+   "title": "OYO BABY Waterproof Baby Small 2-Pack",
+   "price": 120.0,
+   "regular_price": 218.0,
+   "deal_url": "https://www.amazon.in/dp/B0821KJ2LW?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41sEH2t1gfL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0821KJ2LWA15APWRK6P7LBV",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 83.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798883396022
+  },
+  {
+   "title": "Skechers Mumbai Indians Men Jersey",
+   "price": 440.0,
+   "regular_price": 699.0,
+   "deal_url": "https://www.amazon.in/dp/B0GR9VRL6W?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41IC9LnCFQL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GR9VRL6WA1WYWER0W24N8S",
+   "discount_pct": 37,
+   "is_lowest": true,
+   "worth_score": 82.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798883370531
   }
  ]
 }
