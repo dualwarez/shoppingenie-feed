@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T08:32:28.822761Z",
+ "fetched_at": "2027-01-02T08:34:26.519359Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Pepe Jeans Men's Cotton Vest 4-Pack",
+   "price": 449.0,
+   "regular_price": 739.0,
+   "deal_url": "https://www.amazon.in/dp/B0CKQVWPC4?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/4181ZI+rGjL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0CKQVWPC4A1WYWER0W24N8S",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 80.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798878544123
+  },
   {
    "title": "Puma Men Cotton Briefs",
    "price": 480.0,
