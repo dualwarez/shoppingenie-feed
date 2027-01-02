@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T04:01:25.941168Z",
+ "fetched_at": "2027-01-02T04:02:27.573595Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,51 +301,6 @@
    "worth_score": 81.5,
    "deal_status": "ACTIVE",
    "timestamp": 1798820191254
-  },
-  {
-   "title": "Amazon Brand Symbol Women's Cotton T-Shirt",
-   "price": 279.0,
-   "regular_price": 599.0,
-   "deal_url": "https://www.amazon.in/dp/B083JMG5VT?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31cPx4BkQiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B083JMG5VTA1WYWER0W24N8S",
-   "discount_pct": 53,
-   "is_lowest": false,
-   "worth_score": 84.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798819844042
-  },
-  {
-   "title": "Marks & Spencer Men's Slim Trousers",
-   "price": 899.0,
-   "regular_price": 2242.0,
-   "deal_url": "https://www.amazon.in/dp/B09RSQJDZ2?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31DkBFHBDVL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09RSQJDZ2A1WYWER0W24N8S",
-   "discount_pct": 60,
-   "is_lowest": true,
-   "worth_score": 85.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798819183599
-  },
-  {
-   "title": "Rangriti Women Palazzo",
-   "price": 226.0,
-   "regular_price": 461.0,
-   "deal_url": "https://www.amazon.in/dp/B0F2FQ2FCM?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Gp83vn8sL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0F2FQ2FCMA1WYWER0W24N8S",
-   "discount_pct": 51,
-   "is_lowest": true,
-   "worth_score": 86.4,
-   "deal_status": "DEAL_OVER",
-   "timestamp": 1798818626739
   }
  ]
 }
