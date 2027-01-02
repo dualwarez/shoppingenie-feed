@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T09:06:24.188270Z",
+ "fetched_at": "2027-01-02T09:08:26.212435Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Essence gel nail polish, 8ml",
-   "price": 100.0,
-   "regular_price": 180.0,
-   "deal_url": "https://www.amazon.in/dp/B09R7ZB9F7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wQ3TnDYjL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09R7ZB9F7A15APWRK6P7LBV",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879679894
-  },
   {
    "title": "F Gear Backpack 26L",
    "price": 636.0,
@@ -301,6 +286,21 @@
    "worth_score": 86.6,
    "deal_status": "ACTIVE",
    "timestamp": 1798869954790
+  },
+  {
+   "title": "Kobo Resistance Band 41Inch",
+   "price": 635.0,
+   "regular_price": 888.0,
+   "deal_url": "https://www.amazon.in/dp/B0833CLC8H?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41Bj2EKLGNL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0833CLC8HAXOGFIT0PZZ7G",
+   "discount_pct": 28,
+   "is_lowest": true,
+   "worth_score": 84.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798869633078
   }
  ]
 }
