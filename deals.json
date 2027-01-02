@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T09:20:57.536129Z",
+ "fetched_at": "2027-01-02T09:22:25.149483Z",
  "source": "shoppingenie.in",
  "deals": [
   {
@@ -301,51 +301,6 @@
    "worth_score": 85.9,
    "deal_status": "ACTIVE",
    "timestamp": 1798872850555
-  },
-  {
-   "title": "Larah Borosil Opalware Dinner Set 13pcs",
-   "price": 992.0,
-   "regular_price": 1739.0,
-   "deal_url": "https://www.amazon.in/dp/B0C7MJBWXY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41AqRwbHcWL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C7MJBWXYAXOGFIT0PZZ7G",
-   "discount_pct": 43,
-   "is_lowest": false,
-   "worth_score": 80.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798872541528
-  },
-  {
-   "title": "Lotus Herbals Sunscreen Face 50g",
-   "price": 36.0,
-   "regular_price": 141.0,
-   "deal_url": "https://www.myntra.com/533234",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/MAY/19/BlIMbwup_7805bae961f9479980bcb355acaf3d5d.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "533234",
-   "discount_pct": 74,
-   "is_lowest": true,
-   "worth_score": 93.6,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798871871804
-  },
-  {
-   "title": "Lotus Herbals Sunscreen SPF 50 30g",
-   "price": 32.0,
-   "regular_price": 168.0,
-   "deal_url": "https://www.myntra.com/11777684",
-   "image_url": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/2025/NOVEMBER/26/QyngkfZo_d8f9d9243dd247c09f89436856e50a7a.jpg",
-   "category": "General",
-   "store": "Myntra",
-   "source_id": "11777684",
-   "discount_pct": 81,
-   "is_lowest": true,
-   "worth_score": 95.7,
-   "deal_status": "OUT_OF_STOCK",
-   "timestamp": 1798871869362
   }
  ]
 }
