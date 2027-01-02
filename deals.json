@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T11:38:25.061457Z",
+ "fetched_at": "2027-01-02T11:40:52.479413Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BlissClub Women Nylon Sports Bra",
+   "price": 1169.0,
+   "regular_price": 1599.0,
+   "deal_url": "https://www.amazon.in/dp/B0GMHDZHSL?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41KAN27kunL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GMHDZHSLA1WYWER0W24N8S",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 77.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798887720963
+  },
+  {
+   "title": "Lifelong Rubber Football Men Women Size-5",
+   "price": 286.0,
+   "regular_price": 380.0,
+   "deal_url": "https://www.amazon.in/dp/B0FN4GL6NW?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41WIB2kC5sL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0FN4GL6NWAXOGFIT0PZZ7G",
+   "discount_pct": 25,
+   "is_lowest": true,
+   "worth_score": 77.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798886884591
+  },
   {
    "title": "Boroplus Body Lotion 600ML",
    "price": 195.0,
@@ -153,6 +183,21 @@
    "timestamp": 1798881496517
   },
   {
+   "title": "Oleev Olive Oil 1L Bottle",
+   "price": 595.0,
+   "regular_price": 980.0,
+   "deal_url": "https://www.amazon.in/dp/B07JMJ787J?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/318KddHf4cL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07JMJ787JA15APWRK6P7LBV",
+   "discount_pct": 39,
+   "is_lowest": true,
+   "worth_score": 82.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798888758433
+  },
+  {
    "title": "Tokyo Talkies Women Tops",
    "price": 167.0,
    "regular_price": 269.0,
@@ -179,7 +224,7 @@
    "discount_pct": 42,
    "is_lowest": false,
    "worth_score": 80.6,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798881025420
   },
   {
@@ -214,16 +259,16 @@
   },
   {
    "title": "Pilgrim Mini Liquid Lipstick 4-Pack 4ml",
-   "price": 223.0,
+   "price": 245.0,
    "regular_price": 484.0,
    "deal_url": "https://www.amazon.in/dp/B0DPMVP7B1?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
    "image_url": "https://m.media-amazon.com/images/I/31PbIojR5fL.jpg",
    "category": "General",
    "store": "Amazon",
    "source_id": "B0DPMVP7B1A15APWRK6P7LBV",
-   "discount_pct": 54,
+   "discount_pct": 49,
    "is_lowest": true,
-   "worth_score": 83.2,
+   "worth_score": 75.1,
    "deal_status": "ACTIVE",
    "timestamp": 1798880076481
   },
@@ -239,7 +284,7 @@
    "discount_pct": 38,
    "is_lowest": true,
    "worth_score": 83.1,
-   "deal_status": "ACTIVE",
+   "deal_status": "DEAL_OVER",
    "timestamp": 1798879900351
   },
   {
@@ -256,81 +301,6 @@
    "worth_score": 80.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798879889534
-  },
-  {
-   "title": "MILTON Stainless Steel Casserole 860ml",
-   "price": 320.0,
-   "regular_price": 486.0,
-   "deal_url": "https://www.amazon.in/dp/B0CGX17F52?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31Thcb+6HFL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CGX17F52AXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 80.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879875681
-  },
-  {
-   "title": "Essence gel nail polish, 8ml",
-   "price": 100.0,
-   "regular_price": 180.0,
-   "deal_url": "https://www.amazon.in/dp/B09R7ZB9F7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wQ3TnDYjL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09R7ZB9F7A15APWRK6P7LBV",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879679894
-  },
-  {
-   "title": "F Gear Backpack 26L",
-   "price": 636.0,
-   "regular_price": 932.0,
-   "deal_url": "https://www.amazon.in/dp/B0GVNT5XVN?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41f2S3aZnJL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GVNT5XVNAXOGFIT0PZZ7G",
-   "discount_pct": 32,
-   "is_lowest": true,
-   "worth_score": 80.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879209531
-  },
-  {
-   "title": "Pepe Jeans Men Boxer Shorts",
-   "price": 341.0,
-   "regular_price": 467.0,
-   "deal_url": "https://www.amazon.in/dp/B0GVSZ36WB?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31U6ENBn+bL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0GVSZ36WBA1WYWER0W24N8S",
-   "discount_pct": 27,
-   "is_lowest": false,
-   "worth_score": 75.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879147601
-  },
-  {
-   "title": "Pepe Jeans Men's Cotton Vest 4-Pack",
-   "price": 449.0,
-   "regular_price": 739.0,
-   "deal_url": "https://www.amazon.in/dp/B0CKQVWPC4?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/4181ZI+rGjL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0CKQVWPC4A1WYWER0W24N8S",
-   "discount_pct": 39,
-   "is_lowest": true,
-   "worth_score": 80.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798878544123
   }
  ]
 }
