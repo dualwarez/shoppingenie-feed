@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T14:04:24.252054Z",
+ "fetched_at": "2027-01-02T14:06:24.708995Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Orient Electric Room Heater 2000W",
+   "price": 999.0,
+   "regular_price": 1499.0,
+   "deal_url": "https://www.amazon.in/dp/B083973WX4?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41024ttcJAL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B083973WX4AXOGFIT0PZZ7G",
+   "discount_pct": 33,
+   "is_lowest": true,
+   "worth_score": 78.3,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798898412041
+  },
   {
    "title": "CIMONI Unisex Graphic Backpack",
    "price": 399.0,
