@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T15:18:25.122898Z",
+ "fetched_at": "2027-01-02T15:20:52.265883Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Lavie Sport Backpack 35L",
+   "price": 999.0,
+   "regular_price": 1399.0,
+   "deal_url": "https://www.amazon.in/dp/B0DXVTVZ76?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31HaWIKwNYL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DXVTVZ76AXOGFIT0PZZ7G",
+   "discount_pct": 29,
+   "is_lowest": true,
+   "worth_score": 77.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798902746265
+  },
   {
    "title": "XYXX Men Boxer",
    "price": 199.0,
