@@ -1,82 +1,7 @@
 {
- "fetched_at": "2027-01-02T15:20:52.265883Z",
+ "fetched_at": "2027-01-02T15:22:26.643334Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Lavie Sport Backpack 35L",
-   "price": 999.0,
-   "regular_price": 1399.0,
-   "deal_url": "https://www.amazon.in/dp/B0DXVTVZ76?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31HaWIKwNYL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DXVTVZ76AXOGFIT0PZZ7G",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 77.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798902746265
-  },
-  {
-   "title": "XYXX Men Boxer",
-   "price": 199.0,
-   "regular_price": 399.0,
-   "deal_url": "https://www.amazon.in/dp/B0D1FV56HM?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31gX8ZeJ+5L.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0D1FV56HMA1WYWER0W24N8S",
-   "discount_pct": 50,
-   "is_lowest": true,
-   "worth_score": 87.5,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798901878929
-  },
-  {
-   "title": "Amazon Myx Women Salwar Plus Sizes",
-   "price": 249.0,
-   "regular_price": 409.0,
-   "deal_url": "https://www.amazon.in/dp/B0BQTZBV5R?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41C8+51jLRL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0BQTZBV5RA1WYWER0W24N8S",
-   "discount_pct": 39,
-   "is_lowest": false,
-   "worth_score": 79.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798901332122
-  },
-  {
-   "title": "Zouk Weekender Duffle Bag",
-   "price": 1341.0,
-   "regular_price": 1899.0,
-   "deal_url": "https://www.amazon.in/dp/B0DZ855WW2?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41auE7UVpuL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DZ855WW2AXOGFIT0PZZ7G",
-   "discount_pct": 29,
-   "is_lowest": true,
-   "worth_score": 78.3,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798901272876
-  },
-  {
-   "title": "Women Chevron Woven Shawl",
-   "price": 240.0,
-   "regular_price": 799.0,
-   "deal_url": "https://www.ajio.com/matchitt-women-chevron-woven-shawl/p/443905005_pink",
-   "image_url": "https://assets.ajio.com/medias/sys_master/root1/20260812/OnNy/6a7c15545d467f347ac2b774/-78Wx98H-443905005-pink-MODEL.jpg",
-   "category": "General",
-   "store": "ajio",
-   "source_id": "443905005_pink",
-   "discount_pct": 70,
-   "is_lowest": true,
-   "worth_score": 81.0,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798900752081
-  },
   {
    "title": "Tata Classic Instant Coffee 200g Pouch",
    "price": 260.0,
@@ -89,7 +14,7 @@
    "discount_pct": 18,
    "is_lowest": true,
    "worth_score": 75.3,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798899816036
   },
   {
@@ -258,6 +183,21 @@
    "timestamp": 1798894909662
   },
   {
+   "title": "Women Chevron Woven Shawl",
+   "price": 240.0,
+   "regular_price": 799.0,
+   "deal_url": "https://www.ajio.com/matchitt-women-chevron-woven-shawl/p/443905005_pink",
+   "image_url": "https://assets.ajio.com/medias/sys_master/root1/20260812/OnNy/6a7c15545d467f347ac2b774/-78Wx98H-443905005-pink-MODEL.jpg",
+   "category": "General",
+   "store": "ajio",
+   "source_id": "443905005_pink",
+   "discount_pct": 70,
+   "is_lowest": true,
+   "worth_score": 81.0,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798900752081
+  },
+  {
    "title": "Amazon Brand Myx Women's Palazzo Plus",
    "price": 359.0,
    "regular_price": 666.0,
@@ -316,6 +256,51 @@
    "worth_score": 87.5,
    "deal_status": "OUT_OF_STOCK",
    "timestamp": 1798892825104
+  },
+  {
+   "title": "VAS COLLECTIONS Double Bedsheet Set, 3 Pcs",
+   "price": 219.0,
+   "regular_price": 2549.0,
+   "deal_url": "https://www.amazon.in/dp/B0HFJNQPP7?smid=A2AL6IVND0I91F&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/51fGjdeTYcL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HFJNQPP7A2AL6IVND0I91F",
+   "discount_pct": 91,
+   "is_lowest": true,
+   "worth_score": 95.9,
+   "deal_status": "OUT_OF_STOCK",
+   "timestamp": 1798892117195
+  },
+  {
+   "title": "Amazon Brand Symbol Women's Full Bra",
+   "price": 359.0,
+   "regular_price": 629.0,
+   "deal_url": "https://www.amazon.in/dp/B09WDQ8RZ1?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/417NlADHzZL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09WDQ8RZ1A1WYWER0W24N8S",
+   "discount_pct": 43,
+   "is_lowest": true,
+   "worth_score": 79.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798891334204
+  },
+  {
+   "title": "Nina Ricci Eau Toilette Women 80ml",
+   "price": 3914.0,
+   "regular_price": 4869.0,
+   "deal_url": "https://www.amazon.in/dp/B0B1MTS9RX?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31iamILPlrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0B1MTS9RXA15APWRK6P7LBV",
+   "discount_pct": 20,
+   "is_lowest": true,
+   "worth_score": 75.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798891281812
   }
  ]
 }
