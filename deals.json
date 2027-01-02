@@ -1,22 +1,7 @@
 {
- "fetched_at": "2027-01-02T13:24:25.483050Z",
+ "fetched_at": "2027-01-02T13:26:26.170914Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Amazon Brand Myx Women's Palazzo Plus",
-   "price": 359.0,
-   "regular_price": 666.0,
-   "deal_url": "https://www.amazon.in/dp/B0C3VVRKK6?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31YI7Fjr3CL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0C3VVRKK6A1WYWER0W24N8S",
-   "discount_pct": 46,
-   "is_lowest": false,
-   "worth_score": 82.7,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798894584304
-  },
   {
    "title": "Thunder Strike Foam Blaster Boys 11-Pack",
    "price": 200.0,
