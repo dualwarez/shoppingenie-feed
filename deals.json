@@ -1,7 +1,37 @@
 {
- "fetched_at": "2027-01-02T03:40:50.199709Z",
+ "fetched_at": "2027-01-02T03:42:27.052396Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "Dhwani Kitchen Wiper with Duster Cloth",
+   "price": 73.0,
+   "regular_price": 125.0,
+   "deal_url": "https://www.amazon.in/dp/B09VZ9WLRY?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31xj8rUGbvL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B09VZ9WLRYAJ6SIZC8YQDZX",
+   "discount_pct": 42,
+   "is_lowest": true,
+   "worth_score": 83.8,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798859840439
+  },
+  {
+   "title": "Western Digital My Passport 2TB HDD",
+   "price": 8385.0,
+   "regular_price": 12899.0,
+   "deal_url": "https://www.amazon.in/dp/B07VTW2LQ5?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41xGDL7X00L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B07VTW2LQ5AJ6SIZC8YQDZX",
+   "discount_pct": 35,
+   "is_lowest": true,
+   "worth_score": 82.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798858184024
+  },
   {
    "title": "Stewit Toothbrush Container Pack of 4",
    "price": 79.0,
@@ -316,6 +346,21 @@
    "worth_score": 86.4,
    "deal_status": "DEAL_OVER",
    "timestamp": 1798818626739
+  },
+  {
+   "title": "The Indian Garage Co Men's Trousers",
+   "price": 465.0,
+   "regular_price": 857.0,
+   "deal_url": "https://www.amazon.in/dp/B0DPQZR3F5?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31oe57Wtu6L.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DPQZR3F5A1WYWER0W24N8S",
+   "discount_pct": 46,
+   "is_lowest": true,
+   "worth_score": 85.2,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798817229675
   }
  ]
 }
