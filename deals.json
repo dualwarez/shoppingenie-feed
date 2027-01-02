@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T11:08:25.181536Z",
+ "fetched_at": "2027-01-02T11:10:52.921112Z",
  "source": "shoppingenie.in",
  "deals": [
+  {
+   "title": "BlissClub Women Nylon Sports Bra",
+   "price": 1169.0,
+   "regular_price": 1599.0,
+   "deal_url": "https://www.amazon.in/dp/B0GMHDZHSL?smid=A1WYWER0W24N8S&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41KAN27kunL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0GMHDZHSLA1WYWER0W24N8S",
+   "discount_pct": 27,
+   "is_lowest": true,
+   "worth_score": 77.5,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798887720963
+  },
   {
    "title": "Lifelong Rubber Football Men Women Size-5",
    "price": 286.0,
@@ -286,21 +301,6 @@
    "worth_score": 80.3,
    "deal_status": "ACTIVE",
    "timestamp": 1798879875681
-  },
-  {
-   "title": "Essence gel nail polish, 8ml",
-   "price": 100.0,
-   "regular_price": 180.0,
-   "deal_url": "https://www.amazon.in/dp/B09R7ZB9F7?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31wQ3TnDYjL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09R7ZB9F7A15APWRK6P7LBV",
-   "discount_pct": 44,
-   "is_lowest": true,
-   "worth_score": 80.4,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798879679894
   }
  ]
 }
