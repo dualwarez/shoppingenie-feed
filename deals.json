@@ -1,52 +1,7 @@
 {
- "fetched_at": "2027-01-02T07:36:24.843051Z",
+ "fetched_at": "2027-01-02T07:38:27.900901Z",
  "source": "shoppingenie.in",
  "deals": [
-  {
-   "title": "Mijia Air Purifier Filter",
-   "price": 2343.0,
-   "regular_price": 3533.0,
-   "deal_url": "https://www.amazon.in/dp/B0HCYWYNPY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/41RH4zdAOgL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0HCYWYNPYAXOGFIT0PZZ7G",
-   "discount_pct": 34,
-   "is_lowest": true,
-   "worth_score": 78.6,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798874810154
-  },
-  {
-   "title": "BoroPlus Moisturising Cream 100ml",
-   "price": 183.0,
-   "regular_price": 330.0,
-   "deal_url": "https://www.amazon.in/dp/B0DJLMQ1C6?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31qbob1cFrL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DJLMQ1C6A15APWRK6P7LBV",
-   "discount_pct": 45,
-   "is_lowest": true,
-   "worth_score": 86.9,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798874426067
-  },
-  {
-   "title": "BoroPlus Gel 100ml",
-   "price": 105.0,
-   "regular_price": 221.0,
-   "deal_url": "https://www.amazon.in/dp/B0DJLMKSJY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31hzRxSdgiL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B0DJLMKSJYA15APWRK6P7LBV",
-   "discount_pct": 52,
-   "is_lowest": true,
-   "worth_score": 87.1,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798874412642
-  },
   {
    "title": "Kobo Weight Lifting Gloves",
    "price": 110.0,
@@ -89,7 +44,7 @@
    "discount_pct": 74,
    "is_lowest": true,
    "worth_score": 93.6,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798871871804
   },
   {
@@ -104,7 +59,7 @@
    "discount_pct": 81,
    "is_lowest": true,
    "worth_score": 95.7,
-   "deal_status": "OUT_OF_STOCK",
+   "deal_status": "ACTIVE",
    "timestamp": 1798871869362
   },
   {
@@ -134,7 +89,7 @@
    "discount_pct": 57,
    "is_lowest": true,
    "worth_score": 85.5,
-   "deal_status": "DEAL_OVER",
+   "deal_status": "ACTIVE",
    "timestamp": 1798870444017
   },
   {
@@ -228,6 +183,51 @@
    "timestamp": 1798867822064
   },
   {
+   "title": "Mijia Air Purifier Filter",
+   "price": 2343.0,
+   "regular_price": 3533.0,
+   "deal_url": "https://www.amazon.in/dp/B0HCYWYNPY?smid=AXOGFIT0PZZ7G&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/41RH4zdAOgL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0HCYWYNPYAXOGFIT0PZZ7G",
+   "discount_pct": 34,
+   "is_lowest": true,
+   "worth_score": 78.6,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798874810154
+  },
+  {
+   "title": "BoroPlus Moisturising Cream 100ml",
+   "price": 183.0,
+   "regular_price": 330.0,
+   "deal_url": "https://www.amazon.in/dp/B0DJLMQ1C6?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31qbob1cFrL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DJLMQ1C6A15APWRK6P7LBV",
+   "discount_pct": 45,
+   "is_lowest": true,
+   "worth_score": 86.9,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798874426067
+  },
+  {
+   "title": "BoroPlus Gel 100ml",
+   "price": 105.0,
+   "regular_price": 221.0,
+   "deal_url": "https://www.amazon.in/dp/B0DJLMKSJY?smid=A15APWRK6P7LBV&tag=lehlah09_334804-21",
+   "image_url": "https://m.media-amazon.com/images/I/31hzRxSdgiL.jpg",
+   "category": "General",
+   "store": "Amazon",
+   "source_id": "B0DJLMKSJYA15APWRK6P7LBV",
+   "discount_pct": 52,
+   "is_lowest": true,
+   "worth_score": 87.1,
+   "deal_status": "ACTIVE",
+   "timestamp": 1798874412642
+  },
+  {
    "title": "Sennheiser Wireless Over-Ear Headphones",
    "price": 11615.0,
    "regular_price": 29990.0,
@@ -301,21 +301,6 @@
    "worth_score": 76.8,
    "deal_status": "ACTIVE",
    "timestamp": 1798863184501
-  },
-  {
-   "title": "Dhwani Kitchen Wiper with Duster Cloth",
-   "price": 73.0,
-   "regular_price": 125.0,
-   "deal_url": "https://www.amazon.in/dp/B09VZ9WLRY?smid=AJ6SIZC8YQDZX&tag=lehlah09_334804-21",
-   "image_url": "https://m.media-amazon.com/images/I/31xj8rUGbvL.jpg",
-   "category": "General",
-   "store": "Amazon",
-   "source_id": "B09VZ9WLRYAJ6SIZC8YQDZX",
-   "discount_pct": 42,
-   "is_lowest": true,
-   "worth_score": 83.8,
-   "deal_status": "ACTIVE",
-   "timestamp": 1798859840439
   }
  ]
 }
